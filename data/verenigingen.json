@@ -1,11 +1,11 @@
 {
   "meta": {
-    "laatst_bijgewerkt": "2026-11-20",
-    "volgende_update": "2026-11-23",
+    "laatst_bijgewerkt": "2026-11-23",
+    "volgende_update": "2026-11-25",
     "bronnen_gecontroleerd": 11,
     "bronnen_met_events": 13,
     "totaal_events": 64,
-    "gefilterde_items": 2,
+    "gefilterde_items": 1,
     "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
     "warnings": 0
   },
@@ -44,7 +44,7 @@
         {
           "datum": "2026-11-24",
           "titel": "Bijpraatlunch in La Caunette",
-          "plaats": "Restaurant Lo Cagarol, Aigne.",
+          "plaats": "Restaurant La Cave, La Caunette",
           "tijd": "12:00-14:30",
           "type": "sociaal",
           "bron": "https://www.nvlr.eu/_ical/public.ics"
@@ -212,9 +212,9 @@
         },
         {
           "datum": "2026-12-19",
-          "titel": "Oranje Borrel | Kersteditie",
-          "plaats": "Alpes-Maritimes",
-          "tijd": "14:00-17:00",
+          "titel": "Oranje Borrel | Kersteditie!",
+          "plaats": "Nice",
+          "tijd": "16:00-18:00",
           "type": "informatief",
           "bron": "https://www.nedazur.org/_ical/public.ics"
         },
@@ -437,14 +437,6 @@
       "opmerking": "Platform van de Nederlandse ambassade in Parijs voor creatieve bedrijfstakken. 22 Avenue Victoria, 75001 Paris.",
       "events": [
         {
-          "datum": "2026-11-20",
-          "titel": "Boeklancering: Capitalism's Favorite Child",
-          "plaats": "niet vermeld",
-          "tijd": "niet vermeld",
-          "type": "cultureel",
-          "bron": "https://atelierneerlandais.com/kalender/"
-        },
-        {
           "datum": "2026-11-27",
           "titel": "Johan de Witt Stichting: Geruchten en Reputatie in de Diplomatie",
           "plaats": "niet vermeld",
@@ -493,6 +485,14 @@
           "tijd": "09:45",
           "type": "kerkdienst",
           "bron": "https://ernparis.fr/agenda/"
+        },
+        {
+          "datum": "2027-02-21",
+          "titel": "Kerkdienst",
+          "plaats": "172 boulevard Vincent Auriol 75013 Paris",
+          "tijd": "09:45",
+          "type": "kerkdienst",
+          "bron": "https://ernparis.fr/agenda/"
         }
       ],
       "rubriek": "regionaal"
@@ -526,6 +526,14 @@
           "tijd": "18:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/lotgenotenavond-in-villeneuve-sur-lot/"
+        },
+        {
+          "datum": "2027-01-21",
+          "titel": "Borrelmiddag 'Tarn/Garonne Montauban'",
+          "plaats": "niet vermeld",
+          "tijd": "15:00",
+          "type": "sociaal",
+          "bron": "https://www.lotgenoten.fr/nieuw-borrelmiddag-voor-de-zuiderlijke-lotgenoten-tarn-et-garonne/"
         }
       ],
       "rubriek": "regionaal"
@@ -762,14 +770,6 @@
       "agenda_toegankelijkheid": "webpagina",
       "opmerking": "Gezelligheidsvereniging voor Nederlanders en liefhebbers van Nederland in en om Lille. Geen agendapagina: de startpagina linkt losse activiteitenpagina's; datum en tijd worden daaruit gelezen, het jaar wordt afgeleid uit de weekdag.",
       "events": [
-        {
-          "titel": "Kindermiddag",
-          "datum": "2026-11-22",
-          "tijd": "15:00",
-          "plaats": "plaats nog te bevestigen",
-          "type": "sociaal",
-          "bron": "https://www.cercleneerlandais.com/info-kindermiddag.html"
-        },
         {
           "titel": "Kookatelier",
           "datum": "2026-12-02",

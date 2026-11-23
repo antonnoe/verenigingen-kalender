@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-20T07:06:27.453Z",
-  "totaal": 28,
+  "generated_at": "2026-11-23T07:06:37.880Z",
+  "totaal": 29,
   "bronnen": [
     {
       "id": "nlvp",
@@ -60,7 +60,7 @@
       "id": "nvlr",
       "naam": "NVLR",
       "status": "ok",
-      "items": 2,
+      "items": 3,
       "spam_geweerd": 0,
       "feed": "https://www.nvlr.eu/nieuws",
       "diagnose": null
@@ -142,34 +142,66 @@
     {
       "bron_id": "lotgenoten",
       "bron_naam": "LOTgenoten",
-      "datum": "2026-11-19",
-      "titel": "Meewerkende partner, wet veranderd",
-      "link": "https://www.lotgenoten.fr/meewerkende-partner-wet-veranderd/",
-      "excerpt": "Meewerkende partners moeten voor 31 december de knoop doorhakken In tienduizenden Franse bakkerijen, bouwbedrijven, winkels en kleine ondernemingen staat de komende weken een ingrijpende administratieve en financiële verschuiving op stapel. Op 31 december 2026 loopt een…"
+      "datum": "2026-11-22",
+      "titel": "COULEURS ET SAVEURS, natuurwijnen én kunst in Monpazier",
+      "link": "https://www.lotgenoten.fr/couleurs-et-saveurs-natuurwijnen-en-kunst-in-monpazier/",
+      "excerpt": "Een nieuwe ontmoetingsplek voor natuurwijnen en kunst in het hart van Monpazier Tim Bos – Caviste en bekend als de Natural Wine Guru en kunstenaar en schrijver Jean-François Ruiz-Cuevas kondigen met trots de opening aan van hun gezamenlijke onderneming: *Couleurs et Saveurs*,…"
     },
     {
       "bron_id": "lotgenoten",
       "bron_naam": "LOTgenoten",
-      "datum": "2026-11-18",
-      "titel": "2026: onze eerste oogst als eigenaren van Château Cantelauze Duravel.",
-      "link": "https://www.lotgenoten.fr/2026-onze-eerste-oogst-als-eigenaren-van-chateau-cantelauze-duravel/",
-      "excerpt": "Toen we Château Cantelauze Duravel kochten, wisten we dat de oogst van 2026 onze eerste zou zijn. Maar het weten en het daadwerkelijk meemaken zijn twee heel verschillende dingen. We vielen van de ene verwondering in de andere — jaargang 2026 is er een om nooit te vergeten.…"
+      "datum": "2026-11-22",
+      "titel": "Kerstmarkten in de Dordogne – 2026",
+      "link": "https://www.lotgenoten.fr/kerstmarkten-in-de-dordogne-2026/",
+      "excerpt": "NOVEMBER Plaats Datum Tijd Locatie / bijzonderheden Piégut-Pluviers 20 t/m 22 nov. Niet vermeld La Baleine à Bascule, kleine kerstmarkt van ambachtslieden Le Buisson-de-Cadouin 21 nov. 9-18 u Salle du PAC Vélines 21 en 22 nov. 10-18 u Salle culturelle, Rue Principale…"
     },
     {
       "bron_id": "lotgenoten",
       "bron_naam": "LOTgenoten",
-      "datum": "2026-11-18",
-      "titel": "rapport Bilan TOERISTISCHE BALANS SEIZOEN 2026",
-      "link": "https://www.lotgenoten.fr/rapport-bilan-toeristische-balans-seizoen-2026/",
-      "excerpt": "De belangrijkste cijfers van het seizoen 2026 6,9 miljoen overnachtingen van januari tot en met september -8% ten opzichte van 2025 49% van de toeristische ondernemers is gemiddeld tevreden Een landelijk beeld van het toeristische seizoen Op landelijk niveau laat de eerste…"
+      "datum": "2026-11-22",
+      "titel": "Kerstmarkten in Lot-et-Garonne – 2026",
+      "link": "https://www.lotgenoten.fr/kerstmarkten-in-lot-et-garonne-2026/",
+      "excerpt": "NOVEMBER Plaats Datum Tijd Locatie / bijzonderheden Saint-Antoine-de-Ficalba 21 en 22 nov. Za 12-18 u, zo 10-18 u Salle des fêtes, ambachtelijke markt, LEGO-treinbaan en bezoek van de kerstman Brax 22 nov. Niet vermeld Marché de l’Avent Casseneuil 22 nov. 8.30-17.30 u Salle…"
+    },
+    {
+      "bron_id": "ern-paris",
+      "bron_naam": "ERN Paris",
+      "datum": "2026-11-21",
+      "titel": "Zondag 21 februari – Kerkdienst (Kerk+YouTube)",
+      "link": "https://ernparis.fr/zondag-21-februari-kerkdienst-kerkyoutube/",
+      "excerpt": "Voorganger: ds. Anja van Poppe Ouderling van dienst: Rianne Courtin Organist: nnb. Collecte: nnb. Dienst in de kerk en via YouTube Aanvang 9:45"
     },
     {
       "bron_id": "lotgenoten",
       "bron_naam": "LOTgenoten",
-      "datum": "2026-11-16",
-      "titel": "‘heksen en druïden festival’ Masquières 28 nov",
-      "link": "https://www.lotgenoten.fr/heksen-en-druiden-festival-masquieres-28-nov/",
-      "excerpt": "heksen en druïden festival gratis animatie (verklede muzikanten op stelten) en concert (Keltische muziek) kinderatelier wandeling grimage marché (Barbapapa, magische baguetten, pannenkoeken, warme chocolademelk, heksenmarkt) culturele bagage met lokale geschiedenis en…"
+      "datum": "2026-11-21",
+      "titel": "KACHELHOUT Een stère hout heeft niet altijd hetzelfde volume…",
+      "link": "https://www.lotgenoten.fr/kachelhout-een-stere-hout-heeft-niet-altijd-hetzelfde-volume/",
+      "excerpt": "Dat hangt af van de lengte van de houtblokken. Hoe korter de blokken, hoe beter ze op elkaar passen. Er zit dan minder lege ruimte tussen het hout. Dit zijn de volumes om te onthouden per stère: Blokken van 1 meter: 1 m³ Blokken van 50 cm: 0,80 m³ Blokken van 33 cm: 0,70 m³…"
+    },
+    {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-11-21",
+      "titel": "KLM wordt kleiner en duurder, terwijl Transavia (in Frankrijk) juist groeit en goedkoper wordt",
+      "link": "https://www.lotgenoten.fr/klm-wordt-kleiner-en-duurder-terwijl-transavia-in-frankrijk-juist-groeit-en-goedkoper-wordt/",
+      "excerpt": "20 november 2026 – 14.41 uur In de strijd om KLM weer winstgevend te maken, gooit de luchtvaartmaatschappij het over een andere boeg. De nieuwe strategie is gericht op een hogere opbrengst per passagier. Daarom gaat KLM binnen Europa vaker met kleinere en goedkopere…"
+    },
+    {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-11-21",
+      "titel": "Kerstmarkten LOT – 2026",
+      "link": "https://www.lotgenoten.fr/kerstmarkten-lot/",
+      "excerpt": "De eerste kerstmarkten worden op 21 en 22 november georganiseerd in onder andere Fons, Tour-de-Faure, Duravel, Biars-sur-Cère en Soturac. Daarna volgen tal van andere plaatsen, waaronder Cahors, Figeac, Martel, Souillac, Cajarc en Saint-Paul-Flaugnac. Zaterdag 21 november…"
+    },
+    {
+      "bron_id": "nvlr",
+      "bron_naam": "NVLR",
+      "datum": "2026-11-21",
+      "titel": "Uitnodiging FANF zoom-sessie Bouwen en verbouwen in Frankrijk",
+      "link": "https://www.nvlr.eu/nieuws/uitnodiging-fanf-zoom-sessie-bouwen-en-verbouwen-in-frankrijk",
+      "excerpt": "Van droom tot werkelijkheid maar waar op te letten De volgende onderwerpen zullen aan de orde komen: Reglementaire aspecten : bestemmingsplan en noodzakelijke vergunningen Wie zijn de..."
     },
     {
       "bron_id": "nedazur",
@@ -178,22 +210,6 @@
       "titel": "Cleveringabijeenkomst 2026",
       "link": "https://www.nedazur.org/mijn-dnc/nieuws/cleveringabijeenkomst-2026",
       "excerpt": "De spreker dit jaar is Lucia van Geuns. Haar lezing is getiteld “Geopolitiek van de energietransitie - een moeizaam fossiel afscheid en een onzekere duurzame toekomst”. Datum: 28 november 11:00 -..."
-    },
-    {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-11-15",
-      "titel": "DJ Snake lanceert suikervrije frisdrank dankzij innovatie uit Lot-et-Garonne",
-      "link": "https://www.lotgenoten.fr/dj-snake-lanceert-suikervrije-frisdrank-dankzij-innovatie-uit-lot-et-garonne/",
-      "excerpt": "De wereldberoemde dj DJ Snake heeft begin november 2026 een nieuwe frisdrank op de markt gebracht onder de naam OUI. De drank bevat geen suiker en dankt zijn smaak aan een bijzondere uitvinding uit Lot-et-Garonne: Süvi, een natuurlijke suikervervanger die na zeven jaar…"
-    },
-    {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-11-15",
-      "titel": "Wat houdt de Franse consument bezig (Que Choisir)?",
-      "link": "https://www.lotgenoten.fr/wat-houdt-de-franse-consument-bezig-que-choisir/",
-      "excerpt": "Zondag 15 november 2026 Door: Gerard DOlivat De Franse consument heeft deze week weer voldoende redenen om zijn portemonnee stevig vast te houden. Van de benzinepomp tot de zorgverzekering en van webwinkels tot spectaculaire aanbiedingen: goedkoop blijkt een betrekkelijk…"
     },
     {
       "bron_id": "ern-paris",
@@ -354,14 +370,6 @@
       "titel": "Cleveringalezing 28 november",
       "link": "https://www.a-n-m.nl/nieuws/cleveringalezing-28-november",
       "excerpt": "Hierbij willen wij u van harte uitnodigen voor de Cleveringabijeenkomst die dit jaar op zaterdag 28 november wordt gehouden. De spreker is Lucia van Geuns. Haar lezing is getiteld “Geopolitiek van..."
-    },
-    {
-      "bron_id": "ern-paris",
-      "bron_naam": "ERN Paris",
-      "datum": "2026-10-04",
-      "titel": "Zondag 4 oktober – Kees Posthumus",
-      "link": "https://ernparis.fr/zondag-4-oktober-kees-posthumus/",
-      "excerpt": ""
     }
   ]
 }
