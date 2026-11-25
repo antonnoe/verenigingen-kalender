@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T07:06:37.880Z",
+  "generated_at": "2026-11-25T07:06:45.648Z",
   "totaal": 29,
   "bronnen": [
     {
@@ -139,6 +139,14 @@
     }
   ],
   "items": [
+    {
+      "bron_id": "ern-paris",
+      "bron_naam": "ERN Paris",
+      "datum": "2026-11-25",
+      "titel": "Uitzicht op woensdag 25 november",
+      "link": "https://ernparis.fr/uitzicht-op-woensdag-25-november/",
+      "excerpt": "Ruth van der Waall-Schaeffer Geen verloren tijd"
+    },
     {
       "bron_id": "lotgenoten",
       "bron_naam": "LOTgenoten",
@@ -322,14 +330,6 @@
       "titel": "Zondag 17 januari – Kerkdienst (Kerk+YouTube)",
       "link": "https://ernparis.fr/zondag-17-januari-kerkdienst-kerkyoutube/",
       "excerpt": "Voorganger: ds. Henrieke van Thije Ouderling van dienst: Rianne Courtin Organist: nnb. Collecte: nnb. Dienst in de kerk en via YouTube Aanvang 9:45"
-    },
-    {
-      "bron_id": "ern-paris",
-      "bron_naam": "ERN Paris",
-      "datum": "2026-10-14",
-      "titel": "Uitzicht op woensdag 14 oktober",
-      "link": "https://ernparis.fr/uitzicht-op-woensdag-8-juli-2/",
-      "excerpt": "Ruth van der Waall-Schaeffer Wat of wie?"
     },
     {
       "bron_id": "nedazur",

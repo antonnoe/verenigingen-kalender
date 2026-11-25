@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-23T07:06:37.882Z",
+  "generated_at": "2026-11-25T07:06:45.651Z",
   "ok": true,
   "status": "ok",
-  "laatst_bijgewerkt": "2026-11-23",
-  "volgende_update": "2026-11-25",
+  "laatst_bijgewerkt": "2026-11-25",
+  "volgende_update": "2026-11-27",
   "totaal_events": 64,
   "bronnen_totaal": 12,
   "bronnen_ok": 12,
@@ -24,7 +24,7 @@
       "status": "ok",
       "events": 15,
       "stale": false,
-      "laatste_succes": "2026-11-23",
+      "laatste_succes": "2026-11-25",
       "url": "https://www.nvlr.eu/_ical/public.ics",
       "fout": null,
       "diagnose": null
@@ -36,7 +36,7 @@
       "status": "ok",
       "events": 7,
       "stale": false,
-      "laatste_succes": "2026-11-23",
+      "laatste_succes": "2026-11-25",
       "url": "https://www.nedazur.org/_ical/public.ics",
       "fout": null,
       "diagnose": null
@@ -46,9 +46,9 @@
       "naam": "ANM",
       "type": "ical",
       "status": "ok",
-      "events": 9,
+      "events": 8,
       "stale": false,
-      "laatste_succes": "2026-11-23",
+      "laatste_succes": "2026-11-25",
       "url": "https://www.a-n-m.nl/_ical/public.ics",
       "fout": null,
       "diagnose": null
@@ -60,7 +60,7 @@
       "status": "ok",
       "events": 1,
       "stale": false,
-      "laatste_succes": "2026-11-23",
+      "laatste_succes": "2026-11-25",
       "url": "https://nlvp.fr",
       "fout": null,
       "diagnose": null
@@ -72,7 +72,7 @@
       "status": "ok",
       "events": 3,
       "stale": false,
-      "laatste_succes": "2026-11-23",
+      "laatste_succes": "2026-11-25",
       "url": "https://www.latulipe.net/nl/agenda",
       "fout": null,
       "diagnose": null
@@ -84,7 +84,7 @@
       "status": "ok",
       "events": 1,
       "stale": false,
-      "laatste_succes": "2026-11-23",
+      "laatste_succes": "2026-11-25",
       "url": "https://atelierneerlandais.com/kalender/, https://atelierneerlandais.com/",
       "fout": null,
       "diagnose": null
@@ -94,9 +94,9 @@
       "naam": "ERN Paris",
       "type": "web-scraping",
       "status": "ok",
-      "events": 4,
+      "events": 5,
       "stale": false,
-      "laatste_succes": "2026-11-23",
+      "laatste_succes": "2026-11-25",
       "url": "https://ernparis.fr/agenda/",
       "fout": null,
       "diagnose": null
@@ -108,7 +108,7 @@
       "status": "ok",
       "events": 2,
       "stale": false,
-      "laatste_succes": "2026-11-23",
+      "laatste_succes": "2026-11-25",
       "url": "https://www.lotgenoten.fr/",
       "fout": null,
       "diagnose": null
@@ -120,7 +120,7 @@
       "status": "ok",
       "events": 3,
       "stale": false,
-      "laatste_succes": "2026-11-23",
+      "laatste_succes": "2026-11-25",
       "url": "https://www.cercleneerlandais.com/",
       "fout": null,
       "diagnose": null
@@ -132,7 +132,7 @@
       "status": "ok",
       "events": 2,
       "stale": false,
-      "laatste_succes": "2026-11-23",
+      "laatste_succes": "2026-11-25",
       "url": "https://dbcra.nl/nederlandse-club-lyon/",
       "fout": null,
       "diagnose": null
@@ -144,7 +144,7 @@
       "status": "ok",
       "events": 3,
       "stale": false,
-      "laatste_succes": "2026-11-23",
+      "laatste_succes": "2026-11-25",
       "url": "https://www.neerlandia.fr/index.php/nl/agenda",
       "fout": null,
       "diagnose": null
@@ -156,7 +156,7 @@
       "status": "ok",
       "events": 0,
       "stale": false,
-      "laatste_succes": "2026-11-23",
+      "laatste_succes": "2026-11-25",
       "url": "https://www.fanf.fr/activiteiten/lijst",
       "fout": null,
       "diagnose": null

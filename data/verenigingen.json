@@ -1,7 +1,7 @@
 {
   "meta": {
-    "laatst_bijgewerkt": "2026-11-23",
-    "volgende_update": "2026-11-25",
+    "laatst_bijgewerkt": "2026-11-25",
+    "volgende_update": "2026-11-27",
     "bronnen_gecontroleerd": 11,
     "bronnen_met_events": 13,
     "totaal_events": 64,
@@ -41,14 +41,6 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": "secretaris@nvlr.eu",
       "events": [
-        {
-          "datum": "2026-11-24",
-          "titel": "Bijpraatlunch in La Caunette",
-          "plaats": "Restaurant La Cave, La Caunette",
-          "tijd": "12:00-14:30",
-          "type": "sociaal",
-          "bron": "https://www.nvlr.eu/_ical/public.ics"
-        },
         {
           "datum": "2026-11-25",
           "titel": "Stadswandeling Saint-Pons-de-Thomières",
@@ -138,6 +130,14 @@
           "bron": "https://www.nvlr.eu/_ical/public.ics"
         },
         {
+          "datum": "2027-02-28",
+          "titel": "Slim voorbereid op een noodsituatie",
+          "plaats": "36 Av. de la Gare Nissan lez Enserune",
+          "tijd": "14:00-16:00",
+          "type": "informatief",
+          "bron": "https://www.nvlr.eu/_ical/public.ics"
+        },
+        {
           "datum": "2027-05-16",
           "titel": "Lezing positief denken",
           "plaats": "42, avenue du Languedoc 11700 Azille",
@@ -212,10 +212,10 @@
         },
         {
           "datum": "2026-12-19",
-          "titel": "Oranje Borrel | Kersteditie!",
+          "titel": "Aangeklede kerstborrel",
           "plaats": "Nice",
           "tijd": "16:00-18:00",
-          "type": "informatief",
+          "type": "sociaal",
           "bron": "https://www.nedazur.org/_ical/public.ics"
         },
         {
@@ -251,14 +251,6 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": "contact@a-n-m.com",
       "events": [
-        {
-          "datum": "2026-11-24",
-          "titel": "ANM Bridge",
-          "plaats": "Le Muy",
-          "tijd": "14:30-20:30",
-          "type": "informatief",
-          "bron": "https://www.a-n-m.nl/_ical/public.ics"
-        },
         {
           "datum": "2026-11-26",
           "titel": "ANM &#39;Thanksgiving&#39; golf",
@@ -344,8 +336,8 @@
         {
           "datum": "2026-11-29",
           "titel": "Sinterklaasfeest",
-          "plaats": "niet vermeld",
-          "tijd": "niet vermeld",
+          "plaats": "Collège Néerlandais Fondation Juliana Cité Internationale Universitaire de Paris 61 Boulevard Jourdan 75014 Paris",
+          "tijd": "13:30-16:30",
           "type": "sociaal",
           "bron": "https://nlvp.fr/29-november-sinterklaasfeest/"
         }
@@ -463,8 +455,16 @@
       "opmerking": "Nederlandse Protestantse Kerk, 172 boulevard Vincent Auriol, 75013 Paris. Diensten ook via YouTube.",
       "events": [
         {
+          "datum": "2026-12-06",
+          "titel": "Kerkdienst - Doop Elisa Mirjam Braakman",
+          "plaats": "172 boulevard Vincent Auriol 75013 Paris",
+          "tijd": "09:45",
+          "type": "kerkdienst",
+          "bron": "https://ernparis.fr/agenda/"
+        },
+        {
           "datum": "2026-12-25",
-          "titel": "Kerstmis - Kerkdienst",
+          "titel": "Kerkdienst - Kerstmis",
           "plaats": "172 boulevard Vincent Auriol 75013 Paris",
           "tijd": "09:45",
           "type": "kerkdienst",
@@ -529,8 +529,8 @@
         },
         {
           "datum": "2027-01-21",
-          "titel": "Borrelmiddag 'Tarn/Garonne Montauban'",
-          "plaats": "niet vermeld",
+          "titel": "Borrelmiddag Tarn/Garonne Montauban",
+          "plaats": "Montauban (precieze locatie volgt in januari)",
           "tijd": "15:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/nieuw-borrelmiddag-voor-de-zuiderlijke-lotgenoten-tarn-et-garonne/"
@@ -730,11 +730,19 @@
       "opmerking": "Agenda-pagina bevat jaarkalender en uitgewerkte event-blokken (AfterNetWork borrels, Koningsdag, wandelingen, leesclub, paspoort pop-up).",
       "events": [
         {
+          "datum": "2026-11-25",
+          "titel": "ALV, boekenbeurs, etentje",
+          "plaats": "Café du Commerce, place Dupuy, Toulouse",
+          "tijd": "19:00",
+          "type": "bestuurlijk",
+          "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+        },
+        {
           "datum": "2026-12-02",
           "titel": "Leesclub",
           "plaats": "niet vermeld",
           "tijd": "niet vermeld",
-          "type": "sociaal",
+          "type": "cultureel",
           "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
         },
         {
@@ -743,14 +751,6 @@
           "plaats": "salle Limayrac, Quartier la Terrasse, 22 rue Xavier Darasse, 31500 Toulouse",
           "tijd": "15:00",
           "type": "sociaal",
-          "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
-        },
-        {
-          "datum": "2027-01-04",
-          "titel": "Wandeling",
-          "plaats": "niet vermeld",
-          "tijd": "niet vermeld",
-          "type": "sportief",
           "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
         }
       ],
