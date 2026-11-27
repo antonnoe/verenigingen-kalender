@@ -1,10 +1,10 @@
 {
   "meta": {
-    "laatst_bijgewerkt": "2026-11-25",
-    "volgende_update": "2026-11-27",
+    "laatst_bijgewerkt": "2026-11-27",
+    "volgende_update": "2026-11-30",
     "bronnen_gecontroleerd": 11,
     "bronnen_met_events": 13,
-    "totaal_events": 64,
+    "totaal_events": 60,
     "gefilterde_items": 1,
     "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
     "warnings": 0
@@ -41,14 +41,6 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": "secretaris@nvlr.eu",
       "events": [
-        {
-          "datum": "2026-11-25",
-          "titel": "Stadswandeling Saint-Pons-de-Thomières",
-          "plaats": "Rue Saint Martin, Saint-Pons-de-Thomières",
-          "tijd": "10:00-15:00",
-          "type": "sportief",
-          "bron": "https://www.nvlr.eu/_ical/public.ics"
-        },
         {
           "datum": "2026-11-29",
           "titel": "‘Niet vallen’ kun je trainen",
@@ -252,14 +244,6 @@
       "contact": "contact@a-n-m.com",
       "events": [
         {
-          "datum": "2026-11-26",
-          "titel": "ANM &#39;Thanksgiving&#39; golf",
-          "plaats": "La Motte",
-          "tijd": "10:00-15:00",
-          "type": "sportief",
-          "bron": "https://www.a-n-m.nl/_ical/public.ics"
-        },
-        {
           "datum": "2026-11-27",
           "titel": "Vrijwilligersborrel 2026",
           "plaats": "Hôtel L’Estirado, Les Adrets de L&#39;Esterel.",
@@ -336,8 +320,8 @@
         {
           "datum": "2026-11-29",
           "titel": "Sinterklaasfeest",
-          "plaats": "Collège Néerlandais Fondation Juliana Cité Internationale Universitaire de Paris 61 Boulevard Jourdan 75014 Paris",
-          "tijd": "13:30-16:30",
+          "plaats": "niet vermeld",
+          "tijd": "niet vermeld",
           "type": "sociaal",
           "bron": "https://nlvp.fr/29-november-sinterklaasfeest/"
         }
@@ -572,14 +556,6 @@
       "events": [
         {
           "titel": "Café Jeudi — virtueel samenzijn",
-          "datum": "2026-11-26",
-          "tijd": "18:00-19:30",
-          "plaats": "Online (Google Meet, link op het forum)",
-          "type": "sociaal",
-          "bron": "https://www.nederlanders.fr"
-        },
-        {
-          "titel": "Café Jeudi — virtueel samenzijn",
           "datum": "2026-12-03",
           "tijd": "18:00-19:30",
           "plaats": "Online (Google Meet, link op het forum)",
@@ -629,6 +605,14 @@
         {
           "titel": "Café Jeudi — virtueel samenzijn",
           "datum": "2027-01-14",
+          "tijd": "18:00-19:30",
+          "plaats": "Online (Google Meet, link op het forum)",
+          "type": "sociaal",
+          "bron": "https://www.nederlanders.fr"
+        },
+        {
+          "titel": "Café Jeudi — virtueel samenzijn",
+          "datum": "2027-01-21",
           "tijd": "18:00-19:30",
           "plaats": "Online (Google Meet, link op het forum)",
           "type": "sociaal",
@@ -729,22 +713,6 @@
       "agenda_toegankelijkheid": "webpagina",
       "opmerking": "Agenda-pagina bevat jaarkalender en uitgewerkte event-blokken (AfterNetWork borrels, Koningsdag, wandelingen, leesclub, paspoort pop-up).",
       "events": [
-        {
-          "datum": "2026-11-25",
-          "titel": "ALV, boekenbeurs, etentje",
-          "plaats": "Café du Commerce, place Dupuy, Toulouse",
-          "tijd": "19:00",
-          "type": "bestuurlijk",
-          "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
-        },
-        {
-          "datum": "2026-12-02",
-          "titel": "Leesclub",
-          "plaats": "niet vermeld",
-          "tijd": "niet vermeld",
-          "type": "cultureel",
-          "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
-        },
         {
           "datum": "2026-12-06",
           "titel": "Sinterklaasfeest",
