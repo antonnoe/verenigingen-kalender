@@ -1,11 +1,11 @@
 {
   "meta": {
-    "laatst_bijgewerkt": "2026-11-27",
-    "volgende_update": "2026-11-30",
+    "laatst_bijgewerkt": "2026-11-30",
+    "volgende_update": "2026-12-02",
     "bronnen_gecontroleerd": 11,
-    "bronnen_met_events": 13,
-    "totaal_events": 60,
-    "gefilterde_items": 1,
+    "bronnen_met_events": 11,
+    "totaal_events": 52,
+    "gefilterde_items": 2,
     "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
     "warnings": 0
   },
@@ -41,14 +41,6 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": "secretaris@nvlr.eu",
       "events": [
-        {
-          "datum": "2026-11-29",
-          "titel": "‘Niet vallen’ kun je trainen",
-          "plaats": "36 Av. de la Gare Nissan lez Enserune",
-          "tijd": "14:00-16:00",
-          "type": "sportief",
-          "bron": "https://www.nvlr.eu/_ical/public.ics"
-        },
         {
           "datum": "2026-12-02",
           "titel": "Bijpraatlunch Brugairolles",
@@ -171,22 +163,6 @@
       "contact": "contact@nedazur.org",
       "events": [
         {
-          "datum": "2026-11-28",
-          "titel": "Oranje Borrel",
-          "plaats": "Saint Raphaël",
-          "tijd": "17:00-19:00",
-          "type": "zakelijk",
-          "bron": "https://www.nedazur.org/_ical/public.ics"
-        },
-        {
-          "datum": "2026-11-29",
-          "titel": "Aankomst van Sinterklaas",
-          "plaats": "Cagnes-sur-Mer",
-          "tijd": "14:00-18:00",
-          "type": "cultureel",
-          "bron": "https://www.nedazur.org/_ical/public.ics"
-        },
-        {
           "datum": "2026-12-02",
           "titel": "Jeu de boules Sainte-Maxime",
           "plaats": "Sainte-Maxime",
@@ -214,7 +190,7 @@
           "datum": "2027-01-16",
           "titel": "Nieuwjaarsreceptie",
           "plaats": "Mougins",
-          "tijd": "11:30-14:30",
+          "tijd": "11:30-13:30",
           "type": "sportief",
           "bron": "https://www.nedazur.org/_ical/public.ics"
         },
@@ -243,22 +219,6 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": "contact@a-n-m.com",
       "events": [
-        {
-          "datum": "2026-11-27",
-          "titel": "Vrijwilligersborrel 2026",
-          "plaats": "Hôtel L’Estirado, Les Adrets de L&#39;Esterel.",
-          "tijd": "14:00-17:00",
-          "type": "sociaal",
-          "bron": "https://www.a-n-m.nl/_ical/public.ics"
-        },
-        {
-          "datum": "2026-11-27",
-          "titel": "RAF Boules",
-          "plaats": "Flayosc",
-          "tijd": "14:00-17:00",
-          "type": "sportief",
-          "bron": "https://www.a-n-m.nl/_ical/public.ics"
-        },
         {
           "datum": "2026-12-02",
           "titel": "Koor ANM-Vocale",
@@ -316,16 +276,7 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": null,
       "opmerking": "Publiceert events per maand als blogposts",
-      "events": [
-        {
-          "datum": "2026-11-29",
-          "titel": "Sinterklaasfeest",
-          "plaats": "niet vermeld",
-          "tijd": "niet vermeld",
-          "type": "sociaal",
-          "bron": "https://nlvp.fr/29-november-sinterklaasfeest/"
-        }
-      ],
+      "events": [],
       "rubriek": "regionaal"
     },
     {
@@ -411,16 +362,7 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": "info@atelierneerlandais.com",
       "opmerking": "Platform van de Nederlandse ambassade in Parijs voor creatieve bedrijfstakken. 22 Avenue Victoria, 75001 Paris.",
-      "events": [
-        {
-          "datum": "2026-11-27",
-          "titel": "Johan de Witt Stichting: Geruchten en Reputatie in de Diplomatie",
-          "plaats": "niet vermeld",
-          "tijd": "niet vermeld",
-          "type": "informatief",
-          "bron": "https://atelierneerlandais.com/kalender/"
-        }
-      ],
+      "events": [],
       "rubriek": "regionaal"
     },
     {
@@ -503,14 +445,6 @@
         }
       ],
       "events": [
-        {
-          "datum": "2026-11-27",
-          "titel": "Borrelavond/maaltijd Villeneuve/Lot",
-          "plaats": "LA TABLE DU MARCHÉ, 18-22 rue Lakanal, 47300 Villeneuve sur Lot",
-          "tijd": "18:00",
-          "type": "sociaal",
-          "bron": "https://www.lotgenoten.fr/lotgenotenavond-in-villeneuve-sur-lot/"
-        },
         {
           "datum": "2027-01-21",
           "titel": "Borrelmiddag Tarn/Garonne Montauban",
