@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T07:09:11.594Z",
-  "totaal": 29,
+  "generated_at": "2026-12-02T07:12:04.873Z",
+  "totaal": 31,
   "bronnen": [
     {
       "id": "nlvp",
@@ -60,7 +60,7 @@
       "id": "nvlr",
       "naam": "NVLR",
       "status": "ok",
-      "items": 3,
+      "items": 4,
       "spam_geweerd": 0,
       "feed": "https://www.nvlr.eu/nieuws",
       "diagnose": null
@@ -87,7 +87,7 @@
       "id": "bourgondische-zaken",
       "naam": "Bourgondische Zaken",
       "status": "ok",
-      "items": 2,
+      "items": 3,
       "spam_geweerd": 0,
       "feed": "https://bourgondischezaken.com/feed/",
       "diagnose": null
@@ -139,6 +139,22 @@
     }
   ],
   "items": [
+    {
+      "bron_id": "nvlr",
+      "bron_naam": "NVLR",
+      "datum": "2026-11-30",
+      "titel": "Europese Soepwedstrijd",
+      "link": "https://www.nvlr.eu/nieuws/welke-soep-is-de-beste",
+      "excerpt": "Beste nederlanders, Het maison de l'Europe organiseert op donderdag 10 december 2026 19:00 uur in het Maison des relations Internationales in Montpellier de eerste \"Europe of Soups\" wedstrijd...."
+    },
+    {
+      "bron_id": "bourgondische-zaken",
+      "bron_naam": "Bourgondische Zaken",
+      "datum": "2026-11-29",
+      "titel": "PFAS-verontreiniging?",
+      "link": "https://bourgondischezaken.com/pfas-verontreiniging/",
+      "excerpt": "In het winternummer vertelt Luda dat zij een kippenei heeft laten testen op de aanwezigheid van PFAS. Gelukkig was het ei 'schoon'. In het artikel staat het adres van een website waar je de hoeveelheid gebruikte pesticiden in je eigen gemeente kunt controleren. Voor het gemak…"
+    },
     {
       "bron_id": "lotgenoten",
       "bron_naam": "LOTgenoten",

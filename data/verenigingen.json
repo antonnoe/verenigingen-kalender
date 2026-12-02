@@ -1,11 +1,11 @@
 {
   "meta": {
-    "laatst_bijgewerkt": "2026-11-30",
-    "volgende_update": "2026-12-02",
+    "laatst_bijgewerkt": "2026-12-02",
+    "volgende_update": "2026-12-04",
     "bronnen_gecontroleerd": 11,
     "bronnen_met_events": 11,
-    "totaal_events": 52,
-    "gefilterde_items": 2,
+    "totaal_events": 54,
+    "gefilterde_items": 1,
     "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
     "warnings": 0
   },
@@ -87,6 +87,14 @@
           "plaats": "niet vermeld",
           "tijd": "14:00-17:00",
           "type": "cultureel",
+          "bron": "https://www.nvlr.eu/_ical/public.ics"
+        },
+        {
+          "datum": "2027-01-10",
+          "titel": "Nieuwjaarsreceptie in Bize-Minervois",
+          "plaats": "Restaurant La Grange, La Bouillette, 11120 Bize-Minervois, (Route de Cabezac)",
+          "tijd": "11:00-17:30",
+          "type": "sociaal",
           "bron": "https://www.nvlr.eu/_ical/public.ics"
         },
         {
@@ -653,6 +661,14 @@
           "plaats": "salle Limayrac, Quartier la Terrasse, 22 rue Xavier Darasse, 31500 Toulouse",
           "tijd": "15:00",
           "type": "sociaal",
+          "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+        },
+        {
+          "datum": "2027-01-04",
+          "titel": "Wandeling",
+          "plaats": "niet vermeld",
+          "tijd": "niet vermeld",
+          "type": "sportief",
           "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
         }
       ],
