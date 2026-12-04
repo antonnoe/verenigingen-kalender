@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T07:12:04.873Z",
-  "totaal": 31,
+  "generated_at": "2026-12-04T07:06:04.068Z",
+  "totaal": 36,
   "bronnen": [
     {
       "id": "nlvp",
@@ -24,7 +24,7 @@
       "id": "atelier-neerlandais",
       "naam": "Atelier Néerlandais",
       "status": "ok",
-      "items": 1,
+      "items": 3,
       "spam_geweerd": 0,
       "feed": "https://atelierneerlandais.com/feed/",
       "diagnose": null
@@ -60,7 +60,7 @@
       "id": "nvlr",
       "naam": "NVLR",
       "status": "ok",
-      "items": 4,
+      "items": 6,
       "spam_geweerd": 0,
       "feed": "https://www.nvlr.eu/nieuws",
       "diagnose": null
@@ -69,7 +69,7 @@
       "id": "nedazur",
       "naam": "NEDAZUR",
       "status": "ok",
-      "items": 4,
+      "items": 5,
       "spam_geweerd": 0,
       "feed": "https://www.nedazur.org/mijn-dnc/nieuws",
       "diagnose": null
@@ -142,6 +142,70 @@
     {
       "bron_id": "nvlr",
       "bron_naam": "NVLR",
+      "datum": "2026-12-04",
+      "titel": "et Voilà",
+      "link": "https://www.nvlr.eu/nieuws/28566-et-voila",
+      "excerpt": "De wintereditie van et Voilà zou wel eens bij je op de deurmat kunnen vallen een dezer dagen. De verzending naar Nederland heeft misschien wat vertraging opgelopen maar niet getreurd. Je kan hem..."
+    },
+    {
+      "bron_id": "atelier-neerlandais",
+      "bron_naam": "Atelier Néerlandais",
+      "datum": "2026-12-03",
+      "titel": "Nieuwjaarsborrel 14 januari",
+      "link": "https://atelierneerlandais.com/nieuwjaarsborrel-14-januari/",
+      "excerpt": "Start het nieuwe jaar met ons! Op 14 januari, van 18.00 tot 20.00 uur, organiseren wij samen met de Netherlands France Chamber of Commerce wederom een nieuwjaarsborrel bij het Atelier, in het hart van Parijs. Een mooie gelegenheid om elkaar weer te ontmoeten in een informele…"
+    },
+    {
+      "bron_id": "atelier-neerlandais",
+      "bron_naam": "Atelier Néerlandais",
+      "datum": "2026-12-03",
+      "titel": "Wintersluiting AN",
+      "link": "https://atelierneerlandais.com/wintersluiting-an-2/",
+      "excerpt": "Het Atelier Néerlandais is gedurende de kerstperiode van 14 december t/m 3 januari gesloten."
+    },
+    {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-12-02",
+      "titel": "L’ Atelier de Belbouys op Domaine de Belbouys in de Lot, meubelmaker in hart en nieren.",
+      "link": "https://www.lotgenoten.fr/l-atelier-de-belbouys-op-domaine-de-belbouys-in-de-lot-meubelmaker-in-hart-en-nieren/",
+      "excerpt": "L’ Atelier de Belbouys Voorheen in NL Restauratie Atelier Messink (vanaf 1991) Op Domaine de Belbouys in de Lot ligt het ruime atelier van Gudo Messink, meubelmaker in hart en nieren. Hier geeft hij vorm aan zijn liefde voor ambacht door het creëren van maatwerk-meubelen en…"
+    },
+    {
+      "bron_id": "nvlr",
+      "bron_naam": "NVLR",
+      "datum": "2026-12-02",
+      "titel": "Van het bestuur",
+      "link": "https://www.nvlr.eu/nieuws/28567-van-het-bestuur",
+      "excerpt": "Verslag bestuursvergadering 27 november 2026 Op 27 november, de laatste bestuursvergadering van 2026, stonden beschuiten met muisjes klaar, vanwege de geboorte van twee kleinzonen binnen het..."
+    },
+    {
+      "bron_id": "nvlr",
+      "bron_naam": "NVLR",
+      "datum": "2026-12-02",
+      "titel": "PROBLEMEN MET INSCHRIJVEN",
+      "link": "https://www.nvlr.eu/nieuws/problemen-met-inschrijven",
+      "excerpt": "Op dit moment zijn er vanwege updates enkele problemen met het inschrijven voor een evenement zoals de nieuwjaarsreceptie. Lukt dat niet, probeer het dan later nog een keer."
+    },
+    {
+      "bron_id": "nedazur",
+      "bron_naam": "NEDAZUR",
+      "datum": "2026-12-02",
+      "titel": "Saint-Nicolas in Cagnes-sur-Mer",
+      "link": "https://www.nedazur.org/mijn-dnc/nieuws/saint-nicolas-in-cagnes-sur-mer",
+      "excerpt": "Saint-Nicolas in Cagnes-sur-Mer In vervolg op het geslaagde DNC Sinterklaasfeest op 29 november nodigt de Adjoint au Maire van Cagnes-sur-Mer, mevrouw Caroline d’Amat, Nederlanders aan de Côte..."
+    },
+    {
+      "bron_id": "ern-paris",
+      "bron_naam": "ERN Paris",
+      "datum": "2026-11-30",
+      "titel": "Doorkijkje",
+      "link": "https://ernparis.fr/doorkijkje-12-26/",
+      "excerpt": "ds. Henk Spoelstra De ets hierboven is van de hand van Rembrandt en dateert uit 1654. Ik zag hem recentelijk in het Rembrandthuis in Amsterdam. Ik reed er altijd langs naar de Waalse Kerk, nu maar een keer naar binnen."
+    },
+    {
+      "bron_id": "nvlr",
+      "bron_naam": "NVLR",
       "datum": "2026-11-30",
       "titel": "Europese Soepwedstrijd",
       "link": "https://www.nvlr.eu/nieuws/welke-soep-is-de-beste",
@@ -202,14 +266,6 @@
       "titel": "COULEURS ET SAVEURS, natuurwijnen én kunst in Monpazier",
       "link": "https://www.lotgenoten.fr/couleurs-et-saveurs-natuurwijnen-en-kunst-in-monpazier/",
       "excerpt": "Een nieuwe ontmoetingsplek voor natuurwijnen en kunst in het hart van Monpazier Tim Bos – Caviste en bekend als de Natural Wine Guru en kunstenaar en schrijver Jean-François Ruiz-Cuevas kondigen met trots de opening aan van hun gezamenlijke onderneming: *Couleurs et Saveurs*,…"
-    },
-    {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-11-22",
-      "titel": "Kerstmarkten in de Dordogne – 2026",
-      "link": "https://www.lotgenoten.fr/kerstmarkten-in-de-dordogne-2026/",
-      "excerpt": "NOVEMBER Plaats Datum Tijd Locatie / bijzonderheden Piégut-Pluviers 20 t/m 22 nov. Niet vermeld La Baleine à Bascule, kleine kerstmarkt van ambachtslieden Le Buisson-de-Cadouin 21 nov. 9-18 u Salle du PAC Vélines 21 en 22 nov. 10-18 u Salle culturelle, Rue Principale…"
     },
     {
       "bron_id": "ern-paris",
@@ -300,14 +356,6 @@
       "excerpt": "Samen houden we de Nederlandse Club bruisend! Een gezellige Oranje Borrel, een stadswandeling, een klaverjasavond of een andere leuke activiteit: het begint met leden die een handje helpen. En dat..."
     },
     {
-      "bron_id": "nvlr",
-      "bron_naam": "NVLR",
-      "datum": "2026-10-27",
-      "titel": "Webinars bij de FANF",
-      "link": "https://www.nvlr.eu/nieuws/webinars-bij-de-fanf",
-      "excerpt": "Er komt weer een nieuw webinar bij de FANF. Zie de nieuwsbrief via deze link. Binnenkort, Bouwen en verbouwen in Frankrijk, waar op te letten Tijdstip: 24 november van 19.00u -21.00u Spreker:..."
-    },
-    {
       "bron_id": "nlvp",
       "bron_naam": "NLVP",
       "datum": "2026-10-24",
@@ -338,14 +386,6 @@
       "titel": "25 oktober – Koffieochtend",
       "link": "https://nlvp.fr/25-oktober-koffieochtend/",
       "excerpt": "Zondag 25 oktober is het weer tijd voor onze maandelijkse koffieochtend bij Au Père Tranquille. Schuif gezellig aan voor een goede kop koffie, leuke gesprekken en vertrouwde gezichten. We zitten zoals gebruikelijk op de eerste etage, van 10.30 tot 12.00 uur. Iedereen is van…"
-    },
-    {
-      "bron_id": "ern-paris",
-      "bron_naam": "ERN Paris",
-      "datum": "2026-10-17",
-      "titel": "Zondag 17 januari – Kerkdienst (Kerk+YouTube)",
-      "link": "https://ernparis.fr/zondag-17-januari-kerkdienst-kerkyoutube/",
-      "excerpt": "Voorganger: ds. Henrieke van Thije Ouderling van dienst: Rianne Courtin Organist: nnb. Collecte: nnb. Dienst in de kerk en via YouTube Aanvang 9:45"
     },
     {
       "bron_id": "nedazur",
