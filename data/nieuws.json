@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T07:06:04.068Z",
-  "totaal": 36,
+  "generated_at": "2026-12-07T07:08:28.271Z",
+  "totaal": 37,
   "bronnen": [
     {
       "id": "nlvp",
       "naam": "NLVP",
       "status": "ok",
-      "items": 3,
+      "items": 6,
       "spam_geweerd": 0,
       "feed": "https://nlvp.fr/feed/",
       "diagnose": null
@@ -69,7 +69,7 @@
       "id": "nedazur",
       "naam": "NEDAZUR",
       "status": "ok",
-      "items": 5,
+      "items": 4,
       "spam_geweerd": 0,
       "feed": "https://www.nedazur.org/mijn-dnc/nieuws",
       "diagnose": null
@@ -78,7 +78,7 @@
       "id": "anm",
       "naam": "ANM",
       "status": "ok",
-      "items": 4,
+      "items": 3,
       "spam_geweerd": 0,
       "feed": "https://www.a-n-m.nl/nieuws",
       "diagnose": null
@@ -139,6 +139,54 @@
     }
   ],
   "items": [
+    {
+      "bron_id": "nlvp",
+      "bron_naam": "NLVP",
+      "datum": "2026-12-06",
+      "titel": "Fijne Feestdagen !",
+      "link": "https://nlvp.fr/fijne-feestdagen-2/",
+      "excerpt": "Het bericht Fijne Feestdagen ! verscheen eerst op De Nederlandse Vereniging voor Parijs en omstreken ."
+    },
+    {
+      "bron_id": "nlvp",
+      "bron_naam": "NLVP",
+      "datum": "2026-12-06",
+      "titel": "5 februari – Concert Jaap van Zweden",
+      "link": "https://nlvp.fr/5-februari-concert-jaap-van-zweden/",
+      "excerpt": "Vrijdag 5 februari van 20 tot 22 uur. Jaap van Zweden (1960, Amsterdam) is Neerlands bekendste violist en orkestleider/muzikaal directeur. Hij verwierf wereldfaam bij orkesten in Amsterdam, Dallas, New York, Hongkong, Seoul en nu ook Parijs. Sinds 2024 is hij muzikaal…"
+    },
+    {
+      "bron_id": "nlvp",
+      "bron_naam": "NLVP",
+      "datum": "2026-12-06",
+      "titel": "21 januari – Nieuwjaarsreceptie",
+      "link": "https://nlvp.fr/21-januari-nieuwjaarsreceptie/",
+      "excerpt": "De datum van onze traditionele nieuwjaarsreceptie is bekend : donderdag 21 januari ! Meer informatie volgt binnenkort. Het bericht 21 januari Nieuwjaarsreceptie verscheen eerst op De Nederlandse Vereniging voor Parijs en omstreken ."
+    },
+    {
+      "bron_id": "ern-paris",
+      "bron_naam": "ERN Paris",
+      "datum": "2026-12-06",
+      "titel": "Zondag 6 december – ds Ruth van der Waall",
+      "link": "https://ernparis.fr/zondag-6-december-ds-ruth-van-der-waall/",
+      "excerpt": ""
+    },
+    {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-12-06",
+      "titel": "COULEURS ET SAVEURS Een nieuwe ontmoetingsplek voor natuurwijnen en kunst in het hart van Monpazier",
+      "link": "https://www.lotgenoten.fr/couleurs-et-saveurs-een-nieuwe-ontmoetingsplek-voor-natuurwijnen-en-kunst-in-het-hart-van-monpazier/",
+      "excerpt": "Tim Bos – Caviste en bekend als de Natural Wine Guru en kunstenaar en schrijver Jean-François Ruiz-Cuevas kondigen met trots de opening aan van hun gezamenlijke onderneming: *Couleurs et Saveurs*, een sfeervolle winkel en kunstgalerie aan de Rue Saint-Jacques 55 bis in…"
+    },
+    {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-12-06",
+      "titel": "Nieuwe naam voor Air France-KLM betekent definitieve machtsgreep: KLM verliest zelfstandigheid",
+      "link": "https://www.lotgenoten.fr/nieuwe-naam-voor-air-france-klm-betekent-definitieve-machtsgreep-klm-verliest-zelfstandigheid/",
+      "excerpt": "Het luchtvaartconcern Air France-KLM neemt donderdag afscheid van zijn huidige naam en presenteert een nieuwe naam. Maar belangrijker dan die naamsverandering is wat erachter zit: de Franse leiding trekt steeds meer macht naar zich toe. KLM kan zich daar nauwelijks nog tegen…"
+    },
     {
       "bron_id": "nvlr",
       "bron_naam": "NVLR",
@@ -252,22 +300,6 @@
       "excerpt": "Ruth van der Waall-Schaeffer Geen verloren tijd"
     },
     {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-11-25",
-      "titel": "De tweejaarlijkse boekenbeurs, (volgende voorjaar 2027)",
-      "link": "https://www.lotgenoten.fr/de-tweejaarlijkse-boekenbeurs-voor-het-goede-doel/",
-      "excerpt": "De volgende is in het voorjaar 2027, datum komt in de nieuwsbrief. Kom gezellig snuffelen tussen tweedehands boeken (€ 1,- per stuk), drink een kopje thee/koffie of een glaasje wijn, eet een kopje soep en ontmoet nieuwe mensen. De opbrengst gaat naar een goed doel. Je bent…"
-    },
-    {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-11-22",
-      "titel": "COULEURS ET SAVEURS, natuurwijnen én kunst in Monpazier",
-      "link": "https://www.lotgenoten.fr/couleurs-et-saveurs-natuurwijnen-en-kunst-in-monpazier/",
-      "excerpt": "Een nieuwe ontmoetingsplek voor natuurwijnen en kunst in het hart van Monpazier Tim Bos – Caviste en bekend als de Natural Wine Guru en kunstenaar en schrijver Jean-François Ruiz-Cuevas kondigen met trots de opening aan van hun gezamenlijke onderneming: *Couleurs et Saveurs*,…"
-    },
-    {
       "bron_id": "ern-paris",
       "bron_naam": "ERN Paris",
       "datum": "2026-11-21",
@@ -340,14 +372,6 @@
       "excerpt": "Datum evenement: Zaterdag 31 oktober 2026 Locatie: Beeldentuin van Marianne Lapidaire & Maison des Vins (Tina van Asch) 1. Samenvatting Het evenement PROEF! is zeer succesvol verlopen. Door te..."
     },
     {
-      "bron_id": "ern-paris",
-      "bron_naam": "ERN Paris",
-      "datum": "2026-10-28",
-      "titel": "Uitzicht op woensdag 28 oktober",
-      "link": "https://ernparis.fr/uitzicht-op-woensdag-28-oktober/",
-      "excerpt": "Ruth van der Waall-Schaeffer Schaamte"
-    },
-    {
       "bron_id": "nedazur",
       "bron_naam": "NEDAZUR",
       "datum": "2026-10-28",
@@ -410,22 +434,6 @@
       "titel": "Winter-opening Jardin de Sculptures, Fayence",
       "link": "https://www.a-n-m.nl/nieuws/winter-opening-jardin-de-sculptures-fayence",
       "excerpt": "De zomers zijn altijd warm in Zuid Frankrijk maar de afgelopen zomer steeg het kwik langdurig wel heel enthousiast. Het gevolg was, dat de Jardin de Sculptures, na twee succesvolle expositie..."
-    },
-    {
-      "bron_id": "nedazur",
-      "bron_naam": "NEDAZUR",
-      "datum": "2026-10-05",
-      "titel": "Nieuw Bestuur",
-      "link": "https://www.nedazur.org/mijn-dnc/nieuws/nieuw-bestuur",
-      "excerpt": "Op maandag 28 september 2026 is tijdens een Buitengewone Algemene Ledenvergadering een nieuw bestuur voor DNC gekozen. Met zeven kandidaten voor zeven functies werd het bestuur bij acclamatie..."
-    },
-    {
-      "bron_id": "anm",
-      "bron_naam": "ANM",
-      "datum": "2026-10-05",
-      "titel": "Cleveringalezing 28 november",
-      "link": "https://www.a-n-m.nl/nieuws/cleveringalezing-28-november",
-      "excerpt": "Hierbij willen wij u van harte uitnodigen voor de Cleveringabijeenkomst die dit jaar op zaterdag 28 november wordt gehouden. De spreker is Lucia van Geuns. Haar lezing is getiteld “Geopolitiek van..."
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "meta": {
-    "laatst_bijgewerkt": "2026-12-04",
-    "volgende_update": "2026-12-07",
+    "laatst_bijgewerkt": "2026-12-07",
+    "volgende_update": "2026-12-09",
     "bronnen_gecontroleerd": 11,
-    "bronnen_met_events": 12,
-    "totaal_events": 68,
-    "gefilterde_items": 8,
+    "bronnen_met_events": 13,
+    "totaal_events": 81,
+    "gefilterde_items": 3,
     "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
     "warnings": 0
   },
@@ -179,6 +179,14 @@
           "bron": "https://www.nedazur.org/_ical/public.ics"
         },
         {
+          "datum": "2027-01-06",
+          "titel": "Jeu de boules Sainte-Maxime",
+          "plaats": "Sainte-Maxime",
+          "tijd": "09:15-09:15",
+          "type": "sportief",
+          "bron": "https://www.nedazur.org/_ical/public.ics"
+        },
+        {
           "datum": "2027-01-16",
           "titel": "Nieuwjaarsreceptie",
           "plaats": "Mougins",
@@ -195,11 +203,83 @@
           "bron": "https://www.nedazur.org/_ical/public.ics"
         },
         {
+          "datum": "2027-02-03",
+          "titel": "Jeu de boules Sainte-Maxime",
+          "plaats": "Sainte-Maxime",
+          "tijd": "09:15-09:15",
+          "type": "sportief",
+          "bron": "https://www.nedazur.org/_ical/public.ics"
+        },
+        {
+          "datum": "2027-03-01",
+          "titel": "Jeu de boules Saint-Paul",
+          "plaats": "Saint-Paul de Vence",
+          "tijd": "09:30-09:30",
+          "type": "sportief",
+          "bron": "https://www.nedazur.org/_ical/public.ics"
+        },
+        {
+          "datum": "2027-03-03",
+          "titel": "Jeu de boules Sainte-Maxime",
+          "plaats": "Sainte-Maxime",
+          "tijd": "09:15-09:15",
+          "type": "sportief",
+          "bron": "https://www.nedazur.org/_ical/public.ics"
+        },
+        {
+          "datum": "2027-04-05",
+          "titel": "Jeu de boules Saint-Paul",
+          "plaats": "Saint-Paul de Vence",
+          "tijd": "09:30-09:30",
+          "type": "sportief",
+          "bron": "https://www.nedazur.org/_ical/public.ics"
+        },
+        {
+          "datum": "2027-04-07",
+          "titel": "Jeu de boules Sainte-Maxime",
+          "plaats": "Sainte-Maxime",
+          "tijd": "09:15-09:15",
+          "type": "sportief",
+          "bron": "https://www.nedazur.org/_ical/public.ics"
+        },
+        {
           "datum": "2027-04-08",
           "titel": "Workshop Computerbeveiliging",
           "plaats": "Sainte-Maxime",
           "tijd": "hele dag",
           "type": "informatief",
+          "bron": "https://www.nedazur.org/_ical/public.ics"
+        },
+        {
+          "datum": "2027-05-03",
+          "titel": "Jeu de boules Saint-Paul",
+          "plaats": "Saint-Paul de Vence",
+          "tijd": "09:30-09:30",
+          "type": "sportief",
+          "bron": "https://www.nedazur.org/_ical/public.ics"
+        },
+        {
+          "datum": "2027-05-05",
+          "titel": "Jeu de boules Sainte-Maxime",
+          "plaats": "Sainte-Maxime",
+          "tijd": "09:15-09:15",
+          "type": "sportief",
+          "bron": "https://www.nedazur.org/_ical/public.ics"
+        },
+        {
+          "datum": "2027-06-02",
+          "titel": "Jeu de boules Sainte-Maxime",
+          "plaats": "Sainte-Maxime",
+          "tijd": "09:15-09:15",
+          "type": "sportief",
+          "bron": "https://www.nedazur.org/_ical/public.ics"
+        },
+        {
+          "datum": "2027-06-07",
+          "titel": "Jeu de boules Saint-Paul",
+          "plaats": "Saint-Paul de Vence",
+          "tijd": "09:30-09:30",
+          "type": "sportief",
           "bron": "https://www.nedazur.org/_ical/public.ics"
         }
       ],
@@ -220,14 +300,6 @@
       "contact": "contact@a-n-m.com",
       "events": [
         {
-          "datum": "2026-12-04",
-          "titel": "Holland Apéro Provence (HAP) borrel",
-          "plaats": "Les Adrets-de-l&#39;Esterel",
-          "tijd": "17:00-19:00",
-          "type": "sociaal",
-          "bron": "https://www.a-n-m.nl/_ical/public.ics"
-        },
-        {
           "datum": "2026-12-11",
           "titel": "RAF Boules",
           "plaats": "Flayosc",
@@ -241,6 +313,14 @@
           "plaats": "n.n.b.",
           "tijd": "13:00-17:00",
           "type": "cultureel",
+          "bron": "https://www.a-n-m.nl/_ical/public.ics"
+        },
+        {
+          "datum": "2027-01-07",
+          "titel": "ANM &#39;Epiphanie&#39; golf",
+          "plaats": "La Motte",
+          "tijd": "10:00-15:00",
+          "type": "sportief",
           "bron": "https://www.a-n-m.nl/_ical/public.ics"
         },
         {
@@ -268,7 +348,24 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": null,
       "opmerking": "Publiceert events per maand als blogposts",
-      "events": [],
+      "events": [
+        {
+          "datum": "2027-01-21",
+          "titel": "Nieuwjaarsreceptie",
+          "plaats": "niet vermeld",
+          "tijd": "niet vermeld",
+          "type": "sociaal",
+          "bron": "https://nlvp.fr/21-januari-nieuwjaarsreceptie/"
+        },
+        {
+          "datum": "2027-02-05",
+          "titel": "Concert Jaap van Zweden",
+          "plaats": "niet vermeld",
+          "tijd": "niet vermeld",
+          "type": "cultureel",
+          "bron": "https://nlvp.fr/5-februari-concert-jaap-van-zweden/"
+        }
+      ],
       "rubriek": "regionaal"
     },
     {
@@ -382,22 +479,6 @@
       "opmerking": "Nederlandse Protestantse Kerk, 172 boulevard Vincent Auriol, 75013 Paris. Diensten ook via YouTube.",
       "events": [
         {
-          "datum": "2026-12-06",
-          "titel": "Kerkdienst - Doop Elisa Mirjam Braakman",
-          "plaats": "172 boulevard Vincent Auriol 75013 Paris",
-          "tijd": "09:45",
-          "type": "kerkdienst",
-          "bron": "https://ernparis.fr/agenda/"
-        },
-        {
-          "datum": "2026-12-25",
-          "titel": "Kerkdienst - Kerstmis",
-          "plaats": "172 boulevard Vincent Auriol 75013 Paris",
-          "tijd": "09:45",
-          "type": "kerkdienst",
-          "bron": "https://ernparis.fr/agenda/"
-        },
-        {
           "datum": "2027-01-17",
           "titel": "Kerkdienst",
           "plaats": "172 boulevard Vincent Auriol 75013 Paris",
@@ -447,9 +528,33 @@
       ],
       "events": [
         {
+          "datum": "2026-12-13",
+          "titel": "Borrelmiddag/daghap st Martin/Redon Lot op Bouysset",
+          "plaats": "Bouysset, Saint Martin le Redon",
+          "tijd": "15:00",
+          "type": "sociaal",
+          "bron": "https://www.lotgenoten.fr/borrelmiddag-daghap-st-martin-redon-lot-op-bouysset/"
+        },
+        {
+          "datum": "2026-12-19",
+          "titel": "Caféavond Monpazier 'Biere de la Bastide'",
+          "plaats": "Monpazier",
+          "tijd": "12:00",
+          "type": "sociaal",
+          "bron": "https://www.lotgenoten.fr/cafeavond-monpazier/"
+        },
+        {
+          "datum": "2027-01-01",
+          "titel": "UNOX Nieuwjaarsduik LOTgenoten",
+          "plaats": "Camping Le Couderc, Naussannes",
+          "tijd": "niet vermeld",
+          "type": "sociaal",
+          "bron": "https://www.lotgenoten.fr/unox-nieuwjaarsduik-lotgenoten-2026/"
+        },
+        {
           "datum": "2027-01-03",
           "titel": "Nieuwjaarsbrunch Villeneuve/Lot",
-          "plaats": "niet vermeld",
+          "plaats": "La Table du Marché, 18-22 rue Lakanal, 47300 Villeneuve sur Lot",
           "tijd": "12:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/lotgenotenavond-in-villeneuve-sur-lot/"
@@ -458,7 +563,7 @@
           "datum": "2027-01-21",
           "titel": "Borrelmiddag Tarn/Garonne Montauban",
           "plaats": "Montauban (precieze locatie volgt in januari)",
-          "tijd": "15:00",
+          "tijd": "15:00-18:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/nieuw-borrelmiddag-voor-de-zuiderlijke-lotgenoten-tarn-et-garonne/"
         }
@@ -777,6 +882,14 @@
           "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
         },
         {
+          "datum": "2027-11-16",
+          "titel": "AfterNetWork borrel",
+          "plaats": "niet vermeld",
+          "tijd": "niet vermeld",
+          "type": "zakelijk",
+          "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+        },
+        {
           "datum": "2027-11-25",
           "titel": "ALV, boekenbeurs, etentje",
           "plaats": "niet vermeld",
@@ -809,14 +922,6 @@
       "agenda_toegankelijkheid": "webpagina",
       "opmerking": "Gezelligheidsvereniging voor Nederlanders en liefhebbers van Nederland in en om Lille. Geen agendapagina: de startpagina linkt losse activiteitenpagina's; datum en tijd worden daaruit gelezen, het jaar wordt afgeleid uit de weekdag.",
       "events": [
-        {
-          "titel": "Sinterklaasfeest",
-          "datum": "2026-12-06",
-          "tijd": "vanaf 15:00",
-          "plaats": "Lille",
-          "type": "sociaal",
-          "bron": "https://www.cercleneerlandais.com/aanmelden-sinterklaasfeest.html"
-        },
         {
           "titel": "Sinterkerstborrel met quiz",
           "datum": "2026-12-17",
