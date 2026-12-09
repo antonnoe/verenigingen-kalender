@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T07:08:28.271Z",
-  "totaal": 37,
+  "generated_at": "2026-12-09T07:06:50.051Z",
+  "totaal": 38,
   "bronnen": [
     {
       "id": "nlvp",
@@ -24,7 +24,7 @@
       "id": "atelier-neerlandais",
       "naam": "Atelier Néerlandais",
       "status": "ok",
-      "items": 3,
+      "items": 4,
       "spam_geweerd": 0,
       "feed": "https://atelierneerlandais.com/feed/",
       "diagnose": null
@@ -51,7 +51,7 @@
       "id": "neerlandia-toulouse",
       "naam": "Neerlandia Toulouse",
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "spam_geweerd": 0,
       "feed": "https://www.neerlandia.fr/?format=feed&type=rss",
       "diagnose": null
@@ -78,7 +78,7 @@
       "id": "anm",
       "naam": "ANM",
       "status": "ok",
-      "items": 3,
+      "items": 2,
       "spam_geweerd": 0,
       "feed": "https://www.a-n-m.nl/nieuws",
       "diagnose": null
@@ -139,6 +139,54 @@
     }
   ],
   "items": [
+    {
+      "bron_id": "ern-paris",
+      "bron_naam": "ERN Paris",
+      "datum": "2026-12-09",
+      "titel": "Uitzicht op woensdag 9 december",
+      "link": "https://ernparis.fr/uitzicht-op-woensdag-9-december/",
+      "excerpt": "Ruth van der Waall-Schaeffer Zich verheugen"
+    },
+    {
+      "bron_id": "atelier-neerlandais",
+      "bron_naam": "Atelier Néerlandais",
+      "datum": "2026-12-08",
+      "titel": "Stage: Strategic Development & Business Development",
+      "link": "https://atelierneerlandais.com/stage-strategic-development-business-development/",
+      "excerpt": "Stage lopen in Parijs én meebouwen aan het Atelier Néerlandais en de Nederlandse creatieve industrie? Het Atelier Néerlandais , het culturele platform van de Nederlandse ambassade in Parijs, zoekt een enthousiaste stagiair(e) Strategic Development & Business Development voor…"
+    },
+    {
+      "bron_id": "neerlandia-toulouse",
+      "bron_naam": "Neerlandia Toulouse",
+      "datum": "2026-12-08",
+      "titel": "Neerlandia uitjes groep",
+      "link": "https://www.neerlandia.fr/index.php/nl/agenda/364-neerlandia-uitjes-groep",
+      "excerpt": "Vanaf januari 2027 start de uitjesgroep met het voorstellen van uitstapjes zoals theater, bowlen, musea, film, culturele evenementen en wandelingen . Alle leden van de uitjesgroep kunnen het initiatief nemen voor een uitje of wandeling. De aankondiging van het uitje wordt…"
+    },
+    {
+      "bron_id": "ern-paris",
+      "bron_naam": "ERN Paris",
+      "datum": "2026-12-07",
+      "titel": "Zondag 7 maart – Kerkdienst (Kerk+YouTube)",
+      "link": "https://ernparis.fr/zondag-7-maart-kerkdienst-kerkyoutube/",
+      "excerpt": "Voorganger: ds. Frits de Lange Ouderling van dienst: Dianne Valenciennes Organist: nnb. Collecte: nnb. Dienst in de kerk en via YouTube Aanvang 9:45"
+    },
+    {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-12-07",
+      "titel": "Wij zijn op zoek naar seizoenswerk of een beheerdersfunctie in Frankrijk voor 2027",
+      "link": "https://www.lotgenoten.fr/wij-zijn-op-zoek-naar-seizoenswerk-of-een-beheerdersfunctie-in-frankrijk-voor-2027/",
+      "excerpt": "Wij trekken de stoute schoenen aan en willen via deze weg onszelf voorstellen. Misschien passen wij, of één van ons, wel bij wat jij/jullie organisatie voor komend seizoen voor ogen hebben. Wij zijn op zoek naar seizoenswerk of een beheerdersfunctie in Frankrijk voor 2027, en…"
+    },
+    {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-12-07",
+      "titel": "Vuurwerk afsteken? Lees eerst dit!",
+      "link": "https://www.lotgenoten.fr/vuurwerk-afsteken-lees-eerst-dit/",
+      "excerpt": "In Frankrijk gelden strenge regels voor vuurwerk, en het afsteken door particulieren is lang niet zo gebruikelijk of vrij als in Nederland . [ 1 ] Algemene regels voor particulieren. De meeste Fransen steken zelf geen vuurwerk af met Oud en Nieuw; het vuurwerk komt meestal…"
+    },
     {
       "bron_id": "nlvp",
       "bron_naam": "NLVP",
@@ -276,22 +324,6 @@
       "excerpt": "Dit professionele drietal komt komend jaar (ong. april, mei, juni) naar onze regio maar afspraak maken vanaf nu!!! Bekijk hun werk en/of volg ze op Facebook en Instagram . Maar bezoek zeker hun website: www.raaphorst.nu"
     },
     {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-11-26",
-      "titel": "Kerstversiering met machische sfeer bij Cerca Trova va 27 nov Penne d’Agenais",
-      "link": "https://www.lotgenoten.fr/kerstversiering-bij-cerca-trova-va-27-nov-penne-dagenais/",
-      "excerpt": "Vanaf vrijdag 27 november is de winkel gehuld in de mooiste kerstversiering, met een magische sfeer van zachte lichtjes, prachtige, inspirerende decoraties en originele cadeau-ideeën, om plezier te geven en jezelf te verwennen! Dus geven we je Kom op vrijdag 27 november naar…"
-    },
-    {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-11-26",
-      "titel": "Brandweer, postbodes of vuilnisophalers: wie mag bij u aan de deur een kalender verkopen?",
-      "link": "https://www.lotgenoten.fr/brandweer-postbodes-of-vuilnisophalers-wie-mag-bij-u-aan-de-deur-een-kalender-verkopen/",
-      "excerpt": "Nu de feestdagen en de jaarwisseling dichterbij komen, duikt ook een bekende traditie weer op: de verkoop van kalenders aan de voordeur. Brandweerlieden, postbodes en vuilnisophalers gaan langs de deuren om hun kalender aan te bieden. Voor verzamelaars een leuke gewoonte,…"
-    },
-    {
       "bron_id": "ern-paris",
       "bron_naam": "ERN Paris",
       "datum": "2026-11-25",
@@ -324,28 +356,12 @@
       "excerpt": "De spreker dit jaar is Lucia van Geuns. Haar lezing is getiteld “Geopolitiek van de energietransitie - een moeizaam fossiel afscheid en een onzekere duurzame toekomst”. Datum: 28 november 11:00 -..."
     },
     {
-      "bron_id": "ern-paris",
-      "bron_naam": "ERN Paris",
-      "datum": "2026-11-11",
-      "titel": "Uitzicht op woensdag 11 november",
-      "link": "https://ernparis.fr/uitzicht-op-woensdag-11-november/",
-      "excerpt": "Ruth van der Waall-Schaeffer Een nieuwe wereld"
-    },
-    {
       "bron_id": "bourgondische-zaken",
       "bron_naam": "Bourgondische Zaken",
       "datum": "2026-11-08",
       "titel": "Laatste loodjes voor de Bibracte Ultra!",
       "link": "https://bourgondischezaken.com/laatste-loodjes-voor-de-bibracte-ultra/",
       "excerpt": "Tekst & beeld: Maaike Lijding Op zaterdag 14 november staat Jip Valentijn aan de start van de 100 kilometer lange Bibracte Ultra. De afgelopen maanden heeft hij hard getraind om zo goed mogelijk voorbereid aan de start te verschijnen. We volgden Jip al eerder in BZ-magazine.…"
-    },
-    {
-      "bron_id": "ern-paris",
-      "bron_naam": "ERN Paris",
-      "datum": "2026-11-07",
-      "titel": "Zondag 7 februari – Kerkdienst (Kerk+YouTube)",
-      "link": "https://ernparis.fr/zondag-7-februari-kerkdienst-kerkyoutube/",
-      "excerpt": "Voorganger: ds. Aafke Zaal Ouderling van dienst: Dianne Valenciennes Organist: nnb. Collecte: nnb. Dienst in de kerk en via YouTube Aanvang 9:45"
     },
     {
       "bron_id": "nvlr",
@@ -426,14 +442,6 @@
       "titel": "Atelier Néerlandais netwerk-event @DDW",
       "link": "https://atelierneerlandais.com/atelier-neerlandais-netwerk-event-ddw-2/",
       "excerpt": "Op 17 oktober a.s. organiseert het Atelier Néerlandais een netwerk-event tijdens de Dutch Design Week in Eindhoven. Dit is een kans om andere makers, ondernemers en creatievelingen te ontmoeten en te ontdekken wat het Atelier Néerlandais voor jou kan betekenen. Kom vooral…"
-    },
-    {
-      "bron_id": "anm",
-      "bron_naam": "ANM",
-      "datum": "2026-10-08",
-      "titel": "Winter-opening Jardin de Sculptures, Fayence",
-      "link": "https://www.a-n-m.nl/nieuws/winter-opening-jardin-de-sculptures-fayence",
-      "excerpt": "De zomers zijn altijd warm in Zuid Frankrijk maar de afgelopen zomer steeg het kwik langdurig wel heel enthousiast. Het gevolg was, dat de Jardin de Sculptures, na twee succesvolle expositie..."
     }
   ]
 }
