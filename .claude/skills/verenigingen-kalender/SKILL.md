@@ -28,7 +28,7 @@ Statische tool (GitHub Pages) met data in `data/verenigingen.json`. `scripts/upd
 1. Bereikbaarheid vanaf GitHub Actions testen met een tijdelijke `workflow_dispatch`-workflow (curl met de user-agent, per URL status, server, cf-ray, cf-mitigated, challenge-marker). Twee runs, andere runner. Slagen = 200, geen challenge. Faalt het: stoppen en rapporteren. Testworkflow daarna verwijderen.
 2. Pagina's lokaal ophalen en de structuur bekijken (og:description, paginatekst, links). Eerst een deterministische parser overwegen.
 3. Bron in het script zetten, buiten de `ANTHROPIC_API_KEY`-poort als er geen AI nodig is. Health-type en `bronRegel` bijwerken.
-4. Bronrecord in `verenigingen.json` bijwerken (`agenda_url`, `agenda_toegankelijkheid`, `opmerking`).
+4. Bronrecord in `verenigingen.json` bijwerken (`agenda_url`, `agenda_toegankelijkheid`, `opmerking`; let op: `opmerking` is publieke tekst op de tegels en in de kalender, interne notities over scraper, parser, feed of audit horen in `beheernotitie`, dat nergens wordt getoond).
 5. Parser testen op de echte pagina's, daarna de workflow `update-kalender.yml` laten draaien en live controleren (raw `main` en de Pages-URL): aantal events, datum, tijd, plaats, link. Eventuele verlopen of overgeslagen evenementen moeten in het log staan.
 6. Les toevoegen aan `lessen-uit-incidenten.md`.
 
@@ -42,7 +42,7 @@ Controle per vereniging, in deze volgorde, en stop zodra iets werkt:
 4. Nieuwsbrief-archief of PDF-agenda.
 5. Alleen Facebook of niets: label klopt, niet scrapen, wel noteren.
 
-Uitkomst audit 25-10-2026 (details in het veld `opmerking` per bronrecord):
+Uitkomst audit 25-10-2026 (details in het veld `beheernotitie` per bronrecord):
 - Gebouwd op 25-10-2026: latulipe (JSON-feed `leden.latulipe.net/api/agenda.json.php?month=YYYY-MM`, 4 maanden, terugkerende reeksen met `series_id` blijven buiten de events want die staan in `terugkerende_activiteiten`) en dbcra (lijst "Planning DBCRA <jaar>", jaar uit de kop, tijd en plaats ontbreken, titel krijgt "(datum onder voorbehoud)"). Beide staan in `DETERMINISTISCHE_HANDLERS`: een nieuwe parser daar registreren en in `WEB_BRONNEN` met `handler` zetten.
 - Eerst onderzoeken: bourgondische-zaken (agendabourgogne.nl laadt client-side, onderliggende API zoeken).
 - Label klopt, geen events: aneas, cmunf, nederlands-ondersteuningsfonds, nvso, praatje, clcv (iCal leeg), fanf (alleen doorlopende lessen).

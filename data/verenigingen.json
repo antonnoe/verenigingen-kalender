@@ -23,7 +23,8 @@
       "status": "actief",
       "agenda_toegankelijkheid": "beperkt",
       "contact": null,
-      "opmerking": "Koepelorganisatie van ca. 17 Nederlandse verenigingen in Frankrijk. Biedt zelf Franse les, webinars, juridisch advies. Meeste activiteiten alleen voor leden zichtbaar. Audit 25-10-2026: de lijst bevat alleen doorlopende lessen (Franse lessen, 'nog bezig tot 20 juli'), geen gedateerde evenementen; 0 events klopt op dit moment.",
+      "opmerking": "Koepelorganisatie van ca. 17 Nederlandse verenigingen in Frankrijk. Biedt zelf Franse les, webinars, juridisch advies. Meeste activiteiten alleen voor leden zichtbaar.",
+      "beheernotitie": "Koepelorganisatie van ca. 17 Nederlandse verenigingen in Frankrijk. Biedt zelf Franse les, webinars, juridisch advies. Meeste activiteiten alleen voor leden zichtbaar. Audit 25-10-2026: de lijst bevat alleen doorlopende lessen (Franse lessen, 'nog bezig tot 20 juli'), geen gedateerde evenementen; 0 events klopt op dit moment.",
       "events": [],
       "rubriek": "hulporganisatie"
     },
@@ -371,7 +372,8 @@
       "status": "actief",
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": null,
-      "opmerking": "Publiceert events per maand als blogposts",
+      "opmerking": "Publiceert de activiteiten per maand op de eigen website.",
+      "beheernotitie": "Publiceert events per maand als blogposts",
       "events": [
         {
           "datum": "2027-01-21",
@@ -405,7 +407,8 @@
       "status": "actief",
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": "secretarislatulipe@gmail.com",
-      "opmerking": "Agendapagina laadt een publieke JSON-feed per maand (leden.latulipe.net/api/agenda.json.php?month=YYYY-MM); de scraper leest die feed voor de huidige en de drie volgende maanden. Terugkerende reeksen (golf, wandelen, petanque, clubborrel) staan onder terugkerende_activiteiten en komen niet als losse events. Beschrijvingen worden niet overgenomen (bevatten namen en mailadressen).",
+      "opmerking": "Terugkerende activiteiten zijn onder meer golf, wandelen, petanque en de clubborrel.",
+      "beheernotitie": "Agendapagina laadt een publieke JSON-feed per maand (leden.latulipe.net/api/agenda.json.php?month=YYYY-MM); de scraper leest die feed voor de huidige en de drie volgende maanden. Terugkerende reeksen (golf, wandelen, petanque, clubborrel) staan onder terugkerende_activiteiten en komen niet als losse events. Beschrijvingen worden niet overgenomen (bevatten namen en mailadressen).",
       "terugkerende_activiteiten": [
         {
           "activiteit": "Golf",
@@ -623,7 +626,8 @@
       "status": "actief",
       "agenda_toegankelijkheid": "geen_online_agenda",
       "contact": null,
-      "opmerking": "Heeft website bourgondischezaken.com en agenda-platform agendabourgogne.nl. Events zijn echter niet gestructureerd ophaalbaar (regio-agenda met gemengde bron, of inlog-vereisten). Meest recente activiteiten worden via nieuwsbrief en Facebook gedeeld. Audit 25-10-2026: agendabourgogne.nl is een regio-agenda die client-side laadt (Vue); in de HTML staat één evenement (derde partij, 13 tot 15 november). Filter 'bz-activiteit' voor eigen activiteiten bestaat, maar de HTML levert geen lijst. Niet ophaalbaar zonder onderliggende API te vinden; de nieuwsberichten op bourgondischezaken.com/nieuws noemen soms een evenement met datum.",
+      "opmerking": "Heeft website bourgondischezaken.com en agenda-platform agendabourgogne.nl. Recente activiteiten worden via nieuwsbrief en Facebook gedeeld; het nieuws op bourgondischezaken.com/nieuws noemt soms een evenement met datum.",
+      "beheernotitie": "Heeft website bourgondischezaken.com en agenda-platform agendabourgogne.nl. Events zijn echter niet gestructureerd ophaalbaar (regio-agenda met gemengde bron, of inlog-vereisten). Meest recente activiteiten worden via nieuwsbrief en Facebook gedeeld. Audit 25-10-2026: agendabourgogne.nl is een regio-agenda die client-side laadt (Vue); in de HTML staat één evenement (derde partij, 13 tot 15 november). Filter 'bz-activiteit' voor eigen activiteiten bestaat, maar de HTML levert geen lijst. Niet ophaalbaar zonder onderliggende API te vinden; de nieuwsberichten op bourgondischezaken.com/nieuws noemen soms een evenement met datum.",
       "events": [],
       "rubriek": "regionaal"
     },
@@ -733,7 +737,8 @@
       "status": "actief",
       "agenda_toegankelijkheid": "webpagina",
       "contact": null,
-      "opmerking": "Publieke lijst 'Planning DBCRA <jaar>' op dbcra.nl/nederlandse-club-lyon (jaar in de kop). Alleen datum en titel; tijd en plaats volgen via persoonlijke uitnodiging en de datums zijn volgens de pagina nog niet definitief, daarom staat 'datum onder voorbehoud' bij de titel. Gelezen door een deterministische parser.",
+      "opmerking": "Planning DBCRA op dbcra.nl/nederlandse-club-lyon, met alleen datum en titel. Tijd en plaats volgen via persoonlijke uitnodiging en de datums zijn volgens de pagina nog niet definitief, daarom staat 'datum onder voorbehoud' bij de titel.",
+      "beheernotitie": "Publieke lijst 'Planning DBCRA <jaar>' op dbcra.nl/nederlandse-club-lyon (jaar in de kop). Alleen datum en titel; tijd en plaats volgen via persoonlijke uitnodiging en de datums zijn volgens de pagina nog niet definitief, daarom staat 'datum onder voorbehoud' bij de titel. Gelezen door een deterministische parser.",
       "events": [
         {
           "titel": "DBCRA Kerstdiner (datum onder voorbehoud)",
@@ -759,7 +764,8 @@
       "status": "actief",
       "agenda_toegankelijkheid": "geen_online_agenda",
       "contact": "Hans de Bruin, 19 rue Philippe Grass, 67000 Strasbourg",
-      "opmerking": "Geen online agenda. Info via periodiek 'De Rommelpot' (laatste online editie: december 2020). Maandelijkse borrelavond en excursies worden intern gecommuniceerd. ~100 betalende leden/gezinnen. Audit 25-10-2026: site is een verouderd WebAcappella-ontwerp (2022) zonder agenda of evenementen; label klopt.",
+      "opmerking": "Geen online agenda. Info via periodiek 'De Rommelpot' (laatste online editie: december 2020). Maandelijkse borrelavond en excursies worden intern gecommuniceerd. ~100 betalende leden/gezinnen.",
+      "beheernotitie": "Geen online agenda. Info via periodiek 'De Rommelpot' (laatste online editie: december 2020). Maandelijkse borrelavond en excursies worden intern gecommuniceerd. ~100 betalende leden/gezinnen. Audit 25-10-2026: site is een verouderd WebAcappella-ontwerp (2022) zonder agenda of evenementen; label klopt.",
       "events": [],
       "rubriek": "regionaal"
     },
@@ -816,7 +822,8 @@
       "fanf_lid": true,
       "status": "actief",
       "agenda_toegankelijkheid": "webpagina",
-      "opmerking": "Gezelligheidsvereniging voor Nederlanders en liefhebbers van Nederland in en om Lille. Geen agendapagina: de startpagina linkt losse activiteitenpagina's; datum en tijd worden daaruit gelezen, het jaar wordt afgeleid uit de weekdag.",
+      "opmerking": "Gezelligheidsvereniging voor Nederlanders en liefhebbers van Nederland in en om Lille. Geen agendapagina: de startpagina linkt losse activiteitenpagina's.",
+      "beheernotitie": "Gezelligheidsvereniging voor Nederlanders en liefhebbers van Nederland in en om Lille. Geen agendapagina: de startpagina linkt losse activiteitenpagina's; datum en tijd worden daaruit gelezen, het jaar wordt afgeleid uit de weekdag.",
       "events": [
         {
           "titel": "Sinterkerstborrel met quiz",
@@ -876,7 +883,8 @@
       "fanf_lid": true,
       "status": "actief",
       "agenda_toegankelijkheid": "facebook_only",
-      "opmerking": "Alleen Facebook-pagina. Events niet publiek verifieerbaar zonder login.",
+      "opmerking": "Alleen Facebook-pagina; de activiteiten zijn zonder inloggen niet te zien.",
+      "beheernotitie": "Alleen Facebook-pagina. Events niet publiek verifieerbaar zonder login.",
       "events": [],
       "contact": "cnm.nvm@orange.fr",
       "rubriek": "regionaal"
@@ -893,7 +901,8 @@
       "fanf_lid": true,
       "status": "actief",
       "agenda_toegankelijkheid": "geen_eventkalender",
-      "opmerking": "Nederlands taal- en cultuuronderwijs. Geen eventkalender, lescurriculum. Audit 25-10-2026: homepage toont alleen verlopen cursusberichten (2025), geen kalender; label klopt.",
+      "opmerking": "Nederlands taal- en cultuuronderwijs. Geen eventkalender, lescurriculum.",
+      "beheernotitie": "Nederlands taal- en cultuuronderwijs. Geen eventkalender, lescurriculum. Audit 25-10-2026: homepage toont alleen verlopen cursusberichten (2025), geen kalender; label klopt.",
       "events": [],
       "rubriek": "regionaal"
     },
@@ -927,7 +936,8 @@
       "status": "actief",
       "agenda_toegankelijkheid": "geen_online_agenda",
       "contact": "contact@aneas.fr",
-      "opmerking": "Association Néerlandaise Entre Aide Sociale. Ondersteuning aan Nederlanders in Frankrijk die hulp nodig hebben. Audit 25-10-2026: startpagina en nieuwsbrief-archief tonen geen agenda; het archief gaf HTTP 500. Label klopt.",
+      "opmerking": "Association Néerlandaise Entre Aide Sociale. Ondersteuning aan Nederlanders in Frankrijk die hulp nodig hebben.",
+      "beheernotitie": "Association Néerlandaise Entre Aide Sociale. Ondersteuning aan Nederlanders in Frankrijk die hulp nodig hebben. Audit 25-10-2026: startpagina en nieuwsbrief-archief tonen geen agenda; het archief gaf HTTP 500. Label klopt.",
       "rubriek": "hulporganisatie",
       "events": []
     },
@@ -944,7 +954,8 @@
       "status": "actief",
       "agenda_toegankelijkheid": "geen_online_agenda",
       "contact": "nlondersteuningsfonds@gmail.com",
-      "opmerking": "Helpt sinds 1967 landgenoten met financiële of sociale problemen in Zuid-Frankrijk. Voor mensen zonder andere opties. Audit 25-10-2026: geen agenda of evenementen op de site; label klopt.",
+      "opmerking": "Helpt sinds 1967 landgenoten met financiële of sociale problemen in Zuid-Frankrijk. Voor mensen zonder andere opties.",
+      "beheernotitie": "Helpt sinds 1967 landgenoten met financiële of sociale problemen in Zuid-Frankrijk. Voor mensen zonder andere opties. Audit 25-10-2026: geen agenda of evenementen op de site; label klopt.",
       "rubriek": "hulporganisatie",
       "events": []
     },
@@ -961,7 +972,8 @@
       "status": "actief",
       "agenda_toegankelijkheid": "geen_online_agenda",
       "contact": "juridique@clcv85.com",
-      "opmerking": "Franse consumentenvereniging, vestiging Vendée. Maria Jacobs helpt met consumentenrecht wanneer bedrijf in Frankrijk gevestigd is. Audit 25-10-2026: de opgegeven Nederlandstalige pagina geeft 404; de iCal-feed (/events/?ical=1) bestaat maar is leeg. Geen events.",
+      "opmerking": "Franse consumentenvereniging, vestiging Vendée. Maria Jacobs helpt met consumentenrecht wanneer bedrijf in Frankrijk gevestigd is.",
+      "beheernotitie": "Franse consumentenvereniging, vestiging Vendée. Maria Jacobs helpt met consumentenrecht wanneer bedrijf in Frankrijk gevestigd is. Audit 25-10-2026: de opgegeven Nederlandstalige pagina geeft 404; de iCal-feed (/events/?ical=1) bestaat maar is leeg. Geen events.",
       "rubriek": "hulporganisatie",
       "events": []
     },
@@ -978,7 +990,8 @@
       "status": "actief",
       "agenda_toegankelijkheid": "geen_online_agenda",
       "contact": null,
-      "opmerking": "Opgericht 2000 voor collectieve ziektekostenverzekering. Meer dan 1200 leden in 2023. Faciliteert collectieve verzekeringen voor Nederlanders in Frankrijk. Audit 25-10-2026: alleen nieuwsberichten (verzekeringsnieuws), geen evenementen; label klopt.",
+      "opmerking": "Opgericht 2000 voor collectieve ziektekostenverzekering. Meer dan 1200 leden in 2023. Faciliteert collectieve verzekeringen voor Nederlanders in Frankrijk.",
+      "beheernotitie": "Opgericht 2000 voor collectieve ziektekostenverzekering. Meer dan 1200 leden in 2023. Faciliteert collectieve verzekeringen voor Nederlanders in Frankrijk. Audit 25-10-2026: alleen nieuwsberichten (verzekeringsnieuws), geen evenementen; label klopt.",
       "rubriek": "collectiviteit",
       "events": []
     },
