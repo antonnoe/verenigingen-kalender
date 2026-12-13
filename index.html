@@ -738,6 +738,71 @@
       .tab-btn { padding: 9px 12px; font-size: .82rem; }
       .ver-grid { grid-template-columns: 1fr; }
     }
+
+    /* ── MOBIEL (smalle schermen, ook ingebed in iframe) ──
+       Alleen onder 600px: leesbare tekst (min. 14px lopend, nooit onder 12px)
+       en tikdoelen van minimaal 40px. Desktop blijft ongewijzigd. */
+    @media (max-width: 600px) {
+      .container { padding: 16px 12px 32px; }
+      .site-header p { font-size: .9rem; }
+      .site-header .versie { font-size: .75rem; }
+      .info-btn { width: 40px; height: 40px; font-size: 1.1rem; }
+      .tab-btn { min-height: 44px; padding: 9px 14px; font-size: .9rem; }
+      .filter-group label { font-size: .8rem; }
+      .filter-group select { min-height: 44px; font-size: 1rem; padding: 8px 12px; }
+      .month-group h2 { font-size: 1.1rem; }
+      .event-card { gap: 12px; padding: 10px 12px; margin-bottom: 6px; align-items: flex-start; }
+      .event-date { width: 52px; padding: 4px 0; }
+      .event-date .day-name, .event-date .month-name,
+      .nieuws-date .month-name { font-size: .78rem; }
+      .event-date .day-num, .nieuws-date .day-num { font-size: 1.3rem; }
+      .nieuws-date { width: 52px; }
+      .event-date-recurring .day-name { font-size: 1.05rem; }
+      .event-title { font-size: 1rem; line-height: 1.35; margin-bottom: 3px; }
+      .event-meta { font-size: .9rem; line-height: 1.5; gap: 2px 4px; }
+      .type-badge, .nieuws-bron-badge { font-size: .78rem; padding: 2px 7px; }
+      .nieuws-intro { font-size: .9rem; }
+      .nieuws-card { gap: 12px; padding: 12px; margin-bottom: 6px; }
+      .nieuws-titel { font-size: 1rem; }
+      .nieuws-excerpt { font-size: .9rem; line-height: 1.55; }
+      .kaart-intro { font-size: .9rem; }
+      .leaflet-popup-content { font-size: .95rem; }
+      .leaflet-popup-content strong { font-size: 1rem; }
+      .leaflet-popup-content .popup-locatie { font-size: .85rem; }
+      .leaflet-popup-content a { font-size: .9rem; display: inline-block; padding: 10px 0; }
+      .leaflet-popup-content div[style] { font-size: .9rem !important; }
+      .kaart-label .label-regel { font-size: 12px; }
+      .kaart-label .label-regel .label-icoon { font-size: 12px; }
+      .leaflet-bar a { width: 40px !important; height: 40px !important; line-height: 40px !important; }
+      .leaflet-control-attribution { font-size: 12px; }
+      .leaflet-control-attribution a { display: inline-block; padding: 12px 3px; }
+      .ver-card { padding: 16px; }
+      .ver-card h3 { font-size: 1.05rem; }
+      .ver-abbr, .ver-geen-info { font-size: .85rem; }
+      .ver-detail { font-size: .9rem; }
+      .ver-beschrijving { font-size: .9rem; }
+      .ver-buttons { gap: 10px; }
+      .ver-link { min-height: 44px; display: inline-flex; align-items: center; font-size: .9rem; padding: 6px 14px; }
+      .ver-link-contact { padding: 5px 13px; }
+      .zonder-events h2 { font-size: 1.1rem; }
+      .zonder-subtitle, .zl-name { font-size: .95rem; }
+      .zl-info { font-size: .9rem; }
+      .missing-cta { padding: 16px; }
+      .missing-cta h3 { font-size: 1.05rem; }
+      .missing-cta p { font-size: .95rem; }
+      .missing-cta-btn { min-height: 44px; padding: 11px 18px; font-size: .95rem; }
+      .meta-info { font-size: .88rem; }
+      .cta-block { padding: 1.4rem 1rem; }
+      .cta-block p { font-size: 1rem; }
+      .cta-block .cta-btn { min-height: 44px; font-size: 1rem; }
+      .empty-state, .nieuws-leeg, .loading { font-size: 1rem; }
+      .info-overlay { padding: 12px 8px; }
+      .info-modal { margin: 16px auto; padding: 22px 18px; }
+      .info-modal h2 { font-size: 1.2rem; }
+      .info-modal h3 { font-size: 1rem; }
+      .info-modal p { font-size: .95rem; }
+      .info-close { width: 44px; height: 44px; top: 4px; right: 4px; font-size: 1.6rem; }
+    }
   </style>
 </head>
 <body>
