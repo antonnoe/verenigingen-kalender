@@ -9,3 +9,6 @@
 
 ## Interne notities als publieke tekst (13-12-2026)
 Het veld `opmerking` in `data/verenigingen.json` wordt op de tegels en in de kalender getoond. Er stonden notities in als "de scraper leest die feed", "Audit 25-10-2026 ... label klopt" en "Gelezen door een deterministische parser". Les: `opmerking` is alleen publieke tekst; alles voor beheer gaat in `beheernotitie` (wordt nergens getoond).
+
+## Namen en adressen van particulieren in publieke velden (13-12-2026)
+In `opmerking`, `contact` en `plaats` stonden namen, woonadressen en privé-mailadressen van particulieren (AVG). Opgeruimd, en `privacyFilterVereniging` in `scripts/update-events.js` houdt woonadressen, telefoonnummers, bankgegevens en `contact` met naam of adres voortaan uit de data. Les: het filter vangt patronen, geen losse namen; bij elke handmatige wijziging van een bronrecord `opmerking`, `contact` en `plaats` nalopen op personen. De git-geschiedenis bevat de oude waarden nog.

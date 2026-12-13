@@ -45,6 +45,7 @@ Bron: `.claude/skills/verenigingen-kalender/SKILL.md` en `lessen-uit-incidenten.
 - Datum verplicht, tijd niet. Jaar ontbreekt: afleiden uit de weekdag of de eerstvolgende toekomstige datum, lukt dat niet dan overslaan en loggen, nooit gokken.
 - Verlopen evenementen niet overnemen. De eventlink is de pagina of het bericht van het evenement zelf.
 - Nooit overnemen: IBAN, RIB, BIC, telefoonnummers, e-mailadressen, namen van particulieren. Thuisadres wordt alleen de plaats.
+- Het privacyfilter in `scripts/update-events.js` (`privacyFilterVereniging`) draait voor elke schrijfactie op alle bronnen en op de handmatige velden: huisadressen worden de plaats, `contact` met meer dan één kaal e-mailadres vervalt, zinnen met telefoon, bankgegevens of adres uit `opmerking` en `beheernotitie` vervallen. Namen van particulieren herkent het filter niet; die haal je handmatig weg. Zonder bruikbaar contact: "contact via het bestuur" in `opmerking`, `contact` op `null`.
 - Een bron met 0 evenementen terwijl de site pagina's linkt is een waarschuwing in `health.json`, nooit "ok".
 - Verkeer minimaal, met de vaste user-agent en pauzes tussen verzoeken. Bij een blokkade niet omheen werken (geen proxy, geen andere route), rapporteren en de live test als openstaand melden.
 - Kies het goedkoopste bronnentype dat werkt. Web-extractie via een model alleen als iCal, WordPress/RSS en een deterministische parser niet kunnen, en dan blijft bronanker-verificatie aan.

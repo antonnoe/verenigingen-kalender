@@ -53,7 +53,7 @@
         {
           "datum": "2026-12-19",
           "titel": "Kerstborrel te Beaufort",
-          "plaats": "6 Chemin des Orchidees Beaufort",
+          "plaats": "Beaufort",
           "tijd": "14:00-17:00",
           "type": "informatief",
           "bron": "https://www.nvlr.eu/_ical/public.ics"
@@ -93,7 +93,7 @@
         {
           "datum": "2027-01-16",
           "titel": "Indische rijsttafel in la Livinière!",
-          "plaats": "5, Impasse de Parignoles 34210 La Livinière",
+          "plaats": "La Livinière",
           "tijd": "13:00-17:00",
           "type": "sociaal",
           "bron": "https://www.nvlr.eu/_ical/public.ics"
@@ -101,7 +101,7 @@
         {
           "datum": "2027-01-24",
           "titel": "&#39;Vegan’ vraagt om meer kennis en inzicht",
-          "plaats": "36 Av. de la Gare Nissan lez Enserune",
+          "plaats": "Nissan lez Enserune",
           "tijd": "14:00-16:00",
           "type": "sociaal",
           "bron": "https://www.nvlr.eu/_ical/public.ics"
@@ -109,7 +109,7 @@
         {
           "datum": "2027-02-14",
           "titel": "WINTER-BBQ NVLR – 14 februari",
-          "plaats": "134 Chemin du Jardin Haut, Villemagne-l’Argentiere",
+          "plaats": "Villemagne-l’Argentiere",
           "tijd": "11:30-18:00",
           "type": "sociaal",
           "bron": "https://www.nvlr.eu/_ical/public.ics"
@@ -117,7 +117,7 @@
         {
           "datum": "2027-02-28",
           "titel": "Slim voorbereid op een noodsituatie",
-          "plaats": "36 Av. de la Gare Nissan lez Enserune",
+          "plaats": "Nissan lez Enserune",
           "tijd": "14:00-16:00",
           "type": "informatief",
           "bron": "https://www.nvlr.eu/_ical/public.ics"
@@ -125,7 +125,7 @@
         {
           "datum": "2027-05-16",
           "titel": "Lezing positief denken",
-          "plaats": "42, avenue du Languedoc 11700 Azille",
+          "plaats": "Azille",
           "tijd": "14:00-16:00",
           "type": "cultureel",
           "bron": "https://www.nvlr.eu/_ical/public.ics"
@@ -141,7 +141,7 @@
         {
           "datum": "2027-06-13",
           "titel": "Lezing Wat doet muziek met ons!",
-          "plaats": "42, avenue du Languedoc 11700 Azille",
+          "plaats": "Azille",
           "tijd": "14:00-16:00",
           "type": "cultureel",
           "bron": "https://www.nvlr.eu/_ical/public.ics"
@@ -763,8 +763,8 @@
       "fanf_lid": true,
       "status": "actief",
       "agenda_toegankelijkheid": "geen_online_agenda",
-      "contact": "Hans de Bruin, 19 rue Philippe Grass, 67000 Strasbourg",
-      "opmerking": "Geen online agenda. Info via periodiek 'De Rommelpot' (laatste online editie: december 2020). Maandelijkse borrelavond en excursies worden intern gecommuniceerd. ~100 betalende leden/gezinnen.",
+      "contact": null,
+      "opmerking": "Geen online agenda. Info via periodiek 'De Rommelpot' (laatste online editie: december 2020). Maandelijkse borrelavond en excursies worden intern gecommuniceerd. ~100 betalende leden/gezinnen. Contact via het bestuur.",
       "beheernotitie": "Geen online agenda. Info via periodiek 'De Rommelpot' (laatste online editie: december 2020). Maandelijkse borrelavond en excursies worden intern gecommuniceerd. ~100 betalende leden/gezinnen. Audit 25-10-2026: site is een verouderd WebAcappella-ontwerp (2022) zonder agenda of evenementen; label klopt.",
       "events": [],
       "rubriek": "regionaal"
@@ -849,8 +849,8 @@
       "fanf_lid": true,
       "status": "onbekend",
       "agenda_toegankelijkheid": "geen_website",
-      "contact": "W. Bakker, 01220 Divonne-les-Bains, wimbakker54@gmail.com",
-      "opmerking": "Geen website.",
+      "contact": null,
+      "opmerking": "Geen website. Contact via het bestuur.",
       "events": [],
       "rubriek": "regionaal"
     },
@@ -972,8 +972,8 @@
       "status": "actief",
       "agenda_toegankelijkheid": "geen_online_agenda",
       "contact": "juridique@clcv85.com",
-      "opmerking": "Franse consumentenvereniging, vestiging Vendée. Maria Jacobs helpt met consumentenrecht wanneer bedrijf in Frankrijk gevestigd is.",
-      "beheernotitie": "Franse consumentenvereniging, vestiging Vendée. Maria Jacobs helpt met consumentenrecht wanneer bedrijf in Frankrijk gevestigd is. Audit 25-10-2026: de opgegeven Nederlandstalige pagina geeft 404; de iCal-feed (/events/?ical=1) bestaat maar is leeg. Geen events.",
+      "opmerking": "Franse consumentenvereniging, vestiging Vendée. Helpt met consumentenrecht wanneer bedrijf in Frankrijk gevestigd is.",
+      "beheernotitie": "Franse consumentenvereniging, vestiging Vendée. Een medewerker helpt met consumentenrecht wanneer bedrijf in Frankrijk gevestigd is. Audit 25-10-2026: de opgegeven Nederlandstalige pagina geeft 404; de iCal-feed (/events/?ical=1) bestaat maar is leeg. Geen events.",
       "rubriek": "hulporganisatie",
       "events": []
     },
@@ -1007,8 +1007,8 @@
       "fanf_lid": false,
       "status": "actief",
       "agenda_toegankelijkheid": "geen_website",
-      "contact": "emjohu@neuf.fr",
-      "opmerking": "Contactpersoon: Nicole Schippers, 4b, rue de la Forêt, 27690 LÉRY.",
+      "contact": null,
+      "opmerking": "Contact via het bestuur.",
       "rubriek": "regionaal",
       "events": []
     },
@@ -1025,7 +1025,7 @@
       "status": "actief",
       "agenda_toegankelijkheid": "geen_online_agenda",
       "contact": "meetbergerac@gmail.com",
-      "opmerking": "Informele groep (geen vereniging: geen bestuur, geen contributie, geen deelnameverplichting) voor Nederlandstaligen binnen ca. 45 km rond Bergerac. Maandelijkse ontmoeting op de eerste donderdag in Restaurant l'Estela, Saint-Nexans: okt-mrt overdag (lunch, aanvang ca. 12:00 uur), apr-sep 's avonds (borrel + diner, aanvang ca. 18:00 uur). Reserveren voor de ontmoeting zelf is niet nodig; voor de afsluitende maaltijd (ca. €20 incl. wijn) wel, via een mail die in het voorafgaande weekend wordt rondgestuurd. Aanmelden en informatie: mail naar meetbergerac@gmail.com (contactpersoon Hans van Driel).",
+      "opmerking": "Informele groep (geen vereniging: geen bestuur, geen contributie, geen deelnameverplichting) voor Nederlandstaligen binnen ca. 45 km rond Bergerac. Maandelijkse ontmoeting op de eerste donderdag in Restaurant l'Estela, Saint-Nexans: okt-mrt overdag (lunch, aanvang ca. 12:00 uur), apr-sep 's avonds (borrel + diner, aanvang ca. 18:00 uur). Reserveren voor de ontmoeting zelf is niet nodig; voor de afsluitende maaltijd (ca. €20 incl. wijn) wel, via een mail die in het voorafgaande weekend wordt rondgestuurd. Aanmelden en informatie: mail naar meetbergerac@gmail.com.",
       "rubriek": "regionaal",
       "events": [
         {

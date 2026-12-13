@@ -598,6 +598,14 @@ async function main() {
     }
   });
 
+  // ── 3a2. Privacyfilter: geen thuisadressen, particuliere contactgegevens of telefoonnummers publiceren ──
+  data.verenigingen.forEach(function (ver) {
+    var t = privacyFilterVereniging(ver);
+    if (t.contact + t.tekst + t.plaats > 0) {
+      console.log(`  \u26a0 Privacyfilter ${ver.id}: contact ${t.contact}, tekstvelden ${t.tekst}, plaatsen ${t.plaats} aangepast`);
+    }
+  });
+
   // ── 3b. Nieuws van de verenigingen (RSS) ──
   console.log('\n\u2500\u2500 Nieuwsfeeds ophalen \u2500\u2500');
   var nieuwsSamenvatting = null;
@@ -1334,6 +1342,7 @@ REGELS:
 - De datum en titel staan al vast; die geef je NIET terug en wijzig je NIET.
 - "bron_tekst": letterlijk citaat (max 150 tekens) uit de posttekst van DAT event waarin de plaats en/of tijd staat. Exact kopiëren, niet herformuleren.
 - Staat er geen plaats of tijd in de tekst: gebruik "niet vermeld" en laat bron_tekst leeg.
+- Privacy: bij een woonadres van een particulier alleen de plaats noemen (geen straat of huisnummer), nooit namen, telefoonnummers of e-mailadressen van personen.
 - Tijd noteren als HH:MM of HH:MM-HH:MM ("half elf" = 10:30).
 
 OUTPUT: alleen een JSON array, één object per event, in dezelfde volgorde:
@@ -1483,7 +1492,7 @@ OUTPUTFORMAAT:
   {
     "datum": "YYYY-MM-DD",
     "titel": "korte naam van het event (max 80 tekens)",
-    "plaats": "locatie of 'niet vermeld'",
+    "plaats": "locatie of 'niet vermeld' (zaaknaam of plaats; bij een woonadres van een particulier alleen de plaats, nooit straat en huisnummer)",
     "tijd": "HH:MM of HH:MM-HH:MM of 'niet vermeld'",
     "type": "sociaal|sportief|cultureel|informatief|bestuurlijk|zakelijk|kerkdienst",
     "bron_tekst": "LETTERLIJK citaat uit de HTML hierboven (max 150 tekens) waarin de datum van dit event staat. Kopieer exact, karakter voor karakter, inclusief de datumnotatie zoals die op de pagina staat. Niet parafraseren, niet vertalen, niet herformatteren."
@@ -1859,6 +1868,75 @@ function schoonCercleTitel(titel) {
   var s = String(titel || '').replace(/^\s*(?:aanmelden|info)\s+/i, '').replace(/\s+/g, ' ').trim();
   if (/@|\d{2}[\s.]?\d{2}[\s.]?\d{2}[\s.]?\d{2}[\s.]?\d{2}/.test(s)) return '';
   return s ? s.charAt(0).toUpperCase() + s.slice(1) : '';
+}
+
+// ── Privacyfilter (AVG) ──
+// Alles wat in data/verenigingen.json belandt is publiek (tegels, kalender, ruwe JSON op Pages).
+// Dit filter draait vóór het wegschrijven op alle bronnen (iCal, parsers, AI) en op de
+// handmatig onderhouden velden. Het vangt adressen met huisnummer, telefoonnummers,
+// IBAN/RIB/BIC, "contactpersoon <naam>" en contactvelden met meer dan één kaal e-mailadres.
+// Losse namen van particulieren kan een script niet betrouwbaar herkennen: die blijven
+// een zaak van de controle (zie lessen-uit-incidenten.md).
+const PUBLIEKE_ADRES_BRONNEN = ['ern-paris', 'atelier-neerlandais']; // instellingen: kerk en ambassadeplatform
+const STRAAT_WOORD = '(?:rue|avenue|av\\.?|bd|boulevard|place|chemin|all[ée]e|impasse|route|quai|cours|square|lieu[- ]dit|straat|laan|weg)';
+const ADRES_MET_NUMMER_RE = new RegExp('(?:^|[\\s,(])\\d+\\s*(?:bis|ter|[a-z])?\\s*,?\\s*' + STRAAT_WOORD + '(?=[\\s,.])', 'i');
+const ADRES_AAN_BEGIN_RE = new RegExp('^\\s*\\d+\\s*(?:bis|ter|[a-z])?\\s*,?\\s*' + STRAAT_WOORD + '(?=[\\s,.])', 'i');
+const TELEFOON_RE = /(?:\+|00)\d[\d .\-]{7,}\d|\b0\d(?:[\s.\-]?\d{2}){4}\b|\b0\d{9}\b/;
+const BANK_RE = /\b[A-Z]{2}\d{2}(?:\s?[A-Z0-9]{4}){3,}\b|\bIBAN\b|\bRIB\b|\bBIC\b/;
+const KAAL_EMAIL_RE = /^[^\s@,;()<>]+@[^\s@,;()<>]+\.[a-z]{2,}$/i;
+const CONTACTPERSOON_RE = /\s*\(?\s*contactpersoon:?\s+(?:is\s+)?[A-ZÀ-Ý][\p{L}.'’-]*(?:\s+(?:van|de|der|den|ten|te|du|le|la)?\s*[A-ZÀ-Ý][\p{L}.'’-]*){0,3}\s*\)?/giu;
+
+/** Plaats van een evenement zonder huisadres: "42, avenue du Languedoc 11700 Azille" wordt "Azille". */
+function schoonPlaatsPrivacy(plaats) {
+  var s = String(plaats || '');
+  if (!ADRES_AAN_BEGIN_RE.test(s)) return s; // begint niet met huisnummer + straat: zaaknaam of plaats
+  var m = /\b\d{5}\s+([A-ZÀ-Ý][^,()]*)/.exec(s);
+  if (m) return m[1].trim();
+  var k = s.lastIndexOf(',');
+  if (k >= 0) {
+    var rest = s.slice(k + 1).trim();
+    if (rest && !/^\d/.test(rest)) return rest;
+  }
+  return 'plaats via de vereniging';
+}
+
+/** Vrije tekst (opmerking, beheernotitie): zinnen met adres, telefoon of bankgegevens vervallen. */
+function schoonVrijeTekst(tekst, adresToegestaan) {
+  if (typeof tekst !== 'string' || !tekst) return tekst;
+  var zinnen = tekst.split(/(?<=[.!?])\s+/);
+  var over = [];
+  zinnen.forEach(function (z) {
+    if (TELEFOON_RE.test(z) || BANK_RE.test(z)) return;
+    if (!adresToegestaan && ADRES_MET_NUMMER_RE.test(z)) return;
+    over.push(z.replace(CONTACTPERSOON_RE, '').replace(/\s+([.,;:!?])/g, '$1').trim());
+  });
+  return over.filter(Boolean).join(' ');
+}
+
+/** Past het filter toe op een vereniging; geeft het aantal gewijzigde velden per soort terug (nooit de gegevens zelf). */
+function privacyFilterVereniging(ver) {
+  var teller = { contact: 0, tekst: 0, plaats: 0 };
+  var adresOk = PUBLIEKE_ADRES_BRONNEN.indexOf(ver.id) !== -1;
+  if (typeof ver.contact === 'string' && ver.contact && !KAAL_EMAIL_RE.test(ver.contact.trim())) {
+    ver.contact = null; // naam, adres of telefoon erbij: niet publiceren
+    teller.contact++;
+  }
+  ['opmerking', 'beheernotitie'].forEach(function (veld) {
+    if (typeof ver[veld] !== 'string') return;
+    var schoon = schoonVrijeTekst(ver[veld], adresOk);
+    if (schoon !== ver[veld]) { ver[veld] = schoon; teller.tekst++; }
+  });
+  (ver.events || []).forEach(function (e) {
+    if (adresOk) return;
+    var schoon = schoonPlaatsPrivacy(e.plaats);
+    if (schoon !== e.plaats) { e.plaats = schoon; teller.plaats++; }
+  });
+  (ver.terugkerende_activiteiten || []).forEach(function (a) {
+    if (adresOk || !a || typeof a.plaats !== 'string') return;
+    var schoon = schoonPlaatsPrivacy(a.plaats);
+    if (schoon !== a.plaats) { a.plaats = schoon; teller.plaats++; }
+  });
+  return teller;
 }
 
 /**
@@ -2620,5 +2698,5 @@ if (require.main === module) {
     process.exit(2);
   });
 } else {
-  module.exports = { parseLotgenotenBlok, fetchLotgenotenEvents, parseCercleLinks, parseCercleBlok, fetchLatulipeEvents, fetchDbcraEvents, parseDbcraPlanning, leidCercleDatumAf, schoonCerclePlek, schoonCercleTitel, fetchCercleEvents };
+  module.exports = { parseLotgenotenBlok, fetchLotgenotenEvents, parseCercleLinks, parseCercleBlok, fetchLatulipeEvents, fetchDbcraEvents, parseDbcraPlanning, leidCercleDatumAf, schoonCerclePlek, schoonCercleTitel, fetchCercleEvents, schoonPlaatsPrivacy, schoonVrijeTekst, privacyFilterVereniging };
 }
