@@ -35,7 +35,7 @@ const WARNINGS_PATH = path.join(__dirname, 'warnings.json');
 const HEALTH_PATH = path.join(__dirname, '..', 'data', 'health.json');
 
 const ANTHROPIC_API_KEY = process.env.ANTHROPIC_API_KEY;
-const ANTHROPIC_MODEL = 'claude-haiku-4-5-20251001';
+const ANTHROPIC_MODEL = 'claude-haiku-5-5';
 const ANTHROPIC_URL = 'https://api.anthropic.com/v1/messages';
 const ANTHROPIC_VERSION = '2023-06-01';
 
@@ -1362,7 +1362,7 @@ ${lijst}`;
     body: JSON.stringify({
       model: ANTHROPIC_MODEL,
       max_tokens: 4096,
-      temperature: 0.1,
+      thinking: { type: 'disabled' }, // Haiku 5.5 denkt standaard; denktokens tellen mee in max_tokens. Geen temperature (niet ondersteund).
       messages: [{ role: 'user', content: prompt }]
     }),
     signal: AbortSignal.timeout(60000)
@@ -1516,7 +1516,7 @@ ${alleHtml}`;
     body: JSON.stringify({
       model: ANTHROPIC_MODEL,
       max_tokens: 16384,
-      temperature: 0.1,
+      thinking: { type: 'disabled' }, // Haiku 5.5 denkt standaard; denktokens tellen mee in max_tokens. Geen temperature (niet ondersteund).
       messages: [
         { role: 'user', content: prompt }
       ]
