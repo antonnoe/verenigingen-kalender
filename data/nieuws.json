@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T07:07:19.038Z",
-  "totaal": 38,
+  "generated_at": "2026-12-14T07:17:05.412Z",
+  "totaal": 36,
   "bronnen": [
     {
       "id": "nlvp",
@@ -24,7 +24,7 @@
       "id": "atelier-neerlandais",
       "naam": "Atelier Néerlandais",
       "status": "ok",
-      "items": 4,
+      "items": 3,
       "spam_geweerd": 0,
       "feed": "https://atelierneerlandais.com/feed/",
       "diagnose": null
@@ -69,7 +69,7 @@
       "id": "nedazur",
       "naam": "NEDAZUR",
       "status": "ok",
-      "items": 4,
+      "items": 3,
       "spam_geweerd": 0,
       "feed": "https://www.nedazur.org/mijn-dnc/nieuws",
       "diagnose": null
@@ -139,6 +139,14 @@
     }
   ],
   "items": [
+    {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-12-11",
+      "titel": "Sluiting vliegveld Bergerac zou rampzalig zijn voor de Dordogne",
+      "link": "https://www.lotgenoten.fr/sluiting-vliegveld-bergerac-zou-rampzalig-zijn-voor-de-dordogne/",
+      "excerpt": "Minder vluchten en mogelijk zelfs sluiting van de luchthaven kunnen grote gevolgen hebben voor het toerisme, de werkgelegenheid en de economie in de hele regio. De mogelijke sluiting van luchthaven Bergerac Dordogne Périgord zou een enorme klap betekenen voor de streek. Niet…"
+    },
     {
       "bron_id": "ern-paris",
       "bron_naam": "ERN Paris",
@@ -316,14 +324,6 @@
       "excerpt": "In het winternummer vertelt Luda dat zij een kippenei heeft laten testen op de aanwezigheid van PFAS. Gelukkig was het ei 'schoon'. In het artikel staat het adres van een website waar je de hoeveelheid gebruikte pesticiden in je eigen gemeente kunt controleren. Voor het gemak…"
     },
     {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-11-27",
-      "titel": "Nederlandse aannemers nieuw in de regio",
-      "link": "https://www.lotgenoten.fr/nederlandse-aannemers-nieuw-in-de-regio/",
-      "excerpt": "Dit professionele drietal komt komend jaar (ong. april, mei, juni) naar onze regio maar afspraak maken vanaf nu!!! Bekijk hun werk en/of volg ze op Facebook en Instagram . Maar bezoek zeker hun website: www.raaphorst.nu"
-    },
-    {
       "bron_id": "ern-paris",
       "bron_naam": "ERN Paris",
       "datum": "2026-11-25",
@@ -426,22 +426,6 @@
       "titel": "25 oktober – Koffieochtend",
       "link": "https://nlvp.fr/25-oktober-koffieochtend/",
       "excerpt": "Zondag 25 oktober is het weer tijd voor onze maandelijkse koffieochtend bij Au Père Tranquille. Schuif gezellig aan voor een goede kop koffie, leuke gesprekken en vertrouwde gezichten. We zitten zoals gebruikelijk op de eerste etage, van 10.30 tot 12.00 uur. Iedereen is van…"
-    },
-    {
-      "bron_id": "nedazur",
-      "bron_naam": "NEDAZUR",
-      "datum": "2026-10-13",
-      "titel": "Actie: 50% korting op het lidmaatschap 2026",
-      "link": "https://www.nedazur.org/mijn-dnc/nieuws/actie-50-korting-op-het-lidmaatschap-2026",
-      "excerpt": "Het lidmaatschap geeft u toegang tot alle activiteiten en evenementen die door de Nederlandse Club worden georganiseerd, al dan niet tegen betaling van een speciaal voor leden vastgesteld bedrag...."
-    },
-    {
-      "bron_id": "atelier-neerlandais",
-      "bron_naam": "Atelier Néerlandais",
-      "datum": "2026-10-12",
-      "titel": "Atelier Néerlandais netwerk-event @DDW",
-      "link": "https://atelierneerlandais.com/atelier-neerlandais-netwerk-event-ddw-2/",
-      "excerpt": "Op 17 oktober a.s. organiseert het Atelier Néerlandais een netwerk-event tijdens de Dutch Design Week in Eindhoven. Dit is een kans om andere makers, ondernemers en creatievelingen te ontmoeten en te ontdekken wat het Atelier Néerlandais voor jou kan betekenen. Kom vooral…"
     }
   ]
 }
