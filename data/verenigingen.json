@@ -1,11 +1,11 @@
 {
   "meta": {
-    "laatst_bijgewerkt": "2026-12-14",
-    "volgende_update": "2026-12-16",
+    "laatst_bijgewerkt": "2026-12-16",
+    "volgende_update": "2026-12-18",
     "bronnen_gecontroleerd": 11,
     "bronnen_met_events": 13,
-    "totaal_events": 70,
-    "gefilterde_items": 0,
+    "totaal_events": 68,
+    "gefilterde_items": 2,
     "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
     "warnings": 0
   },
@@ -378,8 +378,8 @@
         {
           "datum": "2027-02-05",
           "titel": "Concert Jaap van Zweden",
-          "plaats": "niet vermeld",
-          "tijd": "niet vermeld",
+          "plaats": "Maison de la Radio et de la Musique, Auditorium 116 Avenue du Président Kennedy 75016 Paris",
+          "tijd": "20:00-22:00",
           "type": "cultureel",
           "bron": "https://nlvp.fr/5-februari-concert-jaap-van-zweden/"
         }
@@ -499,41 +499,41 @@
       "events": [
         {
           "datum": "2026-12-25",
-          "titel": "Kerstmis - Kerkdienst",
-          "plaats": "172 boulevard Vincent Auriol 75013 Paris",
-          "tijd": "09:45",
+          "titel": "Kerkdienst (Kerk+YouTube) Kerstmis",
+          "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
+          "tijd": "9:45",
           "type": "kerkdienst",
           "bron": "https://ernparis.fr/agenda/"
         },
         {
           "datum": "2027-01-17",
-          "titel": "Kerkdienst",
-          "plaats": "172 boulevard Vincent Auriol 75013 Paris",
-          "tijd": "09:45",
+          "titel": "Kerkdienst (Kerk+YouTube)",
+          "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
+          "tijd": "9:45",
           "type": "kerkdienst",
           "bron": "https://ernparis.fr/agenda/"
         },
         {
           "datum": "2027-02-07",
-          "titel": "Kerkdienst",
-          "plaats": "172 boulevard Vincent Auriol 75013 Paris",
-          "tijd": "09:45",
+          "titel": "Kerkdienst (Kerk+YouTube)",
+          "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
+          "tijd": "9:45",
           "type": "kerkdienst",
           "bron": "https://ernparis.fr/agenda/"
         },
         {
           "datum": "2027-02-21",
-          "titel": "Kerkdienst",
-          "plaats": "172 boulevard Vincent Auriol 75013 Paris",
-          "tijd": "09:45",
+          "titel": "Kerkdienst (Kerk+YouTube)",
+          "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
+          "tijd": "9:45",
           "type": "kerkdienst",
           "bron": "https://ernparis.fr/agenda/"
         },
         {
           "datum": "2027-03-07",
-          "titel": "Kerkdienst",
-          "plaats": "172 boulevard Vincent Auriol 75013 Paris",
-          "tijd": "09:45",
+          "titel": "Kerkdienst (Kerk+YouTube)",
+          "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
+          "tijd": "9:45",
           "type": "kerkdienst",
           "bron": "https://ernparis.fr/agenda/"
         }
@@ -563,34 +563,26 @@
       ],
       "events": [
         {
-          "datum": "2026-12-19",
-          "titel": "Caféavond Monpazier 'Biere de la Bastide'",
-          "plaats": "Monpazier",
-          "tijd": "12:00",
-          "type": "sociaal",
-          "bron": "https://www.lotgenoten.fr/cafeavond-monpazier/"
-        },
-        {
           "datum": "2027-01-01",
-          "titel": "UNOX Nieuwjaarsduik LOTgenoten",
+          "titel": "Unox Nieuwjaarsduik Op Couderc",
           "plaats": "Camping Le Couderc, Naussannes",
-          "tijd": "niet vermeld",
-          "type": "sociaal",
+          "tijd": "17:00",
+          "type": "sportief",
           "bron": "https://www.lotgenoten.fr/unox-nieuwjaarsduik-lotgenoten-2026/"
         },
         {
           "datum": "2027-01-03",
-          "titel": "Nieuwjaarsbrunch Villeneuve/Lot",
-          "plaats": "Villeneuve sur Lot",
+          "titel": "Nieuwjaarsbrunch / Lotgenotenavond Villeneuve sur Lot",
+          "plaats": "LA TABLE DU MARCHÉ, Villeneuve sur Lot",
           "tijd": "12:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/lotgenotenavond-in-villeneuve-sur-lot/"
         },
         {
           "datum": "2027-01-21",
-          "titel": "Borrelmiddag Tarn/Garonne Montauban",
-          "plaats": "Montauban",
-          "tijd": "15:00-18:00",
+          "titel": "Borrelmiddag Tarn et Garonne, Montauban",
+          "plaats": "Montauban (precieze locatie volgt in januari)",
+          "tijd": "15:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/nieuw-borrelmiddag-voor-de-zuiderlijke-lotgenoten-tarn-et-garonne/"
         }
@@ -784,14 +776,6 @@
       "opmerking": "Agenda-pagina bevat jaarkalender en uitgewerkte event-blokken (AfterNetWork borrels, Koningsdag, wandelingen, leesclub, paspoort pop-up).",
       "events": [
         {
-          "datum": "2026-12-15",
-          "titel": "AfterNetwork borrel",
-          "plaats": "Le comptoir Saint Sernin, Toulouse",
-          "tijd": "18:00-20:00",
-          "type": "zakelijk",
-          "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
-        },
-        {
           "datum": "2027-01-27",
           "titel": "Nieuwjaarsborrel",
           "plaats": "niet vermeld",
@@ -804,7 +788,7 @@
           "titel": "Spijker koningsfeest (Praatje)",
           "plaats": "niet vermeld",
           "tijd": "niet vermeld",
-          "type": "cultureel",
+          "type": "sociaal",
           "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
         },
         {

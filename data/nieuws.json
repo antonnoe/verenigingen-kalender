@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:17:05.412Z",
+  "generated_at": "2026-12-16T07:05:31.661Z",
   "totaal": 36,
   "bronnen": [
     {
@@ -142,6 +142,22 @@
     {
       "bron_id": "lotgenoten",
       "bron_naam": "LOTgenoten",
+      "datum": "2026-12-15",
+      "titel": "Waar zitten de LOTgenoten zoal?",
+      "link": "https://www.lotgenoten.fr/waar-zitten-de-lotgenoten-zoal/",
+      "excerpt": "Dit kaartje toont de verspreiding van de LOTgenoten die zig hebben ingeschreven én die ook hun postcode hebben ingevuld!! Het is dus een hele grove schatting want velen hebben hun postcode niet ingevuld. Om privacy redenen zijn alleen de postcodes gebruikt dus géén adressen!…"
+    },
+    {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-12-14",
+      "titel": "Frankrijk kalender",
+      "link": "https://www.lotgenoten.fr/frankrijk-kalender/",
+      "excerpt": "Zéér makkelijk en nuttig initiatief van nederlanders.fr Wanneer moet de taxe foncière betaald zijn, wanneer staat het pensioen op de rekening, wanneer beginnen de schoolvakanties, en wat organiseert de vereniging bij u in de buurt? Belastingen, uitkeringen, feestdagen,…"
+    },
+    {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
       "datum": "2026-12-11",
       "titel": "Sluiting vliegveld Bergerac zou rampzalig zijn voor de Dordogne",
       "link": "https://www.lotgenoten.fr/sluiting-vliegveld-bergerac-zou-rampzalig-zijn-voor-de-dordogne/",
@@ -183,14 +199,6 @@
       "bron_id": "lotgenoten",
       "bron_naam": "LOTgenoten",
       "datum": "2026-12-07",
-      "titel": "Wij zijn op zoek naar seizoenswerk of een beheerdersfunctie in Frankrijk voor 2027",
-      "link": "https://www.lotgenoten.fr/wij-zijn-op-zoek-naar-seizoenswerk-of-een-beheerdersfunctie-in-frankrijk-voor-2027/",
-      "excerpt": "Wij trekken de stoute schoenen aan en willen via deze weg onszelf voorstellen. Misschien passen wij, of één van ons, wel bij wat jij/jullie organisatie voor komend seizoen voor ogen hebben. Wij zijn op zoek naar seizoenswerk of een beheerdersfunctie in Frankrijk voor 2027, en…"
-    },
-    {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-12-07",
       "titel": "Vuurwerk afsteken? Lees eerst dit!",
       "link": "https://www.lotgenoten.fr/vuurwerk-afsteken-lees-eerst-dit/",
       "excerpt": "In Frankrijk gelden strenge regels voor vuurwerk, en het afsteken door particulieren is lang niet zo gebruikelijk of vrij als in Nederland . [ 1 ] Algemene regels voor particulieren. De meeste Fransen steken zelf geen vuurwerk af met Oud en Nieuw; het vuurwerk komt meestal…"
@@ -226,14 +234,6 @@
       "titel": "Zondag 6 december – ds Ruth van der Waall",
       "link": "https://ernparis.fr/zondag-6-december-ds-ruth-van-der-waall/",
       "excerpt": ""
-    },
-    {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-12-06",
-      "titel": "COULEURS ET SAVEURS Een nieuwe ontmoetingsplek voor natuurwijnen en kunst in het hart van Monpazier",
-      "link": "https://www.lotgenoten.fr/couleurs-et-saveurs-een-nieuwe-ontmoetingsplek-voor-natuurwijnen-en-kunst-in-het-hart-van-monpazier/",
-      "excerpt": "Tim Bos – Caviste en bekend als de Natural Wine Guru en kunstenaar en schrijver Jean-François Ruiz-Cuevas kondigen met trots de opening aan van hun gezamenlijke onderneming: *Couleurs et Saveurs*, een sfeervolle winkel en kunstgalerie aan de Rue Saint-Jacques 55 bis in…"
     },
     {
       "bron_id": "lotgenoten",
