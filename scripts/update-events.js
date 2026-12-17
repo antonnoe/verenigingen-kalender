@@ -99,7 +99,7 @@ const NIEUWS_BRONNEN = {
   // van elk item; alleen items met deze rubriek komen door.
   // userAgent-override: Ning weert verkeer met bot-achtige User-Agents (5xx);
   // met een volledige browser-UA maakt de fetch mogelijk wel kans.
-  // vervaltBij410: sinds de overstap van Nederlanders.fr naar het eigen platform (19-12-2026)
+  // vervaltBij410: na de overstap van Nederlanders.fr naar het eigen platform (nlfr-v2)
   // bestaat de NING-feed niet meer en antwoordt het adres bewust met HTTP 410. Dat is geen
   // storing: geen waarschuwing en geen GitHub-melding. Elke andere fout blijft een storing.
   'nederlanders-fr':     { naam: 'Nederlanders.fr', type: 'rss', vervaltBij410: true,

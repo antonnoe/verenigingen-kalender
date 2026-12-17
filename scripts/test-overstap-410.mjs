@@ -1,4 +1,4 @@
-// Overstap van Nederlanders.fr (19-12-2026): de NING-feed geeft daarna HTTP 410. Dat mag geen waarschuwing geven, een andere
+// Overstap van Nederlanders.fr naar nlfr-v2: de NING-feed geeft daarna HTTP 410. Dat mag geen waarschuwing geven, een andere
 // fout wel. Geen netwerk, geen schrijfactie. Draaien (na npm install in scripts/): node --test scripts/test-overstap-410.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
