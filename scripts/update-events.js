@@ -99,7 +99,10 @@ const NIEUWS_BRONNEN = {
   // van elk item; alleen items met deze rubriek komen door.
   // userAgent-override: Ning weert verkeer met bot-achtige User-Agents (5xx);
   // met een volledige browser-UA maakt de fetch mogelijk wel kans.
-  'nederlanders-fr':     { naam: 'Nederlanders.fr', type: 'rss',
+  // vervaltBij410: sinds de overstap van Nederlanders.fr naar het eigen platform (19-12-2026)
+  // bestaat de NING-feed niet meer en antwoordt het adres bewust met HTTP 410. Dat is geen
+  // storing: geen waarschuwing en geen GitHub-melding. Elke andere fout blijft een storing.
+  'nederlanders-fr':     { naam: 'Nederlanders.fr', type: 'rss', vervaltBij410: true,
     tagFilter: 'clubs, verenigingen en bij\u00e9\u00e9nkomsten',
     userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
     feed: 'https://www.nederlanders.fr/profiles/blog/feed?tag=Clubs%2C+Verenigingen+en+Bij%C3%A9%C3%A9nkomsten&xn_auth=no' }
@@ -1180,6 +1183,11 @@ function parseFanfNieuws(html, basisUrl) {
 // NIEUWS VAN DE VERENIGINGEN (RSS + Congressus + FANF → data/nieuws.json)
 // ════════════════════════════════════════════════════════════════
 
+/** Een bron met vervaltBij410 die HTTP 410 geeft, is bewust opgeheven en geen storing. */
+function isVervallenFeed(cfg, err) {
+  return !!(cfg && cfg.vervaltBij410 && err && err.httpStatus === 410);
+}
+
 /**
  * Verzamelt recent nieuws uit de RSS-feeds van verenigingen.
  * Zelfde robuustheid als de kalenderbronnen: retry, oorzaak-classificatie
@@ -1288,6 +1296,12 @@ async function verzamelNieuws(warnings) {
         console.log(`  \u2713 ${items.length} nieuwsberichten` + (spamGeweerd ? ` (${spamGeweerd} spam geweerd)` : ''));
       }
     } catch (err) {
+      if (isVervallenFeed(cfg, err)) {
+        console.log('  \u2013 feed bewust opgeheven (HTTP 410): bron vervallen, geen waarschuwing');
+        bronStatus.push({ id: id, naam: cfg.naam, status: 'vervallen', items: 0,
+                          spam_geweerd: 0, feed: cfg.feed, diagnose: null });
+        continue;
+      }
       var diagnose = classificeerFout(err);
       var behouden = vorig[id] || [];
       alleItems = alleItems.concat(behouden);
@@ -2698,5 +2712,5 @@ if (require.main === module) {
     process.exit(2);
   });
 } else {
-  module.exports = { parseLotgenotenBlok, fetchLotgenotenEvents, parseCercleLinks, parseCercleBlok, fetchLatulipeEvents, fetchDbcraEvents, parseDbcraPlanning, leidCercleDatumAf, schoonCerclePlek, schoonCercleTitel, fetchCercleEvents, schoonPlaatsPrivacy, schoonVrijeTekst, privacyFilterVereniging };
+  module.exports = { NIEUWS_BRONNEN, isVervallenFeed, verzamelNieuws, parseLotgenotenBlok, fetchLotgenotenEvents, parseCercleLinks, parseCercleBlok, fetchLatulipeEvents, fetchDbcraEvents, parseDbcraPlanning, leidCercleDatumAf, schoonCerclePlek, schoonCercleTitel, fetchCercleEvents, schoonPlaatsPrivacy, schoonVrijeTekst, privacyFilterVereniging };
 }
