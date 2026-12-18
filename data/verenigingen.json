@@ -1,13 +1,13 @@
 {
   "meta": {
-    "laatst_bijgewerkt": "2026-12-16",
-    "volgende_update": "2026-12-18",
+    "laatst_bijgewerkt": "2026-12-18",
+    "volgende_update": "2026-12-21",
     "bronnen_gecontroleerd": 11,
-    "bronnen_met_events": 13,
-    "totaal_events": 68,
-    "gefilterde_items": 2,
+    "bronnen_met_events": 11,
+    "totaal_events": 64,
+    "gefilterde_items": 0,
     "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
-    "warnings": 0
+    "warnings": 5
   },
   "verenigingen": [
     {
@@ -317,14 +317,6 @@
       "contact": "contact@a-n-m.com",
       "events": [
         {
-          "datum": "2026-12-16",
-          "titel": "Koor ANM-Vocale",
-          "plaats": "n.n.b.",
-          "tijd": "13:00-17:00",
-          "type": "cultureel",
-          "bron": "https://www.a-n-m.nl/_ical/public.ics"
-        },
-        {
           "datum": "2027-01-07",
           "titel": "ANM &#39;Epiphanie&#39; golf",
           "plaats": "La Motte",
@@ -430,14 +422,6 @@
       ],
       "events": [
         {
-          "titel": "Kerststukjes maken met Kerstengelen",
-          "datum": "2026-12-16",
-          "tijd": "13:30",
-          "plaats": "plaats nog te bevestigen",
-          "type": "sociaal",
-          "bron": "https://www.latulipe.net/nl/agenda#2026-12/1509"
-        },
-        {
           "titel": "Kerstwandeling en aansluitend kerstlunch",
           "datum": "2026-12-26",
           "tijd": "10:30",
@@ -499,7 +483,7 @@
       "events": [
         {
           "datum": "2026-12-25",
-          "titel": "Kerkdienst (Kerk+YouTube) Kerstmis",
+          "titel": "Kerkdienst Kerstmis",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
           "tijd": "9:45",
           "type": "kerkdienst",
@@ -507,7 +491,7 @@
         },
         {
           "datum": "2027-01-17",
-          "titel": "Kerkdienst (Kerk+YouTube)",
+          "titel": "Kerkdienst",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
           "tijd": "9:45",
           "type": "kerkdienst",
@@ -515,7 +499,7 @@
         },
         {
           "datum": "2027-02-07",
-          "titel": "Kerkdienst (Kerk+YouTube)",
+          "titel": "Kerkdienst",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
           "tijd": "9:45",
           "type": "kerkdienst",
@@ -523,7 +507,7 @@
         },
         {
           "datum": "2027-02-21",
-          "titel": "Kerkdienst (Kerk+YouTube)",
+          "titel": "Kerkdienst",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
           "tijd": "9:45",
           "type": "kerkdienst",
@@ -531,7 +515,7 @@
         },
         {
           "datum": "2027-03-07",
-          "titel": "Kerkdienst (Kerk+YouTube)",
+          "titel": "Kerkdienst",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
           "tijd": "9:45",
           "type": "kerkdienst",
@@ -624,14 +608,6 @@
       "events": [
         {
           "titel": "Café Jeudi — virtueel samenzijn",
-          "datum": "2026-12-17",
-          "tijd": "18:00-19:30",
-          "plaats": "Online (Google Meet, link op het forum)",
-          "type": "sociaal",
-          "bron": "https://www.nederlanders.fr"
-        },
-        {
-          "titel": "Café Jeudi — virtueel samenzijn",
           "datum": "2026-12-24",
           "tijd": "18:00-19:30",
           "plaats": "Online (Google Meet, link op het forum)",
@@ -685,6 +661,14 @@
           "plaats": "Online (Google Meet, link op het forum)",
           "type": "sociaal",
           "bron": "https://www.nederlanders.fr"
+        },
+        {
+          "titel": "Café Jeudi — virtueel samenzijn",
+          "datum": "2027-02-11",
+          "tijd": "18:00-19:30",
+          "plaats": "Online (Google Meet, link op het forum)",
+          "type": "sociaal",
+          "bron": "https://www.nederlanders.fr"
         }
       ],
       "rubriek": "hulporganisatie",
@@ -715,16 +699,7 @@
       "contact": null,
       "opmerking": "Planning DBCRA op dbcra.nl/nederlandse-club-lyon, met alleen datum en titel. Tijd en plaats volgen via persoonlijke uitnodiging en de datums zijn volgens de pagina nog niet definitief, daarom staat 'datum onder voorbehoud' bij de titel.",
       "beheernotitie": "Publieke lijst 'Planning DBCRA <jaar>' op dbcra.nl/nederlandse-club-lyon (jaar in de kop). Alleen datum en titel; tijd en plaats volgen via persoonlijke uitnodiging en de datums zijn volgens de pagina nog niet definitief, daarom staat 'datum onder voorbehoud' bij de titel. Gelezen door een deterministische parser.",
-      "events": [
-        {
-          "titel": "DBCRA Kerstdiner (datum onder voorbehoud)",
-          "datum": "2026-12-17",
-          "tijd": "niet vermeld",
-          "plaats": "plaats nog te bevestigen",
-          "type": "sociaal",
-          "bron": "https://dbcra.nl/nederlandse-club-lyon/"
-        }
-      ],
+      "events": [],
       "rubriek": "zakelijk"
     },
     {
@@ -824,16 +799,7 @@
       "agenda_toegankelijkheid": "webpagina",
       "opmerking": "Gezelligheidsvereniging voor Nederlanders en liefhebbers van Nederland in en om Lille. Geen agendapagina: de startpagina linkt losse activiteitenpagina's.",
       "beheernotitie": "Gezelligheidsvereniging voor Nederlanders en liefhebbers van Nederland in en om Lille. Geen agendapagina: de startpagina linkt losse activiteitenpagina's; datum en tijd worden daaruit gelezen, het jaar wordt afgeleid uit de weekdag.",
-      "events": [
-        {
-          "titel": "Sinterkerstborrel met quiz",
-          "datum": "2026-12-17",
-          "tijd": "19:00",
-          "plaats": "Lille, bar le Lovibond 169 bd de la Liberté Lille",
-          "type": "sociaal",
-          "bron": "https://www.cercleneerlandais.com/sinterkerstborrel.html"
-        }
-      ],
+      "events": [],
       "contact": "info@cercleneerlandais.com",
       "rubriek": "regionaal"
     },

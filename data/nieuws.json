@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T07:05:31.661Z",
-  "totaal": 36,
+  "generated_at": "2026-12-18T07:05:41.968Z",
+  "totaal": 35,
   "bronnen": [
     {
       "id": "nlvp",
       "naam": "NLVP",
       "status": "ok",
-      "items": 6,
+      "items": 5,
       "spam_geweerd": 0,
       "feed": "https://nlvp.fr/feed/",
       "diagnose": null
@@ -41,20 +41,30 @@
     {
       "id": "lotgenoten",
       "naam": "LOTgenoten",
-      "status": "ok",
+      "status": "down",
       "items": 6,
-      "spam_geweerd": 0,
+      "stale": true,
       "feed": "https://www.lotgenoten.fr/feed/",
-      "diagnose": null
+      "diagnose": {
+        "categorie": "netwerk",
+        "oorzaak": "Site van de vereniging tijdelijk onbereikbaar (netwerk/DNS/timeout).",
+        "advies": "Geen actie nodig; volgende run probeert het opnieuw. Houdt dit aan na 3 runs: site is echt offline.",
+        "technisch": "fetch failed"
+      }
     },
     {
       "id": "neerlandia-toulouse",
       "naam": "Neerlandia Toulouse",
-      "status": "ok",
+      "status": "down",
       "items": 1,
-      "spam_geweerd": 0,
+      "stale": true,
       "feed": "https://www.neerlandia.fr/?format=feed&type=rss",
-      "diagnose": null
+      "diagnose": {
+        "categorie": "netwerk",
+        "oorzaak": "Site van de vereniging tijdelijk onbereikbaar (netwerk/DNS/timeout).",
+        "advies": "Geen actie nodig; volgende run probeert het opnieuw. Houdt dit aan na 3 runs: site is echt offline.",
+        "technisch": "fetch failed"
+      }
     },
     {
       "id": "nvlr",
@@ -418,14 +428,6 @@
       "titel": "Geslaagd bezoek aan Opus Gothique",
       "link": "https://bourgondischezaken.com/geslaagd-bezoek-aan-opus-gothique/",
       "excerpt": "Op zaterdag 17 oktober organiseerde Bourgondische Zaken een rondleiding op het bouwproject Opus Gothique in Saint Léger de Fougeret. In het herfstnummer 2026 staat een artikel over deze bijzondere onderneming. De Amerikaanse paleontoloog Donald Russell, ook specialist in…"
-    },
-    {
-      "bron_id": "nlvp",
-      "bron_naam": "NLVP",
-      "datum": "2026-10-17",
-      "titel": "25 oktober – Koffieochtend",
-      "link": "https://nlvp.fr/25-oktober-koffieochtend/",
-      "excerpt": "Zondag 25 oktober is het weer tijd voor onze maandelijkse koffieochtend bij Au Père Tranquille. Schuif gezellig aan voor een goede kop koffie, leuke gesprekken en vertrouwde gezichten. We zitten zoals gebruikelijk op de eerste etage, van 10.30 tot 12.00 uur. Iedereen is van…"
     }
   ]
 }
