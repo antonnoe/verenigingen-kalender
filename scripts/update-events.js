@@ -704,7 +704,8 @@ async function main() {
  *   "titel": "…", "tijd": "…"  // fallback als er geen seizoenen zijn
  * }
  * Bij patroon "wekelijks" mag `extra_events` (lijst van {datum, titel, tijd}) extra
- * bijeenkomsten toevoegen, bv. Café Jeudi du Matin.
+ * bijeenkomsten toevoegen, bv. Café Jeudi du Matin; `vervallen` (lijst datums) laat
+ * wekelijkse bijeenkomsten op die dagen vervallen.
  */
 function genereerRitmeEvents(ritme) {
   // ── Wekelijks patroon: elke <weekdag>, <aantal_weken> vooruit ──
@@ -727,6 +728,12 @@ function genereerRitmeEvents(ritme) {
         type: ritme.type || 'sociaal',
         bron: ritme.bron_url || 'vast ritme (automatisch gegenereerd)'
       });
+    }
+    // Datums waarop het ritme niet doorgaat (veld `vervallen`, lijst JJJJ-MM-DD).
+    if (Array.isArray(ritme.vervallen)) {
+      for (let i = eventsW.length - 1; i >= 0; i--) {
+        if (ritme.vervallen.indexOf(eventsW[i].datum) !== -1) eventsW.splice(i, 1);
+      }
     }
     // Extra bijeenkomsten buiten het ritme (veld `extra_events`: datum, titel, tijd,
     // optioneel plaats/type/bron). Alleen toekomstige (vandaag telt mee), op datum

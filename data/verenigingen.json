@@ -607,25 +607,9 @@
       "opmerking": "Forum met 25.000+ leden. Café Jeudi is een wekelijkse, ongedwongen bijeenkomst via Google Meet, iedere donderdag van 18:00 tot 19:30 — toegang via de banner bovenaan het forum of de link in de nieuwsbrief. Al meer dan 5 jaar delen we verhalen en tips over wonen in Frankrijk; wat tijdens de covid-periode begon als sociaal moment, is inmiddels een vaste traditie geworden.",
       "events": [
         {
-          "titel": "Café Jeudi — virtueel samenzijn",
-          "datum": "2026-12-24",
-          "tijd": "18:00-19:30",
-          "plaats": "Online (Google Meet, link op het forum)",
-          "type": "sociaal",
-          "bron": "https://www.nederlanders.fr"
-        },
-        {
           "titel": "Café Jeudi du Matin",
           "datum": "2026-12-26",
           "tijd": "10:00-11:00",
-          "plaats": "Online (Google Meet, link op het forum)",
-          "type": "sociaal",
-          "bron": "https://www.nederlanders.fr"
-        },
-        {
-          "titel": "Café Jeudi — virtueel samenzijn",
-          "datum": "2026-12-31",
-          "tijd": "18:00-19:30",
           "plaats": "Online (Google Meet, link op het forum)",
           "type": "sociaal",
           "bron": "https://www.nederlanders.fr"
@@ -709,6 +693,10 @@
             "datum": "2027-01-01",
             "tijd": "10:00-11:00"
           }
+        ],
+        "vervallen": [
+          "2026-12-24",
+          "2026-12-31"
         ]
       }
     },
