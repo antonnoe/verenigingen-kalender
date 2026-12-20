@@ -615,9 +615,25 @@
           "bron": "https://www.nederlanders.fr"
         },
         {
+          "titel": "Café Jeudi du Matin",
+          "datum": "2026-12-26",
+          "tijd": "10:00-11:00",
+          "plaats": "Online (Google Meet, link op het forum)",
+          "type": "sociaal",
+          "bron": "https://www.nederlanders.fr"
+        },
+        {
           "titel": "Café Jeudi — virtueel samenzijn",
           "datum": "2026-12-31",
           "tijd": "18:00-19:30",
+          "plaats": "Online (Google Meet, link op het forum)",
+          "type": "sociaal",
+          "bron": "https://www.nederlanders.fr"
+        },
+        {
+          "titel": "Café Jeudi du Matin",
+          "datum": "2027-01-01",
+          "tijd": "10:00-11:00",
           "plaats": "Online (Google Meet, link op het forum)",
           "type": "sociaal",
           "bron": "https://www.nederlanders.fr"
@@ -681,7 +697,19 @@
         "plaats": "Online (Google Meet, link op het forum)",
         "type": "sociaal",
         "bron_url": "https://www.nederlanders.fr",
-        "omschrijving": "iedere donderdag"
+        "omschrijving": "iedere donderdag",
+        "extra_events": [
+          {
+            "titel": "Café Jeudi du Matin",
+            "datum": "2026-12-26",
+            "tijd": "10:00-11:00"
+          },
+          {
+            "titel": "Café Jeudi du Matin",
+            "datum": "2027-01-01",
+            "tijd": "10:00-11:00"
+          }
+        ]
       }
     },
     {

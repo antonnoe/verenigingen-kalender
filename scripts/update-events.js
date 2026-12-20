@@ -703,6 +703,8 @@ async function main() {
  *   ],
  *   "titel": "…", "tijd": "…"  // fallback als er geen seizoenen zijn
  * }
+ * Bij patroon "wekelijks" mag `extra_events` (lijst van {datum, titel, tijd}) extra
+ * bijeenkomsten toevoegen, bv. Café Jeudi du Matin.
  */
 function genereerRitmeEvents(ritme) {
   // ── Wekelijks patroon: elke <weekdag>, <aantal_weken> vooruit ──
@@ -724,6 +726,27 @@ function genereerRitmeEvents(ritme) {
         plaats: ritme.plaats || '',
         type: ritme.type || 'sociaal',
         bron: ritme.bron_url || 'vast ritme (automatisch gegenereerd)'
+      });
+    }
+    // Extra bijeenkomsten buiten het ritme (veld `extra_events`: datum, titel, tijd,
+    // optioneel plaats/type/bron). Alleen toekomstige (vandaag telt mee), op datum
+    // gesorteerd tussen de wekelijkse; een datum die al in het ritme zit blijft
+    // naast de extra staan (een ochtend- en een avondbijeenkomst kunnen samenvallen).
+    if (Array.isArray(ritme.extra_events)) {
+      const vandaag = nu.getFullYear() + '-' + String(nu.getMonth() + 1).padStart(2, '0') + '-' + String(nu.getDate()).padStart(2, '0');
+      ritme.extra_events.forEach(function (x) {
+        if (!x || !/^\d{4}-\d{2}-\d{2}$/.test(x.datum || '') || !x.titel || x.datum < vandaag) return;
+        eventsW.push({
+          titel: x.titel,
+          datum: x.datum,
+          tijd: x.tijd || '',
+          plaats: x.plaats || ritme.plaats || '',
+          type: x.type || ritme.type || 'sociaal',
+          bron: x.bron || ritme.bron_url || 'vast ritme (automatisch gegenereerd)'
+        });
+      });
+      eventsW.sort(function (a, b) {
+        return a.datum < b.datum ? -1 : a.datum > b.datum ? 1 : (a.tijd < b.tijd ? -1 : a.tijd > b.tijd ? 1 : 0);
       });
     }
     return eventsW;
