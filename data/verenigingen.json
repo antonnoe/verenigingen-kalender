@@ -1,13 +1,13 @@
 {
   "meta": {
-    "laatst_bijgewerkt": "2026-12-18",
-    "volgende_update": "2026-12-21",
+    "laatst_bijgewerkt": "2026-12-21",
+    "volgende_update": "2026-12-23",
     "bronnen_gecontroleerd": 11,
     "bronnen_met_events": 11,
-    "totaal_events": 64,
+    "totaal_events": 61,
     "gefilterde_items": 0,
     "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
-    "warnings": 5
+    "warnings": 7
   },
   "verenigingen": [
     {
@@ -42,22 +42,6 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": "secretaris@nvlr.eu",
       "events": [
-        {
-          "datum": "2026-12-19",
-          "titel": "Kerstborrel te Beaufort",
-          "plaats": "plaats via de vereniging",
-          "tijd": "14:00-17:00",
-          "type": "informatief",
-          "bron": "https://www.nvlr.eu/_ical/public.ics"
-        },
-        {
-          "datum": "2026-12-20",
-          "titel": "Kerstborrel te Fos",
-          "plaats": "niet vermeld",
-          "tijd": "14:00-17:00",
-          "type": "sociaal",
-          "bron": "https://www.nvlr.eu/_ical/public.ics"
-        },
         {
           "datum": "2026-12-22",
           "titel": "Kerstborrel te Caderonne in Espéraza",
@@ -172,14 +156,6 @@
       "contact": "contact@nedazur.org",
       "events": [
         {
-          "datum": "2026-12-19",
-          "titel": "Aangeklede kerstborrel",
-          "plaats": "Nice",
-          "tijd": "16:00-18:00",
-          "type": "sociaal",
-          "bron": "https://www.nedazur.org/_ical/public.ics"
-        },
-        {
           "datum": "2027-01-06",
           "titel": "Jeu de boules Sainte-Maxime",
           "plaats": "Sainte-Maxime",
@@ -241,14 +217,6 @@
           "plaats": "Sainte-Maxime",
           "tijd": "09:15-09:15",
           "type": "sportief",
-          "bron": "https://www.nedazur.org/_ical/public.ics"
-        },
-        {
-          "datum": "2027-04-08",
-          "titel": "Workshop Computerbeveiliging",
-          "plaats": "Sainte-Maxime",
-          "tijd": "hele dag",
-          "type": "informatief",
           "bron": "https://www.nedazur.org/_ical/public.ics"
         },
         {
@@ -454,16 +422,7 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": "info@atelierneerlandais.com",
       "opmerking": "Platform van de Nederlandse ambassade in Parijs voor creatieve bedrijfstakken. 22 Avenue Victoria, 75001 Paris.",
-      "events": [
-        {
-          "datum": "2027-01-14",
-          "titel": "Nieuwjaarsborrel",
-          "plaats": "niet vermeld",
-          "tijd": "18:00-20:00",
-          "type": "sociaal",
-          "bron": "https://atelierneerlandais.com/kalender/"
-        }
-      ],
+      "events": [],
       "rubriek": "regionaal"
     },
     {
@@ -556,17 +515,17 @@
         },
         {
           "datum": "2027-01-03",
-          "titel": "Nieuwjaarsbrunch / Lotgenotenavond Villeneuve sur Lot",
-          "plaats": "LA TABLE DU MARCHÉ, Villeneuve sur Lot",
+          "titel": "Nieuwjaarsbrunch Villeneuve sur Lot",
+          "plaats": "LA TABLE DU MARCHÉ, 18-22 rue Lakanal, 47300 Villeneuve sur Lot",
           "tijd": "12:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/lotgenotenavond-in-villeneuve-sur-lot/"
         },
         {
           "datum": "2027-01-21",
-          "titel": "Borrelmiddag Tarn et Garonne, Montauban",
-          "plaats": "Montauban (precieze locatie volgt in januari)",
-          "tijd": "15:00",
+          "titel": "Borrelmiddag Zuiderlijke LOTgenoten Montauban",
+          "plaats": "Montauban (exacte locatie volgt)",
+          "tijd": "15:00-18:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/nieuw-borrelmiddag-voor-de-zuiderlijke-lotgenoten-tarn-et-garonne/"
         }
@@ -715,7 +674,24 @@
       "contact": null,
       "opmerking": "Planning DBCRA op dbcra.nl/nederlandse-club-lyon, met alleen datum en titel. Tijd en plaats volgen via persoonlijke uitnodiging en de datums zijn volgens de pagina nog niet definitief, daarom staat 'datum onder voorbehoud' bij de titel.",
       "beheernotitie": "Publieke lijst 'Planning DBCRA <jaar>' op dbcra.nl/nederlandse-club-lyon (jaar in de kop). Alleen datum en titel; tijd en plaats volgen via persoonlijke uitnodiging en de datums zijn volgens de pagina nog niet definitief, daarom staat 'datum onder voorbehoud' bij de titel. Gelezen door een deterministische parser.",
-      "events": [],
+      "events": [
+        {
+          "titel": "DBCRA Nieuwjaarsborrel (datum onder voorbehoud)",
+          "datum": "2027-01-12",
+          "tijd": "niet vermeld",
+          "plaats": "plaats nog te bevestigen",
+          "type": "sociaal",
+          "bron": "https://dbcra.nl/nederlandse-club-lyon/"
+        },
+        {
+          "titel": "Algemene Leden Vergadering (datum onder voorbehoud)",
+          "datum": "2027-03-03",
+          "tijd": "niet vermeld",
+          "plaats": "plaats nog te bevestigen",
+          "type": "sociaal",
+          "bron": "https://dbcra.nl/nederlandse-club-lyon/"
+        }
+      ],
       "rubriek": "zakelijk"
     },
     {

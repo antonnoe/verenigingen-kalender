@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-18T07:05:41.970Z",
+  "generated_at": "2026-12-21T07:06:19.065Z",
   "ok": false,
   "status": "degraded",
-  "laatst_bijgewerkt": "2026-12-18",
-  "volgende_update": "2026-12-21",
-  "totaal_events": 64,
+  "laatst_bijgewerkt": "2026-12-21",
+  "volgende_update": "2026-12-23",
+  "totaal_events": 61,
   "bronnen_totaal": 12,
   "bronnen_ok": 9,
   "bronnen_down": 3,
   "bronnen_verdacht": 0,
   "kapotte_koppelingen": [
     {
-      "id": "lotgenoten",
-      "naam": "LOTgenoten",
-      "type": "web-scraping",
-      "url": "https://www.lotgenoten.fr/",
-      "fout": "fetch failed",
+      "id": "latulipe",
+      "naam": "La Tulipe",
+      "type": "web-parser",
+      "url": "https://www.latulipe.net/nl/agenda",
+      "fout": "HTTP 403 bij https://leden.latulipe.net/api/agenda.json.php?month=2027-03",
       "diagnose": {
-        "categorie": "netwerk",
-        "oorzaak": "Site van de vereniging tijdelijk onbereikbaar (netwerk/DNS/timeout).",
-        "advies": "Geen actie nodig; volgende run probeert het opnieuw. Houdt dit aan na 3 runs: site is echt offline.",
-        "technisch": "fetch failed"
+        "categorie": "geblokkeerd",
+        "oorzaak": "Toegang geweigerd (HTTP 401/403/429) — de site blokkeert geautomatiseerde toegang of beperkt het tempo.",
+        "advies": "GEEN scriptbug. Vraag de vereniging om een iCal-feed, of accepteer dat deze bron wegvalt.",
+        "technisch": "HTTP 403 bij https://leden.latulipe.net/api/agenda.json.php?month=2027-03"
       },
-      "laatste_succes": "2026-12-16"
+      "laatste_succes": "2026-12-18"
     },
     {
       "id": "cercle-neerlandais-lille",
       "naam": "Cercle Néerlandais",
       "type": "web-parser",
       "url": "https://www.cercleneerlandais.com/",
-      "fout": "0 evenementen herkend terwijl de startpagina 1 activiteitenpagina('s) linkt (alles verlopen of pagina-opbouw gewijzigd?)",
+      "fout": "Geen activiteitenpagina's gevonden op de startpagina (structuur gewijzigd?)",
       "diagnose": {
-        "categorie": "inhoud",
-        "oorzaak": "Pagina is bereikbaar maar er zijn geen events meer herkend waar dat eerder wel lukte — vermoedelijk gewijzigde pagina-opbouw.",
-        "advies": "Waarschijnlijk GEEN scriptbug. Bekijk de bron handmatig; mogelijk is de agenda verplaatst binnen de site.",
-        "technisch": "0 evenementen herkend terwijl de startpagina 1 activiteitenpagina('s) linkt (alles verlopen of pagina-opbouw gewijzigd?)"
+        "categorie": "formaat",
+        "oorzaak": "Bron is bereikbaar maar levert een ander gegevensformaat dan voorheen — vrijwel zeker een gewijzigde site-inrichting.",
+        "advies": "GEEN scriptbug. Bekijk de bron handmatig en pas de bronconfiguratie of parser aan.",
+        "technisch": "Geen activiteitenpagina's gevonden op de startpagina (structuur gewijzigd?)"
       },
       "laatste_succes": "2026-12-16"
     },
@@ -56,8 +56,8 @@
   "observaties": [],
   "nieuws": {
     "status": "degraded",
-    "items": 35,
-    "bronnen_down": 2
+    "items": 36,
+    "bronnen_down": 4
   },
   "bronnen": [
     {
@@ -65,9 +65,9 @@
       "naam": "NVLR",
       "type": "ical",
       "status": "ok",
-      "events": 14,
+      "events": 12,
       "stale": false,
-      "laatste_succes": "2026-12-18",
+      "laatste_succes": "2026-12-21",
       "url": "https://www.nvlr.eu/_ical/public.ics",
       "fout": null,
       "diagnose": null
@@ -77,9 +77,9 @@
       "naam": "NEDAZUR",
       "type": "ical",
       "status": "ok",
-      "events": 16,
+      "events": 14,
       "stale": false,
-      "laatste_succes": "2026-12-18",
+      "laatste_succes": "2026-12-21",
       "url": "https://www.nedazur.org/_ical/public.ics",
       "fout": null,
       "diagnose": null
@@ -91,7 +91,7 @@
       "status": "ok",
       "events": 3,
       "stale": false,
-      "laatste_succes": "2026-12-18",
+      "laatste_succes": "2026-12-21",
       "url": "https://www.a-n-m.nl/_ical/public.ics",
       "fout": null,
       "diagnose": null
@@ -103,7 +103,7 @@
       "status": "ok",
       "events": 2,
       "stale": false,
-      "laatste_succes": "2026-12-18",
+      "laatste_succes": "2026-12-21",
       "url": "https://nlvp.fr",
       "fout": null,
       "diagnose": null
@@ -112,22 +112,27 @@
       "id": "latulipe",
       "naam": "La Tulipe",
       "type": "web-parser",
-      "status": "ok",
+      "status": "down",
       "events": 2,
-      "stale": false,
+      "stale": true,
       "laatste_succes": "2026-12-18",
       "url": "https://www.latulipe.net/nl/agenda",
-      "fout": null,
-      "diagnose": null
+      "fout": "HTTP 403 bij https://leden.latulipe.net/api/agenda.json.php?month=2027-03",
+      "diagnose": {
+        "categorie": "geblokkeerd",
+        "oorzaak": "Toegang geweigerd (HTTP 401/403/429) — de site blokkeert geautomatiseerde toegang of beperkt het tempo.",
+        "advies": "GEEN scriptbug. Vraag de vereniging om een iCal-feed, of accepteer dat deze bron wegvalt.",
+        "technisch": "HTTP 403 bij https://leden.latulipe.net/api/agenda.json.php?month=2027-03"
+      }
     },
     {
       "id": "atelier-neerlandais",
       "naam": "Atelier Néerlandais",
       "type": "web-scraping",
       "status": "ok",
-      "events": 1,
+      "events": 0,
       "stale": false,
-      "laatste_succes": "2026-12-18",
+      "laatste_succes": "2026-12-21",
       "url": "https://atelierneerlandais.com/kalender/, https://atelierneerlandais.com/",
       "fout": null,
       "diagnose": null
@@ -139,7 +144,7 @@
       "status": "ok",
       "events": 5,
       "stale": false,
-      "laatste_succes": "2026-12-18",
+      "laatste_succes": "2026-12-21",
       "url": "https://ernparis.fr/agenda/",
       "fout": null,
       "diagnose": null
@@ -148,18 +153,13 @@
       "id": "lotgenoten",
       "naam": "LOTgenoten",
       "type": "web-scraping",
-      "status": "down",
+      "status": "ok",
       "events": 3,
-      "stale": true,
-      "laatste_succes": "2026-12-16",
+      "stale": false,
+      "laatste_succes": "2026-12-21",
       "url": "https://www.lotgenoten.fr/",
-      "fout": "fetch failed",
-      "diagnose": {
-        "categorie": "netwerk",
-        "oorzaak": "Site van de vereniging tijdelijk onbereikbaar (netwerk/DNS/timeout).",
-        "advies": "Geen actie nodig; volgende run probeert het opnieuw. Houdt dit aan na 3 runs: site is echt offline.",
-        "technisch": "fetch failed"
-      }
+      "fout": null,
+      "diagnose": null
     },
     {
       "id": "cercle-neerlandais-lille",
@@ -170,12 +170,12 @@
       "stale": false,
       "laatste_succes": "2026-12-16",
       "url": "https://www.cercleneerlandais.com/",
-      "fout": "0 evenementen herkend terwijl de startpagina 1 activiteitenpagina('s) linkt (alles verlopen of pagina-opbouw gewijzigd?)",
+      "fout": "Geen activiteitenpagina's gevonden op de startpagina (structuur gewijzigd?)",
       "diagnose": {
-        "categorie": "inhoud",
-        "oorzaak": "Pagina is bereikbaar maar er zijn geen events meer herkend waar dat eerder wel lukte — vermoedelijk gewijzigde pagina-opbouw.",
-        "advies": "Waarschijnlijk GEEN scriptbug. Bekijk de bron handmatig; mogelijk is de agenda verplaatst binnen de site.",
-        "technisch": "0 evenementen herkend terwijl de startpagina 1 activiteitenpagina('s) linkt (alles verlopen of pagina-opbouw gewijzigd?)"
+        "categorie": "formaat",
+        "oorzaak": "Bron is bereikbaar maar levert een ander gegevensformaat dan voorheen — vrijwel zeker een gewijzigde site-inrichting.",
+        "advies": "GEEN scriptbug. Bekijk de bron handmatig en pas de bronconfiguratie of parser aan.",
+        "technisch": "Geen activiteitenpagina's gevonden op de startpagina (structuur gewijzigd?)"
       }
     },
     {
@@ -183,9 +183,9 @@
       "naam": "DBCRA",
       "type": "web-parser",
       "status": "ok",
-      "events": 0,
+      "events": 2,
       "stale": false,
-      "laatste_succes": "2026-12-18",
+      "laatste_succes": "2026-12-21",
       "url": "https://dbcra.nl/nederlandse-club-lyon/",
       "fout": null,
       "diagnose": null
@@ -214,7 +214,7 @@
       "status": "ok",
       "events": 0,
       "stale": false,
-      "laatste_succes": "2026-12-18",
+      "laatste_succes": "2026-12-21",
       "url": "https://www.fanf.fr/activiteiten/lijst",
       "fout": null,
       "diagnose": null

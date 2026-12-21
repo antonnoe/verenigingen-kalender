@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T07:05:41.968Z",
-  "totaal": 35,
+  "generated_at": "2026-12-21T07:06:19.063Z",
+  "totaal": 36,
   "bronnen": [
     {
       "id": "nlvp",
@@ -14,11 +14,16 @@
     {
       "id": "latulipe",
       "naam": "La Tulipe",
-      "status": "ok",
+      "status": "down",
       "items": 0,
-      "spam_geweerd": 0,
+      "stale": false,
       "feed": "https://www.latulipe.net/?format=feed&type=rss",
-      "diagnose": null
+      "diagnose": {
+        "categorie": "formaat",
+        "oorzaak": "Bron is bereikbaar maar levert een ander gegevensformaat dan voorheen — vrijwel zeker een gewijzigde site-inrichting.",
+        "advies": "GEEN scriptbug. Bekijk de bron handmatig en pas de bronconfiguratie of parser aan.",
+        "technisch": "Feed levert geen geldige RSS/XML — formaat gewijzigd"
+      }
     },
     {
       "id": "atelier-neerlandais",
@@ -41,16 +46,11 @@
     {
       "id": "lotgenoten",
       "naam": "LOTgenoten",
-      "status": "down",
+      "status": "ok",
       "items": 6,
-      "stale": true,
+      "spam_geweerd": 0,
       "feed": "https://www.lotgenoten.fr/feed/",
-      "diagnose": {
-        "categorie": "netwerk",
-        "oorzaak": "Site van de vereniging tijdelijk onbereikbaar (netwerk/DNS/timeout).",
-        "advies": "Geen actie nodig; volgende run probeert het opnieuw. Houdt dit aan na 3 runs: site is echt offline.",
-        "technisch": "fetch failed"
-      }
+      "diagnose": null
     },
     {
       "id": "neerlandia-toulouse",
@@ -97,7 +97,7 @@
       "id": "bourgondische-zaken",
       "naam": "Bourgondische Zaken",
       "status": "ok",
-      "items": 3,
+      "items": 4,
       "spam_geweerd": 0,
       "feed": "https://bourgondischezaken.com/feed/",
       "diagnose": null
@@ -123,11 +123,16 @@
     {
       "id": "cmunf",
       "naam": "CMUnf",
-      "status": "ok",
+      "status": "down",
       "items": 0,
-      "spam_geweerd": 0,
+      "stale": false,
       "feed": "https://cmunf.fr/nieuws?format=feed&type=rss",
-      "diagnose": null
+      "diagnose": {
+        "categorie": "formaat",
+        "oorzaak": "Bron is bereikbaar maar levert een ander gegevensformaat dan voorheen — vrijwel zeker een gewijzigde site-inrichting.",
+        "advies": "GEEN scriptbug. Bekijk de bron handmatig en pas de bronconfiguratie of parser aan.",
+        "technisch": "Feed levert geen geldige RSS/XML — formaat gewijzigd"
+      }
     },
     {
       "id": "fanf",
@@ -141,27 +146,40 @@
     {
       "id": "nederlanders-fr",
       "naam": "Nederlanders.fr",
-      "status": "ok",
+      "status": "down",
       "items": 0,
-      "spam_geweerd": 0,
+      "stale": false,
       "feed": "https://www.nederlanders.fr/profiles/blog/feed?tag=Clubs%2C+Verenigingen+en+Bij%C3%A9%C3%A9nkomsten&xn_auth=no",
-      "diagnose": null
+      "diagnose": {
+        "categorie": "verplaatst",
+        "oorzaak": "Pagina of feed bestaat niet meer (HTTP 404/410) — de vereniging heeft haar site-inrichting gewijzigd.",
+        "advies": "GEEN scriptbug. Zoek de nieuwe agenda-URL op de site van de vereniging en pas de bronconfiguratie aan.",
+        "technisch": "HTTP 410 bij https://www.nederlanders.fr/profiles/blog/feed?tag=Clubs%2C+Verenigingen+en+Bij%C3%A9%C3%A9nkomsten&xn_auth=no"
+      }
     }
   ],
   "items": [
     {
+      "bron_id": "bourgondische-zaken",
+      "bron_naam": "Bourgondische Zaken",
+      "datum": "2026-12-20",
+      "titel": "Kasteel van La Rochepot",
+      "link": "https://bourgondischezaken.com/kasteel-van-la-rochepot/",
+      "excerpt": "Altijd al gedroomd van een leven als kasteelheer of kasteeldame? Pak dan nu je kans en doe een bod op het kasteel van La Rochepot in de Côte-d’Or. Het is een kasteel zoals je dat kent uit sprookjes: met torentjes, kantelen en ophaalbrug over een slotgracht. Het kasteel werd…"
+    },
+    {
       "bron_id": "lotgenoten",
       "bron_naam": "LOTgenoten",
-      "datum": "2026-12-15",
-      "titel": "Waar zitten de LOTgenoten zoal?",
-      "link": "https://www.lotgenoten.fr/waar-zitten-de-lotgenoten-zoal/",
-      "excerpt": "Dit kaartje toont de verspreiding van de LOTgenoten die zig hebben ingeschreven én die ook hun postcode hebben ingevuld!! Het is dus een hele grove schatting want velen hebben hun postcode niet ingevuld. Om privacy redenen zijn alleen de postcodes gebruikt dus géén adressen!…"
+      "datum": "2026-12-16",
+      "titel": "Sarah & Miranda, brunch 1 jan Montaig de Quercy",
+      "link": "https://www.lotgenoten.fr/sarah-miranda-brunch-1-jan-montaig-de-quercy/",
+      "excerpt": ""
     },
     {
       "bron_id": "lotgenoten",
       "bron_naam": "LOTgenoten",
       "datum": "2026-12-14",
-      "titel": "Frankrijk kalender",
+      "titel": "Frankrijk kalender; Zéér makkelijk en nuttig initiatief van nederlanders.fr",
       "link": "https://www.lotgenoten.fr/frankrijk-kalender/",
       "excerpt": "Zéér makkelijk en nuttig initiatief van nederlanders.fr Wanneer moet de taxe foncière betaald zijn, wanneer staat het pensioen op de rekening, wanneer beginnen de schoolvakanties, en wat organiseert de vereniging bij u in de buurt? Belastingen, uitkeringen, feestdagen,…"
     },
