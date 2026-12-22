@@ -1,24 +1,34 @@
 {
-  "generated_at": "2026-12-22T12:55:58.967Z",
+  "generated_at": "2026-12-22T13:00:26.246Z",
   "totaal": 40,
   "bronnen": [
     {
       "id": "nlvp",
       "naam": "NLVP",
-      "status": "ok",
+      "status": "down",
       "items": 5,
-      "spam_geweerd": 0,
+      "stale": true,
       "feed": "https://nlvp.fr/feed/",
-      "diagnose": null
+      "diagnose": {
+        "categorie": "server",
+        "oorzaak": "Server van de vereniging geeft een foutmelding (HTTP 5xx).",
+        "advies": "Probleem ligt bij de vereniging; geen actie nodig tenzij het aanhoudt.",
+        "technisch": "HTTP 503 bij https://nlvp.fr/feed/"
+      }
     },
     {
       "id": "latulipe",
       "naam": "La Tulipe",
-      "status": "ok",
+      "status": "down",
       "items": 0,
-      "spam_geweerd": 0,
+      "stale": false,
       "feed": "https://www.latulipe.net/?format=feed&type=rss",
-      "diagnose": null
+      "diagnose": {
+        "categorie": "formaat",
+        "oorzaak": "Bron is bereikbaar maar levert een ander gegevensformaat dan voorheen — vrijwel zeker een gewijzigde site-inrichting.",
+        "advies": "GEEN scriptbug. Bekijk de bron handmatig en pas de bronconfiguratie of parser aan.",
+        "technisch": "Feed levert geen geldige RSS/XML — formaat gewijzigd"
+      }
     },
     {
       "id": "atelier-neerlandais",
@@ -32,11 +42,16 @@
     {
       "id": "ern-paris",
       "naam": "ERN Paris",
-      "status": "ok",
+      "status": "down",
       "items": 6,
-      "spam_geweerd": 0,
+      "stale": true,
       "feed": "https://ernparis.fr/feed/",
-      "diagnose": null
+      "diagnose": {
+        "categorie": "server",
+        "oorzaak": "Server van de vereniging geeft een foutmelding (HTTP 5xx).",
+        "advies": "Probleem ligt bij de vereniging; geen actie nodig tenzij het aanhoudt.",
+        "technisch": "HTTP 503 bij https://ernparis.fr/feed/"
+      }
     },
     {
       "id": "lotgenoten",
@@ -113,11 +128,16 @@
     {
       "id": "cmunf",
       "naam": "CMUnf",
-      "status": "ok",
+      "status": "down",
       "items": 0,
-      "spam_geweerd": 0,
+      "stale": false,
       "feed": "https://cmunf.fr/nieuws?format=feed&type=rss",
-      "diagnose": null
+      "diagnose": {
+        "categorie": "formaat",
+        "oorzaak": "Bron is bereikbaar maar levert een ander gegevensformaat dan voorheen — vrijwel zeker een gewijzigde site-inrichting.",
+        "advies": "GEEN scriptbug. Bekijk de bron handmatig en pas de bronconfiguratie of parser aan.",
+        "technisch": "Feed levert geen geldige RSS/XML — formaat gewijzigd"
+      }
     },
     {
       "id": "fanf",

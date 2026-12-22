@@ -1,15 +1,57 @@
 {
-  "generated_at": "2026-12-22T12:55:58.970Z",
+  "generated_at": "2026-12-22T13:00:26.248Z",
   "ok": false,
   "status": "degraded",
   "laatst_bijgewerkt": "2026-12-22",
   "volgende_update": "2026-12-23",
   "totaal_events": 61,
   "bronnen_totaal": 12,
-  "bronnen_ok": 11,
-  "bronnen_down": 1,
+  "bronnen_ok": 8,
+  "bronnen_down": 4,
   "bronnen_verdacht": 0,
   "kapotte_koppelingen": [
+    {
+      "id": "nlvp",
+      "naam": "NLVP",
+      "type": "wordpress-api",
+      "url": "https://nlvp.fr",
+      "fout": "HTTP 503 bij https://nlvp.fr/wp-json/wp/v2/posts?per_page=30&_fields=date,title,link,content",
+      "diagnose": {
+        "categorie": "server",
+        "oorzaak": "Server van de vereniging geeft een foutmelding (HTTP 5xx).",
+        "advies": "Probleem ligt bij de vereniging; geen actie nodig tenzij het aanhoudt.",
+        "technisch": "HTTP 503 bij https://nlvp.fr/wp-json/wp/v2/posts?per_page=30&_fields=date,title,link,content"
+      },
+      "laatste_succes": "2026-12-22"
+    },
+    {
+      "id": "latulipe",
+      "naam": "La Tulipe",
+      "type": "web-parser",
+      "url": "https://www.latulipe.net/nl/agenda",
+      "fout": "HTTP 403 bij https://leden.latulipe.net/api/agenda.json.php?month=2027-03",
+      "diagnose": {
+        "categorie": "geblokkeerd",
+        "oorzaak": "Toegang geweigerd (HTTP 401/403/429) — de site blokkeert geautomatiseerde toegang of beperkt het tempo.",
+        "advies": "GEEN scriptbug. Vraag de vereniging om een iCal-feed, of accepteer dat deze bron wegvalt.",
+        "technisch": "HTTP 403 bij https://leden.latulipe.net/api/agenda.json.php?month=2027-03"
+      },
+      "laatste_succes": "2026-12-22"
+    },
+    {
+      "id": "ern-paris",
+      "naam": "ERN Paris",
+      "type": "web-parser",
+      "url": "https://ernparis.fr/agenda/",
+      "fout": "HTTP 503 bij https://ernparis.fr/agenda/",
+      "diagnose": {
+        "categorie": "server",
+        "oorzaak": "Server van de vereniging geeft een foutmelding (HTTP 5xx).",
+        "advies": "Probleem ligt bij de vereniging; geen actie nodig tenzij het aanhoudt.",
+        "technisch": "HTTP 503 bij https://ernparis.fr/agenda/"
+      },
+      "laatste_succes": "2026-12-22"
+    },
     {
       "id": "cercle-neerlandais-lille",
       "naam": "Cercle Néerlandais",
@@ -27,9 +69,9 @@
   ],
   "observaties": [],
   "nieuws": {
-    "status": "ok",
+    "status": "degraded",
     "items": 40,
-    "bronnen_down": 0
+    "bronnen_down": 4
   },
   "bronnen": [
     {
@@ -72,49 +114,64 @@
       "id": "nlvp",
       "naam": "NLVP",
       "type": "wordpress-api",
-      "status": "ok",
+      "status": "down",
       "events": 2,
-      "stale": false,
+      "stale": true,
       "laatste_succes": "2026-12-22",
       "url": "https://nlvp.fr",
-      "fout": null,
-      "diagnose": null
+      "fout": "HTTP 503 bij https://nlvp.fr/wp-json/wp/v2/posts?per_page=30&_fields=date,title,link,content",
+      "diagnose": {
+        "categorie": "server",
+        "oorzaak": "Server van de vereniging geeft een foutmelding (HTTP 5xx).",
+        "advies": "Probleem ligt bij de vereniging; geen actie nodig tenzij het aanhoudt.",
+        "technisch": "HTTP 503 bij https://nlvp.fr/wp-json/wp/v2/posts?per_page=30&_fields=date,title,link,content"
+      }
     },
     {
       "id": "latulipe",
       "naam": "La Tulipe",
       "type": "web-parser",
-      "status": "ok",
+      "status": "down",
       "events": 3,
-      "stale": false,
+      "stale": true,
       "laatste_succes": "2026-12-22",
       "url": "https://www.latulipe.net/nl/agenda",
-      "fout": null,
-      "diagnose": null
+      "fout": "HTTP 403 bij https://leden.latulipe.net/api/agenda.json.php?month=2027-03",
+      "diagnose": {
+        "categorie": "geblokkeerd",
+        "oorzaak": "Toegang geweigerd (HTTP 401/403/429) — de site blokkeert geautomatiseerde toegang of beperkt het tempo.",
+        "advies": "GEEN scriptbug. Vraag de vereniging om een iCal-feed, of accepteer dat deze bron wegvalt.",
+        "technisch": "HTTP 403 bij https://leden.latulipe.net/api/agenda.json.php?month=2027-03"
+      }
     },
     {
       "id": "atelier-neerlandais",
       "naam": "Atelier Néerlandais",
-      "type": "web-scraping",
+      "type": "web-parser",
       "status": "ok",
-      "events": 0,
+      "events": 1,
       "stale": false,
       "laatste_succes": "2026-12-22",
-      "url": "https://atelierneerlandais.com/kalender/, https://atelierneerlandais.com/",
+      "url": "https://atelierneerlandais.com/",
       "fout": null,
       "diagnose": null
     },
     {
       "id": "ern-paris",
       "naam": "ERN Paris",
-      "type": "web-scraping",
-      "status": "ok",
+      "type": "web-parser",
+      "status": "down",
       "events": 1,
-      "stale": false,
+      "stale": true,
       "laatste_succes": "2026-12-22",
       "url": "https://ernparis.fr/agenda/",
-      "fout": null,
-      "diagnose": null
+      "fout": "HTTP 503 bij https://ernparis.fr/agenda/",
+      "diagnose": {
+        "categorie": "server",
+        "oorzaak": "Server van de vereniging geeft een foutmelding (HTTP 5xx).",
+        "advies": "Probleem ligt bij de vereniging; geen actie nodig tenzij het aanhoudt.",
+        "technisch": "HTTP 503 bij https://ernparis.fr/agenda/"
+      }
     },
     {
       "id": "lotgenoten",
@@ -162,7 +219,7 @@
       "naam": "Neerlandia Toulouse",
       "type": "web-scraping",
       "status": "ok",
-      "events": 5,
+      "events": 4,
       "stale": false,
       "laatste_succes": "2026-12-22",
       "url": "https://neerlandia.fr/index.php/nl/agenda",

@@ -3,11 +3,11 @@
     "laatst_bijgewerkt": "2026-12-22",
     "volgende_update": "2026-12-23",
     "bronnen_gecontroleerd": 11,
-    "bronnen_met_events": 11,
+    "bronnen_met_events": 12,
     "totaal_events": 61,
-    "gefilterde_items": 1,
+    "gefilterde_items": 0,
     "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
-    "warnings": 1
+    "warnings": 8
   },
   "verenigingen": [
     {
@@ -446,7 +446,16 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": "info@atelierneerlandais.com",
       "opmerking": "Platform van de Nederlandse ambassade in Parijs voor creatieve bedrijfstakken. 22 Avenue Victoria, 75001 Paris.",
-      "events": [],
+      "events": [
+        {
+          "datum": "2027-01-14",
+          "titel": "Nieuwjaarsborrel",
+          "plaats": "niet vermeld",
+          "tijd": "18:00-20:00",
+          "type": "sociaal",
+          "bron": "https://atelierneerlandais.com/nieuwjaarsborrel-14-januari/"
+        }
+      ],
       "rubriek": "regionaal"
     },
     {
@@ -499,7 +508,7 @@
       "events": [
         {
           "datum": "2027-01-01",
-          "titel": "Unox Nieuwjaarsduik Op Couderc",
+          "titel": "Unox Nieuwjaarsduik op Couderc",
           "plaats": "Camping Le Couderc, Naussannes",
           "tijd": "17:00",
           "type": "sportief",
@@ -508,14 +517,14 @@
         {
           "datum": "2027-01-03",
           "titel": "Nieuwjaarsbrunch Villeneuve sur Lot",
-          "plaats": "Villeneuve sur Lot",
+          "plaats": "Villeneuve sur Lot (LA TABLE DU MARCHÉ, 18-22 rue Lakanal)",
           "tijd": "12:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/lotgenotenavond-in-villeneuve-sur-lot/"
         },
         {
           "datum": "2027-01-21",
-          "titel": "Borrelmiddag voor de Zuiderlijke LOTgenoten, Tarn et Garonne, Montauban",
+          "titel": "Borrelmiddag Tarn et Garonne, Montauban",
           "plaats": "Montauban",
           "tijd": "15:00-18:00",
           "type": "sociaal",
@@ -737,16 +746,8 @@
         {
           "datum": "2027-01-27",
           "titel": "Nieuwjaarsborrel",
-          "plaats": "nader te bepalen",
+          "plaats": "nader te bepalen, Toulouse",
           "tijd": "19:00",
-          "type": "sociaal",
-          "bron": "https://neerlandia.fr/index.php/nl/agenda"
-        },
-        {
-          "datum": "2027-01-27",
-          "titel": "Nieuwjaarsborrel (jaarkalender 2027)",
-          "plaats": "niet vermeld",
-          "tijd": "niet vermeld",
           "type": "sociaal",
           "bron": "https://neerlandia.fr/index.php/nl/agenda"
         },
