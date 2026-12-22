@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:47:57.912Z",
+  "generated_at": "2026-12-22T12:55:58.967Z",
   "totaal": 40,
   "bronnen": [
     {
@@ -41,30 +41,20 @@
     {
       "id": "lotgenoten",
       "naam": "LOTgenoten",
-      "status": "down",
+      "status": "ok",
       "items": 6,
-      "stale": true,
+      "spam_geweerd": 0,
       "feed": "https://www.lotgenoten.fr/feed/",
-      "diagnose": {
-        "categorie": "netwerk",
-        "oorzaak": "Site van de vereniging tijdelijk onbereikbaar (netwerk/DNS/timeout).",
-        "advies": "Geen actie nodig; volgende run probeert het opnieuw. Houdt dit aan na 3 runs: site is echt offline.",
-        "technisch": "fetch failed"
-      }
+      "diagnose": null
     },
     {
       "id": "neerlandia-toulouse",
       "naam": "Neerlandia Toulouse",
-      "status": "down",
+      "status": "ok",
       "items": 1,
-      "stale": true,
-      "feed": "https://www.neerlandia.fr/?format=feed&type=rss",
-      "diagnose": {
-        "categorie": "netwerk",
-        "oorzaak": "Site van de vereniging tijdelijk onbereikbaar (netwerk/DNS/timeout).",
-        "advies": "Geen actie nodig; volgende run probeert het opnieuw. Houdt dit aan na 3 runs: site is echt offline.",
-        "technisch": "fetch failed"
-      }
+      "spam_geweerd": 0,
+      "feed": "https://neerlandia.fr/?format=feed&type=rss",
+      "diagnose": null
     },
     {
       "id": "nvlr",
@@ -150,12 +140,36 @@
   ],
   "items": [
     {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-12-22",
+      "titel": "‘Fête de OLIEBOL’ 30 en 31 dec op Bouysset",
+      "link": "https://www.lotgenoten.fr/fete-de-oliebol-30-en-31-dec-op-bouysset/",
+      "excerpt": "Het fameuze, elk jaar weer prolongerende, gezellige Fête de OLIEBOL aan het einde van het jaar op Bouysset op 30 en 31 december vanaf 16:00 tot 20:00 uur !!!! Met de TOP 2000 op de achtergrond bakken ze 30 en 31 december oliebollen op bestelling. Bestellingen afhalen op die…"
+    },
+    {
       "bron_id": "nederlanders-fr",
       "bron_naam": "Nederlanders.fr",
       "datum": "2026-12-22",
       "titel": "Welkom op de nieuwjaarsreceptie zondag 10 januari 2027. (11 Aude)",
       "link": "https://www.nederlanders.fr/bericht/welkom-op-de-nieuwjaarsreceptie-zondag-10-januari-2027-11-aude",
       "excerpt": "Het bestuur van de Nederlandse Vereniging Languedoc-Roussillon nodigt ook niet leden van harte uit om samen te toosten op een mooi en gezond 2027. Om 11.00 uur word je verwelkomd. Bij aankomst krijg je een glaasje bubbels en een badge met je naam opgespeld. Plaats: Restaurant…"
+    },
+    {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-12-21",
+      "titel": "nederlanders.fr vernieuwd!",
+      "link": "https://www.lotgenoten.fr/nederlanders-fr-vernieuwd/",
+      "excerpt": "Na bijna 25 jaar en duizenden geregistreerde gebruikers die in het verleden, en heel veel nog steeds, voordeel hebben behaald uit hun registratie, staat Nederlanders.fr nu op een eigen, nieuw platform. Onder de kerstboom ligt dit jaar dus een nieuw forum. Het pakpapier ligt…"
+    },
+    {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-12-21",
+      "titel": "Transavia slaat de deur dicht: einde van Rotterdam–Bergerac staat vast",
+      "link": "https://www.lotgenoten.fr/transavia-slaat-de-deur-dicht-einde-van-rotterdam-bergerac-staat-vast/",
+      "excerpt": "Door: goedinfrankrijk.fr Petities, brieven en verontwaardiging konden Transavia niet op andere gedachten brengen. Nu veel Frankrijkgangers hun reis voor 2027 plannen, vroeg Goed in Frankrijk woordvoerster Veerle van den Brink vanochtend om duidelijkheid. Haar reactie laat…"
     },
     {
       "bron_id": "bourgondische-zaken",
@@ -218,7 +232,7 @@
       "bron_naam": "Neerlandia Toulouse",
       "datum": "2026-12-08",
       "titel": "Neerlandia uitjes groep",
-      "link": "https://www.neerlandia.fr/index.php/nl/agenda/364-neerlandia-uitjes-groep",
+      "link": "https://neerlandia.fr/index.php/nl/agenda/364-neerlandia-uitjes-groep",
       "excerpt": "Vanaf januari 2027 start de uitjesgroep met het voorstellen van uitstapjes zoals theater, bowlen, musea, film, culturele evenementen en wandelingen . Alle leden van de uitjesgroep kunnen het initiatief nemen voor een uitje of wandeling. De aankondiging van het uitje wordt…"
     },
     {
@@ -228,14 +242,6 @@
       "titel": "Zondag 7 maart – Kerkdienst (Kerk+YouTube)",
       "link": "https://ernparis.fr/zondag-7-maart-kerkdienst-kerkyoutube/",
       "excerpt": "Voorganger: ds. Frits de Lange Ouderling van dienst: Dianne Valenciennes Organist: nnb. Collecte: nnb. Dienst in de kerk en via YouTube Aanvang 9:45"
-    },
-    {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-12-07",
-      "titel": "Vuurwerk afsteken? Lees eerst dit!",
-      "link": "https://www.lotgenoten.fr/vuurwerk-afsteken-lees-eerst-dit/",
-      "excerpt": "In Frankrijk gelden strenge regels voor vuurwerk, en het afsteken door particulieren is lang niet zo gebruikelijk of vrij als in Nederland . [ 1 ] Algemene regels voor particulieren. De meeste Fransen steken zelf geen vuurwerk af met Oud en Nieuw; het vuurwerk komt meestal…"
     },
     {
       "bron_id": "nlvp",
@@ -268,14 +274,6 @@
       "titel": "Zondag 6 december – ds Ruth van der Waall",
       "link": "https://ernparis.fr/zondag-6-december-ds-ruth-van-der-waall/",
       "excerpt": ""
-    },
-    {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-12-06",
-      "titel": "Nieuwe naam voor Air France-KLM betekent definitieve machtsgreep: KLM verliest zelfstandigheid",
-      "link": "https://www.lotgenoten.fr/nieuwe-naam-voor-air-france-klm-betekent-definitieve-machtsgreep-klm-verliest-zelfstandigheid/",
-      "excerpt": "Het luchtvaartconcern Air France-KLM neemt donderdag afscheid van zijn huidige naam en presenteert een nieuwe naam. Maar belangrijker dan die naamsverandering is wat erachter zit: de Franse leiding trekt steeds meer macht naar zich toe. KLM kan zich daar nauwelijks nog tegen…"
     },
     {
       "bron_id": "nvlr",
@@ -316,14 +314,6 @@
       "titel": "Kerstlunch in Roujan 34320",
       "link": "https://www.nederlanders.fr/bericht/kerstlunch-in-roujan-34320",
       "excerpt": "Op woensdag organiseert de NVLR 9 december de laatste Bijpraatlunch van het jaar in Le Grand Café, 1, Av. de Cassan, 34320 Roujan. Voor deze gelegenheid wordt een speciaal kerstmenu geserveerd (voor € 35,-). Introducés zijn welkom! Het keuzemenu is: Apéritif: Une coupe de…"
-    },
-    {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-12-02",
-      "titel": "L’ Atelier de Belbouys op Domaine de Belbouys in de Lot, meubelmaker in hart en nieren.",
-      "link": "https://www.lotgenoten.fr/l-atelier-de-belbouys-op-domaine-de-belbouys-in-de-lot-meubelmaker-in-hart-en-nieren/",
-      "excerpt": "L’ Atelier de Belbouys Voorheen in NL Restauratie Atelier Messink (vanaf 1991) Op Domaine de Belbouys in de Lot ligt het ruime atelier van Gudo Messink, meubelmaker in hart en nieren. Hier geeft hij vorm aan zijn liefde voor ambacht door het creëren van maatwerk-meubelen en…"
     },
     {
       "bron_id": "nvlr",

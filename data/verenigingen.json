@@ -3,11 +3,11 @@
     "laatst_bijgewerkt": "2026-12-22",
     "volgende_update": "2026-12-23",
     "bronnen_gecontroleerd": 11,
-    "bronnen_met_events": 12,
-    "totaal_events": 65,
-    "gefilterde_items": 0,
+    "bronnen_met_events": 11,
+    "totaal_events": 61,
+    "gefilterde_items": 1,
     "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
-    "warnings": 5
+    "warnings": 1
   },
   "verenigingen": [
     {
@@ -446,16 +446,7 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": "info@atelierneerlandais.com",
       "opmerking": "Platform van de Nederlandse ambassade in Parijs voor creatieve bedrijfstakken. 22 Avenue Victoria, 75001 Paris.",
-      "events": [
-        {
-          "datum": "2027-01-14",
-          "titel": "Nieuwjaarsborrel",
-          "plaats": "niet vermeld",
-          "tijd": "18:00-20:00",
-          "type": "sociaal",
-          "bron": "https://atelierneerlandais.com/kalender/"
-        }
-      ],
+      "events": [],
       "rubriek": "regionaal"
     },
     {
@@ -475,41 +466,9 @@
       "events": [
         {
           "datum": "2026-12-25",
-          "titel": "Kerstmis - Kerkdienst (Kerk+YouTube)",
+          "titel": "Kerkdienst Kerstmis",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
-          "tijd": "9:45",
-          "type": "kerkdienst",
-          "bron": "https://ernparis.fr/agenda/"
-        },
-        {
-          "datum": "2027-01-17",
-          "titel": "Kerkdienst (Kerk+YouTube)",
-          "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
-          "tijd": "9:45",
-          "type": "kerkdienst",
-          "bron": "https://ernparis.fr/agenda/"
-        },
-        {
-          "datum": "2027-02-07",
-          "titel": "Kerkdienst (Kerk+YouTube)",
-          "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
-          "tijd": "9:45",
-          "type": "kerkdienst",
-          "bron": "https://ernparis.fr/agenda/"
-        },
-        {
-          "datum": "2027-02-21",
-          "titel": "Kerkdienst (Kerk+YouTube)",
-          "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
-          "tijd": "9:45",
-          "type": "kerkdienst",
-          "bron": "https://ernparis.fr/agenda/"
-        },
-        {
-          "datum": "2027-03-07",
-          "titel": "Kerkdienst (Kerk+YouTube)",
-          "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
-          "tijd": "9:45",
+          "tijd": "09:45",
           "type": "kerkdienst",
           "bron": "https://ernparis.fr/agenda/"
         }
@@ -549,15 +508,15 @@
         {
           "datum": "2027-01-03",
           "titel": "Nieuwjaarsbrunch Villeneuve sur Lot",
-          "plaats": "LA TABLE DU MARCHÉ, 18-22 rue Lakanal, 47300 Villeneuve sur Lot",
+          "plaats": "Villeneuve sur Lot",
           "tijd": "12:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/lotgenotenavond-in-villeneuve-sur-lot/"
         },
         {
           "datum": "2027-01-21",
-          "titel": "Borrelmiddag Zuiderlijke LOTgenoten Montauban",
-          "plaats": "Montauban (exacte locatie volgt)",
+          "titel": "Borrelmiddag voor de Zuiderlijke LOTgenoten, Tarn et Garonne, Montauban",
+          "plaats": "Montauban",
           "tijd": "15:00-18:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/nieuw-borrelmiddag-voor-de-zuiderlijke-lotgenoten-tarn-et-garonne/"
@@ -778,6 +737,14 @@
         {
           "datum": "2027-01-27",
           "titel": "Nieuwjaarsborrel",
+          "plaats": "nader te bepalen",
+          "tijd": "19:00",
+          "type": "sociaal",
+          "bron": "https://neerlandia.fr/index.php/nl/agenda"
+        },
+        {
+          "datum": "2027-01-27",
+          "titel": "Nieuwjaarsborrel (jaarkalender 2027)",
           "plaats": "niet vermeld",
           "tijd": "niet vermeld",
           "type": "sociaal",
