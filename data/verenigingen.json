@@ -766,8 +766,8 @@
       "naam": "Neerlandia Toulouse",
       "afkorting": "Neerlandia",
       "regio": "Toulouse",
-      "website": "https://www.neerlandia.fr/index.php/nl/",
-      "agenda_url": "https://www.neerlandia.fr/index.php/nl/agenda",
+      "website": "https://neerlandia.fr/index.php/nl/",
+      "agenda_url": "https://neerlandia.fr/index.php/nl/agenda",
       "ical_url": null,
       "platform": "Joomla",
       "fanf_lid": false,
@@ -781,7 +781,7 @@
           "plaats": "niet vermeld",
           "tijd": "niet vermeld",
           "type": "sociaal",
-          "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+          "bron": "https://neerlandia.fr/index.php/nl/agenda"
         },
         {
           "datum": "2027-04-24",
@@ -789,7 +789,7 @@
           "plaats": "niet vermeld",
           "tijd": "niet vermeld",
           "type": "sociaal",
-          "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+          "bron": "https://neerlandia.fr/index.php/nl/agenda"
         },
         {
           "datum": "2027-05-27",
@@ -797,7 +797,7 @@
           "plaats": "niet vermeld",
           "tijd": "niet vermeld",
           "type": "sociaal",
-          "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+          "bron": "https://neerlandia.fr/index.php/nl/agenda"
         },
         {
           "datum": "2027-12-05",
@@ -805,7 +805,7 @@
           "plaats": "niet vermeld",
           "tijd": "niet vermeld",
           "type": "sociaal",
-          "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+          "bron": "https://neerlandia.fr/index.php/nl/agenda"
         }
       ],
       "rubriek": "regionaal"

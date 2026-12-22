@@ -75,7 +75,7 @@ const NIEUWS_BRONNEN = {
   'atelier-neerlandais': { naam: 'Atelier N\u00e9erlandais', type: 'rss', feed: 'https://atelierneerlandais.com/feed/' },
   'ern-paris':           { naam: 'ERN Paris',           type: 'rss', feed: 'https://ernparis.fr/feed/' },
   'lotgenoten':          { naam: 'LOTgenoten',          type: 'rss', feed: 'https://www.lotgenoten.fr/feed/' },
-  'neerlandia-toulouse': { naam: 'Neerlandia Toulouse', type: 'rss', feed: 'https://www.neerlandia.fr/?format=feed&type=rss' },
+  'neerlandia-toulouse': { naam: 'Neerlandia Toulouse', type: 'rss', feed: 'https://neerlandia.fr/?format=feed&type=rss' },
   // type 'congressus': verenigingsplatform zonder RSS maar met uniforme
   // /nieuws-pagina (publication-items met machine-leesbare datums)
   'nvlr':                { naam: 'NVLR',    type: 'congressus', feed: 'https://www.nvlr.eu/nieuws' },
@@ -171,7 +171,8 @@ const WEB_BRONNEN = {
     handler: 'dbcra'
   },
   'neerlandia-toulouse': {
-    urls: ['https://www.neerlandia.fr/index.php/nl/agenda'],
+    // Zonder www: het certificaat op www.neerlandia.fr klopt niet (22-12-2026).
+    urls: ['https://neerlandia.fr/index.php/nl/agenda'],
     naam: 'Neerlandia Toulouse'
   },
   'fanf': {
@@ -223,6 +224,9 @@ async function fetchMetRetry(url, options, maxPogingen) {
     } catch (e) {
       if (e.categorie === 'verplaatst' || (e.categorie === 'geblokkeerd' && e.httpStatus !== 429)) throw e;
       if (!e.categorie) e.categorie = 'netwerk'; // DNS, timeout, connectie
+      // Node meldt alleen "fetch failed"; de echte reden staat in e.cause.
+      var code = e.cause && e.cause.code;
+      if (code && e.message.indexOf(code) === -1) e.message += ' (' + code + ')';
       laatsteFout = e;
     }
     if (poging < maxPogingen) {
@@ -273,6 +277,13 @@ function classificeerFout(err) {
   };
 
   var u = UITLEG[cat] || UITLEG['intern'];
+  if (cat === 'netwerk' && /CERT/.test(msg)) {
+    u = { oorzaak: 'Het beveiligingscertificaat (https) van de site klopt niet bij het adres.',
+          advies: 'Vereniging: bij de hostingpartij het SSL-certificaat voor de domeinnaam (met en zonder www) opnieuw laten aanmaken.' };
+  } else if (cat === 'netwerk' && /ECONNREFUSED|ECONNRESET|ETIMEDOUT|UND_ERR_CONNECT_TIMEOUT|UND_ERR_SOCKET/.test(msg)) {
+    u = { oorzaak: 'De server van de vereniging neemt de verbinding van de updater niet aan (firewall van de host, of site plat). Niet omzeilen.',
+          advies: 'Werkt de site in een gewone browser: vereniging vraagt de hostingpartij om de user-agent VerenigingenKalender/1.0 (draait op GitHub Actions) toe te laten.' };
+  }
   return { categorie: cat, oorzaak: u.oorzaak, advies: u.advies, technisch: msg.substring(0, 300) };
 }
 
