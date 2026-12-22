@@ -140,15 +140,16 @@ const WEB_BRONNEN = {
     handler: 'latulipe'
   },
   'atelier-neerlandais': {
-    urls: [
-      'https://atelierneerlandais.com/kalender/',
-      'https://atelierneerlandais.com/'
-    ],
-    naam: 'Atelier Néerlandais'
+    // Deterministisch uit de berichten op de startpagina (/kalender/ heeft geen tekst).
+    urls: ['https://atelierneerlandais.com/'],
+    naam: 'Atelier Néerlandais',
+    handler: 'atelier'
   },
   'ern-paris': {
+    // Deterministisch uit de blokken op de agendapagina. Zie fetchErnEvents.
     urls: ['https://ernparis.fr/agenda/'],
-    naam: 'ERN Paris'
+    naam: 'ERN Paris',
+    handler: 'ern'
   },
   'lotgenoten': {
     // Aankomende activiteiten staan als linklijst op de startpagina; elk
@@ -185,7 +186,9 @@ const WEB_BRONNEN = {
 const DETERMINISTISCHE_HANDLERS = {
   cercle: function () { return fetchCercleEvents; },
   latulipe: function () { return fetchLatulipeEvents; },
-  dbcra: function () { return fetchDbcraEvents; }
+  dbcra: function () { return fetchDbcraEvents; },
+  ern: function () { return fetchErnEvents; },
+  atelier: function () { return fetchAtelierEvents; }
 };
 
 // Type-mapping voor normalisatie
@@ -1645,7 +1648,142 @@ ${alleHtml}`;
     return new Date(a.datum) - new Date(b.datum);
   });
 
-  return { events: validated, gefilterd: gefilterd };
+  return { events: ontdubbelEvents(validated), gefilterd: gefilterd };
+}
+
+/**
+ * Het model noemt soms hetzelfde evenement twee keer (bijv. "Nieuwjaarsborrel"
+ * en "Nieuwjaarsborrel (jaarkalender 2027)"). Zelfde datum en zelfde titel
+ * zonder haakjes en jaartal is dubbel, behalve bij twee verschillende tijden.
+ * De variant met de meeste gegevens blijft.
+ */
+function ontdubbelEvents(events) {
+  var kaal = function (t) {
+    return String(t).toLowerCase().replace(/\([^)]*(jaarkalender|20\d\d)[^)]*\)/g, ' ')
+      .replace(/\b20\d\d\b/g, ' ').replace(/[^a-z0-9\u00e0-\u00ff]+/g, ' ').trim();
+  };
+  var weet = function (e) { return (e.tijd !== 'niet vermeld' ? 1 : 0) + (e.plaats !== 'niet vermeld' ? 1 : 0); };
+  var uit = [];
+  events.forEach(function (e) {
+    for (var i = 0; i < uit.length; i++) {
+      var u = uit[i];
+      if (u.datum !== e.datum || kaal(u.titel) !== kaal(e.titel)) continue;
+      if (u.tijd !== e.tijd && u.tijd !== 'niet vermeld' && e.tijd !== 'niet vermeld') continue;
+      if (weet(e) > weet(u) || (weet(e) === weet(u) && e.titel.length < u.titel.length)) uit[i] = e;
+      return;
+    }
+    uit.push(e);
+  });
+  return uit;
+}
+
+// ════════════════════════════════════════════════════════════════
+// ERN PARIS en ATELIER NÉERLANDAIS: vaste opmaak, geen AI
+// (het model las op 22-12-2026 aantoonbaar aanwezige evenementen niet)
+// ════════════════════════════════════════════════════════════════
+
+async function haalHtml(url) {
+  var response = await fetchMetRetry(url, {
+    headers: { 'User-Agent': 'Mozilla/5.0 (compatible; VerenigingenKalender/1.0)', 'Accept': 'text/html' },
+    signal: AbortSignal.timeout(30000)
+  });
+  return response.text();
+}
+
+function platteTekst(html) {
+  return decodeEntities(String(html).replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+}
+
+function bronFout(bericht, categorie) {
+  var e = new Error(bericht);
+  e.categorie = categorie;
+  return e;
+}
+
+/** ERN: per blok een kop "Zondag 17 januari - Kerkdienst (...)"; jaar uit de weekdag. */
+function parseErnAgenda(html, vandaagISO) {
+  var re = /<h2 class="post-to-page-title">\s*<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>\s*<\/h2>([\s\S]*?)(?=<hr class="post-to-page-separator"|<h2 class="post-to-page-title"|<\/article>)/g;
+  var adres = /(\d+ boulevard Vincent Auriol)[\s,]*(75013 Paris)/i.exec(platteTekst(html));
+  var events = [];
+  var blokken = 0;
+  var m;
+  while ((m = re.exec(html)) !== null) {
+    blokken++;
+    var kop = platteTekst(m[2]);
+    var k = /^(zondag|maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag)\s+(\d{1,2})\s+([a-z]+)\s*[-\u2013\u2014:]\s*(.+)$/i.exec(kop);
+    var maand = k && CERCLE_MAANDEN[k[3].toLowerCase()];
+    var af = maand ? leidCercleDatumAf({ weekdag: CERCLE_WEEKDAGEN[k[1].toLowerCase()], dag: +k[2], maand: maand }, vandaagISO) : { reden: 'geen datum' };
+    if (!af.datum) {
+      console.log(`    \u2717 Overgeslagen (${af.reden}): "${kop}"`);
+      continue;
+    }
+    var sub = /^\s*<div[^>]*>\s*<em>([^<]{3,40})<\/em>/.exec(m[3]);
+    var titel = (sub ? platteTekst(sub[1]) + ' - ' : '') + k[4];
+    var tekst = platteTekst(m[3]);
+    var t = /Aanvang\s+(\d{1,2})[:.u](\d{2})/i.exec(tekst);
+    events.push({
+      datum: af.datum,
+      titel: titel,
+      plaats: adres && /in de kerk/i.test(tekst) ? adres[1] + ', ' + adres[2] : 'niet vermeld',
+      tijd: t ? t[1].padStart(2, '0') + ':' + t[2] : 'niet vermeld',
+      type: categoriseerType(titel, '', null),
+      bron: m[1]
+    });
+  }
+  return { events: events, blokken: blokken };
+}
+
+async function fetchErnEvents(bronId, bronNaam, url) {
+  var r = parseErnAgenda(await haalHtml(url), formatDateParis(new Date()));
+  if (r.blokken === 0) throw bronFout('Geen agendablokken herkend (opbouw gewijzigd?)', 'formaat');
+  if (r.events.length === 0) throw bronFout('0 evenementen herkend uit ' + r.blokken + ' agendablok(ken)', 'inhoud');
+  r.events.sort(function (a, b) { return a.datum.localeCompare(b.datum); });
+  return { events: r.events, gefilterd: 0 };
+}
+
+/**
+ * Atelier: berichten met een datum in de titel ("Nieuwjaarsborrel 14 januari").
+ * Jaar uit de titel, anders de eerste keer op of na de publicatiedatum.
+ * Tijd alleen als de samenvatting dezelfde dag met "van .. tot .." noemt.
+ */
+function parseAtelierBerichten(html, vandaagISO) {
+  var blokken = html.match(/<article[^>]*class="atelier-post [\s\S]*?<\/article>/g) || [];
+  var events = [];
+  var datumRe = /,?\s*\b(\d{1,2})(?:\s*(?:[-\u2013\u2014]|t\/m|tot(?: en met)?|en)?\s*\d{1,2})?\s+(januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)(?:\s+(20\d\d))?/i;
+  blokken.forEach(function (blok) {
+    var pub = /<time>\s*(\d\d)\.(\d\d)\.(20\d\d)\s*<\/time>/.exec(blok);
+    var kop = /class="atelier-post__title"><a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/.exec(blok);
+    if (!pub || !kop) return;
+    var titelRuw = platteTekst(kop[2]);
+    var d = datumRe.exec(titelRuw);
+    if (!d || /sluiting|gesloten|vacature|stage|deadline|cursus|workshop|webinar/i.test(titelRuw)) return;
+    var mm = String(CERCLE_MAANDEN[d[2].toLowerCase()]).padStart(2, '0');
+    var dag = d[1].padStart(2, '0');
+    var jaar = d[3] ? +d[3] : +pub[3];
+    if (!d[3] && mm + dag < pub[2] + pub[1]) jaar++;
+    var datum = jaar + '-' + mm + '-' + dag;
+    var proef = new Date(datum + 'T00:00:00Z');
+    if (isNaN(proef.getTime()) || proef.toISOString().substring(0, 10) !== datum || datum < vandaagISO) return;
+    var samen = platteTekst((/class="atelier-post__content">([\s\S]*?)<\/div>/.exec(blok) || [])[1] || '');
+    var t = new RegExp('\\b' + +d[1] + ' ' + d[2] + ',? van (\\d{1,2})[.:](\\d{2}) tot (\\d{1,2})[.:](\\d{2})', 'i').exec(samen);
+    var titel = titelRuw.replace(datumRe, '').trim() || titelRuw;
+    events.push({
+      datum: datum,
+      titel: titel,
+      plaats: 'niet vermeld',
+      tijd: t ? t[1].padStart(2, '0') + ':' + t[2] + '-' + t[3].padStart(2, '0') + ':' + t[4] : 'niet vermeld',
+      type: categoriseerType(titel, '', null),
+      bron: kop[1]
+    });
+  });
+  events.sort(function (a, b) { return a.datum.localeCompare(b.datum); });
+  return { events: events, blokken: blokken.length };
+}
+
+async function fetchAtelierEvents(bronId, bronNaam, url) {
+  var r = parseAtelierBerichten(await haalHtml(url), formatDateParis(new Date()));
+  if (r.blokken === 0) throw bronFout('Geen berichten herkend op de startpagina (opbouw gewijzigd?)', 'formaat');
+  return { events: r.events, gefilterd: 0 };
 }
 
 // ════════════════════════════════════════════════════════════════
@@ -2729,5 +2867,5 @@ if (require.main === module) {
     process.exit(2);
   });
 } else {
-  module.exports = { parseLotgenotenBlok, fetchLotgenotenEvents, parseCercleLinks, parseCercleBlok, fetchLatulipeEvents, fetchDbcraEvents, parseDbcraPlanning, leidCercleDatumAf, schoonCerclePlek, schoonCercleTitel, fetchCercleEvents, schoonPlaatsPrivacy, schoonVrijeTekst, privacyFilterVereniging };
+  module.exports = { ontdubbelEvents, parseErnAgenda, parseAtelierBerichten, parseLotgenotenBlok, fetchLotgenotenEvents, parseCercleLinks, parseCercleBlok, fetchLatulipeEvents, fetchDbcraEvents, parseDbcraPlanning, leidCercleDatumAf, schoonCerclePlek, schoonCercleTitel, fetchCercleEvents, schoonPlaatsPrivacy, schoonVrijeTekst, privacyFilterVereniging };
 }
