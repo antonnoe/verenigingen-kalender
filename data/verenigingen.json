@@ -475,9 +475,41 @@
       "events": [
         {
           "datum": "2026-12-25",
-          "titel": "Kerkdienst Kerstmis",
+          "titel": "Kerstmis - Kerkdienst (Kerk+YouTube)",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
-          "tijd": "09:45",
+          "tijd": "9:45",
+          "type": "kerkdienst",
+          "bron": "https://ernparis.fr/agenda/"
+        },
+        {
+          "datum": "2027-01-17",
+          "titel": "Kerkdienst (Kerk+YouTube)",
+          "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
+          "tijd": "9:45",
+          "type": "kerkdienst",
+          "bron": "https://ernparis.fr/agenda/"
+        },
+        {
+          "datum": "2027-02-07",
+          "titel": "Kerkdienst (Kerk+YouTube)",
+          "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
+          "tijd": "9:45",
+          "type": "kerkdienst",
+          "bron": "https://ernparis.fr/agenda/"
+        },
+        {
+          "datum": "2027-02-21",
+          "titel": "Kerkdienst (Kerk+YouTube)",
+          "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
+          "tijd": "9:45",
+          "type": "kerkdienst",
+          "bron": "https://ernparis.fr/agenda/"
+        },
+        {
+          "datum": "2027-03-07",
+          "titel": "Kerkdienst (Kerk+YouTube)",
+          "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
+          "tijd": "9:45",
           "type": "kerkdienst",
           "bron": "https://ernparis.fr/agenda/"
         }
