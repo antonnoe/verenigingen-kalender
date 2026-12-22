@@ -90,19 +90,9 @@ const NIEUWS_BRONNEN = {
   // type 'fanf': Joomla-site met uitgeschakelde feeds; deterministische
   // HTML-parser op de o-card-blokken van de nieuwsrubriek
   'fanf':                { naam: 'FANF', type: 'fanf', feed: 'https://www.fanf.fr/informatie/nieuws/fanf-nieuws' },
-  // Ning-rubriek "Clubs, Verenigingen en Bijeenkomsten" op Nederlanders.fr.
-  // NB: niet verifieerbaar vanuit de ontwikkelomgeving (netwerkblokkade richting
-  // dit domein); de eerste workflow-run bevestigt. Faalt de URL, dan meldt
-  // health.json dat met oorzaak-categorie — verwijder dan deze regel of pas de URL aan.
-  // tagFilter: Ning's tag-parameter in de feed-URL is onbetrouwbaar (levert
-  // vaak álle blogposts). Daarom filtert het script zelf op de <category>-tags
-  // van elk item; alleen items met deze rubriek komen door.
-  // userAgent-override: Ning weert verkeer met bot-achtige User-Agents (5xx);
-  // met een volledige browser-UA maakt de fetch mogelijk wel kans.
-  'nederlanders-fr':     { naam: 'Nederlanders.fr', type: 'rss',
-    tagFilter: 'clubs, verenigingen en bij\u00e9\u00e9nkomsten',
-    userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
-    feed: 'https://www.nederlanders.fr/profiles/blog/feed?tag=Clubs%2C+Verenigingen+en+Bij%C3%A9%C3%A9nkomsten&xn_auth=no' }
+  // Rubriek "Clubs, verenigingen en bijeenkomsten" op Nederlanders.fr: eigen forum, eigen
+  // RSS-feed (alleen die rubriek, repo nlfr-v2). Levert nieuws, geen kalenderevents.
+  'nederlanders-fr':     { naam: 'Nederlanders.fr', type: 'rss', feed: 'https://www.nederlanders.fr/feed/verenigingen.xml' }
 };
 const GEZIEN_PATH = path.join(__dirname, '..', 'data', 'gezien.json');
 const NIEUWSBRIEF_PATH = path.join(__dirname, '..', 'data', 'nieuwsbrief-blok.html');
