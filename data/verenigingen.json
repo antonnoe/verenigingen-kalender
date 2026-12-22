@@ -1,13 +1,13 @@
 {
   "meta": {
-    "laatst_bijgewerkt": "2026-12-21",
+    "laatst_bijgewerkt": "2026-12-22",
     "volgende_update": "2026-12-23",
     "bronnen_gecontroleerd": 11,
-    "bronnen_met_events": 11,
-    "totaal_events": 61,
+    "bronnen_met_events": 12,
+    "totaal_events": 65,
     "gefilterde_items": 0,
     "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
-    "warnings": 7
+    "warnings": 5
   },
   "verenigingen": [
     {
@@ -48,6 +48,14 @@
           "plaats": "niet vermeld",
           "tijd": "14:00-17:00",
           "type": "cultureel",
+          "bron": "https://www.nvlr.eu/_ical/public.ics"
+        },
+        {
+          "datum": "2026-12-27",
+          "titel": "Kerstdiners in de 17de eeuw. Pronkstukken, niet om te eten!",
+          "plaats": "plaats via de vereniging",
+          "tijd": "14:00-16:00",
+          "type": "informatief",
           "bron": "https://www.nvlr.eu/_ical/public.ics"
         },
         {
@@ -301,6 +309,14 @@
           "bron": "https://www.a-n-m.nl/_ical/public.ics"
         },
         {
+          "datum": "2027-03-01",
+          "titel": "ANM Golf (clinic)",
+          "plaats": "Brignoles",
+          "tijd": "hele dag",
+          "type": "sportief",
+          "bron": "https://www.a-n-m.nl/_ical/public.ics"
+        },
+        {
           "datum": "2027-04-26",
           "titel": "Koningsnacht",
           "plaats": "Chateau Clarettes, Les Arcs sur Argens",
@@ -398,6 +414,14 @@
           "bron": "https://www.latulipe.net/nl/agenda#2026-12/1510"
         },
         {
+          "titel": "Oliebollen",
+          "datum": "2026-12-31",
+          "tijd": "10:00-16:00",
+          "plaats": "Coux-et-Bigaroque",
+          "type": "sociaal",
+          "bron": "https://www.latulipe.net/nl/agenda#2026-12/1511"
+        },
+        {
           "titel": "Nieuwjaarsreceptie",
           "datum": "2027-01-14",
           "tijd": "17:00-23:00",
@@ -422,7 +446,16 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": "info@atelierneerlandais.com",
       "opmerking": "Platform van de Nederlandse ambassade in Parijs voor creatieve bedrijfstakken. 22 Avenue Victoria, 75001 Paris.",
-      "events": [],
+      "events": [
+        {
+          "datum": "2027-01-14",
+          "titel": "Nieuwjaarsborrel",
+          "plaats": "niet vermeld",
+          "tijd": "18:00-20:00",
+          "type": "sociaal",
+          "bron": "https://atelierneerlandais.com/kalender/"
+        }
+      ],
       "rubriek": "regionaal"
     },
     {
@@ -442,7 +475,7 @@
       "events": [
         {
           "datum": "2026-12-25",
-          "titel": "Kerkdienst Kerstmis",
+          "titel": "Kerstmis - Kerkdienst (Kerk+YouTube)",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
           "tijd": "9:45",
           "type": "kerkdienst",
@@ -450,7 +483,7 @@
         },
         {
           "datum": "2027-01-17",
-          "titel": "Kerkdienst",
+          "titel": "Kerkdienst (Kerk+YouTube)",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
           "tijd": "9:45",
           "type": "kerkdienst",
@@ -458,7 +491,7 @@
         },
         {
           "datum": "2027-02-07",
-          "titel": "Kerkdienst",
+          "titel": "Kerkdienst (Kerk+YouTube)",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
           "tijd": "9:45",
           "type": "kerkdienst",
@@ -466,7 +499,7 @@
         },
         {
           "datum": "2027-02-21",
-          "titel": "Kerkdienst",
+          "titel": "Kerkdienst (Kerk+YouTube)",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
           "tijd": "9:45",
           "type": "kerkdienst",
@@ -474,7 +507,7 @@
         },
         {
           "datum": "2027-03-07",
-          "titel": "Kerkdienst",
+          "titel": "Kerkdienst (Kerk+YouTube)",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
           "tijd": "9:45",
           "type": "kerkdienst",

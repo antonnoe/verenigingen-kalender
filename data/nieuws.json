@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T07:06:19.063Z",
-  "totaal": 36,
+  "generated_at": "2026-12-22T12:47:57.912Z",
+  "totaal": 40,
   "bronnen": [
     {
       "id": "nlvp",
@@ -14,16 +14,11 @@
     {
       "id": "latulipe",
       "naam": "La Tulipe",
-      "status": "down",
+      "status": "ok",
       "items": 0,
-      "stale": false,
+      "spam_geweerd": 0,
       "feed": "https://www.latulipe.net/?format=feed&type=rss",
-      "diagnose": {
-        "categorie": "formaat",
-        "oorzaak": "Bron is bereikbaar maar levert een ander gegevensformaat dan voorheen — vrijwel zeker een gewijzigde site-inrichting.",
-        "advies": "GEEN scriptbug. Bekijk de bron handmatig en pas de bronconfiguratie of parser aan.",
-        "technisch": "Feed levert geen geldige RSS/XML — formaat gewijzigd"
-      }
+      "diagnose": null
     },
     {
       "id": "atelier-neerlandais",
@@ -46,11 +41,16 @@
     {
       "id": "lotgenoten",
       "naam": "LOTgenoten",
-      "status": "ok",
+      "status": "down",
       "items": 6,
-      "spam_geweerd": 0,
+      "stale": true,
       "feed": "https://www.lotgenoten.fr/feed/",
-      "diagnose": null
+      "diagnose": {
+        "categorie": "netwerk",
+        "oorzaak": "Site van de vereniging tijdelijk onbereikbaar (netwerk/DNS/timeout).",
+        "advies": "Geen actie nodig; volgende run probeert het opnieuw. Houdt dit aan na 3 runs: site is echt offline.",
+        "technisch": "fetch failed"
+      }
     },
     {
       "id": "neerlandia-toulouse",
@@ -97,7 +97,7 @@
       "id": "bourgondische-zaken",
       "naam": "Bourgondische Zaken",
       "status": "ok",
-      "items": 4,
+      "items": 3,
       "spam_geweerd": 0,
       "feed": "https://bourgondischezaken.com/feed/",
       "diagnose": null
@@ -123,16 +123,11 @@
     {
       "id": "cmunf",
       "naam": "CMUnf",
-      "status": "down",
+      "status": "ok",
       "items": 0,
-      "stale": false,
+      "spam_geweerd": 0,
       "feed": "https://cmunf.fr/nieuws?format=feed&type=rss",
-      "diagnose": {
-        "categorie": "formaat",
-        "oorzaak": "Bron is bereikbaar maar levert een ander gegevensformaat dan voorheen — vrijwel zeker een gewijzigde site-inrichting.",
-        "advies": "GEEN scriptbug. Bekijk de bron handmatig en pas de bronconfiguratie of parser aan.",
-        "technisch": "Feed levert geen geldige RSS/XML — formaat gewijzigd"
-      }
+      "diagnose": null
     },
     {
       "id": "fanf",
@@ -146,19 +141,22 @@
     {
       "id": "nederlanders-fr",
       "naam": "Nederlanders.fr",
-      "status": "down",
-      "items": 0,
-      "stale": false,
-      "feed": "https://www.nederlanders.fr/profiles/blog/feed?tag=Clubs%2C+Verenigingen+en+Bij%C3%A9%C3%A9nkomsten&xn_auth=no",
-      "diagnose": {
-        "categorie": "verplaatst",
-        "oorzaak": "Pagina of feed bestaat niet meer (HTTP 404/410) — de vereniging heeft haar site-inrichting gewijzigd.",
-        "advies": "GEEN scriptbug. Zoek de nieuwe agenda-URL op de site van de vereniging en pas de bronconfiguratie aan.",
-        "technisch": "HTTP 410 bij https://www.nederlanders.fr/profiles/blog/feed?tag=Clubs%2C+Verenigingen+en+Bij%C3%A9%C3%A9nkomsten&xn_auth=no"
-      }
+      "status": "ok",
+      "items": 5,
+      "spam_geweerd": 0,
+      "feed": "https://www.nederlanders.fr/feed/verenigingen.xml",
+      "diagnose": null
     }
   ],
   "items": [
+    {
+      "bron_id": "nederlanders-fr",
+      "bron_naam": "Nederlanders.fr",
+      "datum": "2026-12-22",
+      "titel": "Welkom op de nieuwjaarsreceptie zondag 10 januari 2027. (11 Aude)",
+      "link": "https://www.nederlanders.fr/bericht/welkom-op-de-nieuwjaarsreceptie-zondag-10-januari-2027-11-aude",
+      "excerpt": "Het bestuur van de Nederlandse Vereniging Languedoc-Roussillon nodigt ook niet leden van harte uit om samen te toosten op een mooi en gezond 2027. Om 11.00 uur word je verwelkomd. Bij aankomst krijg je een glaasje bubbels en een badge met je naam opgespeld. Plaats: Restaurant…"
+    },
     {
       "bron_id": "bourgondische-zaken",
       "bron_naam": "Bourgondische Zaken",
@@ -174,6 +172,14 @@
       "titel": "Sarah & Miranda, brunch 1 jan Montaig de Quercy",
       "link": "https://www.lotgenoten.fr/sarah-miranda-brunch-1-jan-montaig-de-quercy/",
       "excerpt": ""
+    },
+    {
+      "bron_id": "nederlanders-fr",
+      "bron_naam": "Nederlanders.fr",
+      "datum": "2026-12-15",
+      "titel": "Nieuwjaarsborrel op 21/1 in Montauban ('Lotgenoten-Zuid')",
+      "link": "https://www.nederlanders.fr/bericht/nieuwjaarsborrel-in-montauban-lotgenoten-zuid",
+      "excerpt": "Even een kort bericht voor iedereen die in een straal van +/- 1 uur van Montauban woont (Dept 82 / Tarn-et-Garonne); we komen op 21/1 om 15:00 bij elkaar met een groepje 'Lotgenoten-Zuid' waar iedereen mag aanschuiven die dat wil (de drank en versnaperingen rekent ieder voor…"
     },
     {
       "bron_id": "lotgenoten",
@@ -296,6 +302,22 @@
       "excerpt": "Het Atelier Néerlandais is gedurende de kerstperiode van 14 december t/m 3 januari gesloten."
     },
     {
+      "bron_id": "nederlanders-fr",
+      "bron_naam": "Nederlanders.fr",
+      "datum": "2026-12-03",
+      "titel": "Kerstborrel Parijs --> 10 December",
+      "link": "https://www.nederlanders.fr/bericht/kerstborrel-parijs-gt-10-december",
+      "excerpt": "Bij deze nog een berichtje over de kerstborrel op 10 december van onze vrienden van de NL Borrel Parijs 🥂🇳🇱 Volgende week is het zo ver, de legendarische jaarlijkse Foute Kerstborrel ! Op donderdag 10 december trekken we weer alles uit de kast voor een avond vol foute…"
+    },
+    {
+      "bron_id": "nederlanders-fr",
+      "bron_naam": "Nederlanders.fr",
+      "datum": "2026-12-03",
+      "titel": "Kerstlunch in Roujan 34320",
+      "link": "https://www.nederlanders.fr/bericht/kerstlunch-in-roujan-34320",
+      "excerpt": "Op woensdag organiseert de NVLR 9 december de laatste Bijpraatlunch van het jaar in Le Grand Café, 1, Av. de Cassan, 34320 Roujan. Voor deze gelegenheid wordt een speciaal kerstmenu geserveerd (voor € 35,-). Introducés zijn welkom! Het keuzemenu is: Apéritif: Une coupe de…"
+    },
+    {
       "bron_id": "lotgenoten",
       "bron_naam": "LOTgenoten",
       "datum": "2026-12-02",
@@ -358,6 +380,14 @@
       "titel": "Uitzicht op woensdag 25 november",
       "link": "https://ernparis.fr/uitzicht-op-woensdag-25-november/",
       "excerpt": "Ruth van der Waall-Schaeffer Geen verloren tijd"
+    },
+    {
+      "bron_id": "nederlanders-fr",
+      "bron_naam": "Nederlanders.fr",
+      "datum": "2026-11-22",
+      "titel": "Sinterklaasfeest op 6 december 2026 in Toulouse",
+      "link": "https://www.nederlanders.fr/bericht/sinterklaasfeest-op-6-december-2026-in-toulouse",
+      "excerpt": "Dit jaar komen de Sint en zijn Pieten weer naar Toulouse, Neerlandia organiseert voor de dertiende keer het Neerlandia Sinterklaasfeest en wel op de dag van zijn verjaardag, zondag 6 december 2026 ! Er staat weer een middag vol plezier op de agenda. Van spelen en dansen in de…"
     },
     {
       "bron_id": "ern-paris",
@@ -438,14 +468,6 @@
       "titel": "19 November : Wijnavond",
       "link": "https://nlvp.fr/19-november-wijnavond/",
       "excerpt": "Op donderdag 19 november komt de Beaujolais nouveau weer op tafel. Zoals vorig jaar gaan we de beaujolais samen proeven in het cafe Basile. Ieder lid krijgt het eerste glas aangeboden door onze vereniging op afgifte van een bonnetje Voor het bonnetje kunt u zich wenden tot…"
-    },
-    {
-      "bron_id": "bourgondische-zaken",
-      "bron_naam": "Bourgondische Zaken",
-      "datum": "2026-10-22",
-      "titel": "Geslaagd bezoek aan Opus Gothique",
-      "link": "https://bourgondischezaken.com/geslaagd-bezoek-aan-opus-gothique/",
-      "excerpt": "Op zaterdag 17 oktober organiseerde Bourgondische Zaken een rondleiding op het bouwproject Opus Gothique in Saint Léger de Fougeret. In het herfstnummer 2026 staat een artikel over deze bijzondere onderneming. De Amerikaanse paleontoloog Donald Russell, ook specialist in…"
     }
   ]
 }
