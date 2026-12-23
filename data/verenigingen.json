@@ -1,13 +1,13 @@
 {
   "meta": {
-    "laatst_bijgewerkt": "2026-12-22",
-    "volgende_update": "2026-12-23",
+    "laatst_bijgewerkt": "2026-12-23",
+    "volgende_update": "2026-12-25",
     "bronnen_gecontroleerd": 11,
     "bronnen_met_events": 12,
-    "totaal_events": 61,
-    "gefilterde_items": 0,
+    "totaal_events": 64,
+    "gefilterde_items": 1,
     "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
-    "warnings": 8
+    "warnings": 3
   },
   "verenigingen": [
     {
@@ -42,14 +42,6 @@
       "agenda_toegankelijkheid": "volledig_publiek",
       "contact": "secretaris@nvlr.eu",
       "events": [
-        {
-          "datum": "2026-12-22",
-          "titel": "Kerstborrel te Caderonne in Espéraza",
-          "plaats": "niet vermeld",
-          "tijd": "14:00-17:00",
-          "type": "cultureel",
-          "bron": "https://www.nvlr.eu/_ical/public.ics"
-        },
         {
           "datum": "2026-12-27",
           "titel": "Kerstdiners in de 17de eeuw. Pronkstukken, niet om te eten!",
@@ -477,41 +469,41 @@
           "datum": "2026-12-25",
           "titel": "Kerstmis - Kerkdienst (Kerk+YouTube)",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
-          "tijd": "9:45",
+          "tijd": "09:45",
           "type": "kerkdienst",
-          "bron": "https://ernparis.fr/agenda/"
+          "bron": "https://ernparis.fr/vrijdag-25-december-kerkdienst-kerkyoutube/"
         },
         {
           "datum": "2027-01-17",
           "titel": "Kerkdienst (Kerk+YouTube)",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
-          "tijd": "9:45",
+          "tijd": "09:45",
           "type": "kerkdienst",
-          "bron": "https://ernparis.fr/agenda/"
+          "bron": "https://ernparis.fr/zondag-17-januari-kerkdienst-kerkyoutube/"
         },
         {
           "datum": "2027-02-07",
           "titel": "Kerkdienst (Kerk+YouTube)",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
-          "tijd": "9:45",
+          "tijd": "09:45",
           "type": "kerkdienst",
-          "bron": "https://ernparis.fr/agenda/"
+          "bron": "https://ernparis.fr/zondag-7-februari-kerkdienst-kerkyoutube/"
         },
         {
           "datum": "2027-02-21",
           "titel": "Kerkdienst (Kerk+YouTube)",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
-          "tijd": "9:45",
+          "tijd": "09:45",
           "type": "kerkdienst",
-          "bron": "https://ernparis.fr/agenda/"
+          "bron": "https://ernparis.fr/zondag-21-februari-kerkdienst-kerkyoutube/"
         },
         {
           "datum": "2027-03-07",
           "titel": "Kerkdienst (Kerk+YouTube)",
           "plaats": "172 boulevard Vincent Auriol, 75013 Paris",
-          "tijd": "9:45",
+          "tijd": "09:45",
           "type": "kerkdienst",
-          "bron": "https://ernparis.fr/agenda/"
+          "bron": "https://ernparis.fr/zondag-7-maart-kerkdienst-kerkyoutube/"
         }
       ],
       "rubriek": "regionaal"
@@ -548,8 +540,8 @@
         },
         {
           "datum": "2027-01-03",
-          "titel": "Nieuwjaarsbrunch Villeneuve sur Lot",
-          "plaats": "Villeneuve sur Lot (LA TABLE DU MARCHÉ, 18-22 rue Lakanal)",
+          "titel": "Nieuwjaarsbrunch Lotgenotenavond Villeneuve sur Lot",
+          "plaats": "LA TABLE DU MARCHÉ, 18-22 rue Lakanal, 47300 Villeneuve sur Lot",
           "tijd": "12:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/lotgenotenavond-in-villeneuve-sur-lot/"

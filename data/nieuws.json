@@ -1,34 +1,24 @@
 {
-  "generated_at": "2026-12-22T13:00:26.246Z",
+  "generated_at": "2026-12-23T07:06:22.952Z",
   "totaal": 40,
   "bronnen": [
     {
       "id": "nlvp",
       "naam": "NLVP",
-      "status": "down",
+      "status": "ok",
       "items": 5,
-      "stale": true,
+      "spam_geweerd": 0,
       "feed": "https://nlvp.fr/feed/",
-      "diagnose": {
-        "categorie": "server",
-        "oorzaak": "Server van de vereniging geeft een foutmelding (HTTP 5xx).",
-        "advies": "Probleem ligt bij de vereniging; geen actie nodig tenzij het aanhoudt.",
-        "technisch": "HTTP 503 bij https://nlvp.fr/feed/"
-      }
+      "diagnose": null
     },
     {
       "id": "latulipe",
       "naam": "La Tulipe",
-      "status": "down",
+      "status": "ok",
       "items": 0,
-      "stale": false,
+      "spam_geweerd": 0,
       "feed": "https://www.latulipe.net/?format=feed&type=rss",
-      "diagnose": {
-        "categorie": "formaat",
-        "oorzaak": "Bron is bereikbaar maar levert een ander gegevensformaat dan voorheen — vrijwel zeker een gewijzigde site-inrichting.",
-        "advies": "GEEN scriptbug. Bekijk de bron handmatig en pas de bronconfiguratie of parser aan.",
-        "technisch": "Feed levert geen geldige RSS/XML — formaat gewijzigd"
-      }
+      "diagnose": null
     },
     {
       "id": "atelier-neerlandais",
@@ -42,16 +32,11 @@
     {
       "id": "ern-paris",
       "naam": "ERN Paris",
-      "status": "down",
+      "status": "ok",
       "items": 6,
-      "stale": true,
+      "spam_geweerd": 0,
       "feed": "https://ernparis.fr/feed/",
-      "diagnose": {
-        "categorie": "server",
-        "oorzaak": "Server van de vereniging geeft een foutmelding (HTTP 5xx).",
-        "advies": "Probleem ligt bij de vereniging; geen actie nodig tenzij het aanhoudt.",
-        "technisch": "HTTP 503 bij https://ernparis.fr/feed/"
-      }
+      "diagnose": null
     },
     {
       "id": "lotgenoten",
@@ -65,11 +50,16 @@
     {
       "id": "neerlandia-toulouse",
       "naam": "Neerlandia Toulouse",
-      "status": "ok",
+      "status": "down",
       "items": 1,
-      "spam_geweerd": 0,
+      "stale": true,
       "feed": "https://neerlandia.fr/?format=feed&type=rss",
-      "diagnose": null
+      "diagnose": {
+        "categorie": "netwerk",
+        "oorzaak": "Site van de vereniging tijdelijk onbereikbaar (netwerk/DNS/timeout).",
+        "advies": "Geen actie nodig; volgende run probeert het opnieuw. Houdt dit aan na 3 runs: site is echt offline.",
+        "technisch": "The operation was aborted due to timeout"
+      }
     },
     {
       "id": "nvlr",
@@ -128,16 +118,11 @@
     {
       "id": "cmunf",
       "naam": "CMUnf",
-      "status": "down",
+      "status": "ok",
       "items": 0,
-      "stale": false,
+      "spam_geweerd": 0,
       "feed": "https://cmunf.fr/nieuws?format=feed&type=rss",
-      "diagnose": {
-        "categorie": "formaat",
-        "oorzaak": "Bron is bereikbaar maar levert een ander gegevensformaat dan voorheen — vrijwel zeker een gewijzigde site-inrichting.",
-        "advies": "GEEN scriptbug. Bekijk de bron handmatig en pas de bronconfiguratie of parser aan.",
-        "technisch": "Feed levert geen geldige RSS/XML — formaat gewijzigd"
-      }
+      "diagnose": null
     },
     {
       "id": "fanf",
@@ -159,6 +144,14 @@
     }
   ],
   "items": [
+    {
+      "bron_id": "ern-paris",
+      "bron_naam": "ERN Paris",
+      "datum": "2026-12-23",
+      "titel": "Uitzicht op woensdag 23 december",
+      "link": "https://ernparis.fr/uitzicht-op-woensdag-23-december/",
+      "excerpt": "Ruth van der Waall-Schaeffer Kerstliederen"
+    },
     {
       "bron_id": "lotgenoten",
       "bron_naam": "LOTgenoten",
@@ -398,14 +391,6 @@
       "titel": "Sinterklaasfeest op 6 december 2026 in Toulouse",
       "link": "https://www.nederlanders.fr/bericht/sinterklaasfeest-op-6-december-2026-in-toulouse",
       "excerpt": "Dit jaar komen de Sint en zijn Pieten weer naar Toulouse, Neerlandia organiseert voor de dertiende keer het Neerlandia Sinterklaasfeest en wel op de dag van zijn verjaardag, zondag 6 december 2026 ! Er staat weer een middag vol plezier op de agenda. Van spelen en dansen in de…"
-    },
-    {
-      "bron_id": "ern-paris",
-      "bron_naam": "ERN Paris",
-      "datum": "2026-11-21",
-      "titel": "Zondag 21 februari – Kerkdienst (Kerk+YouTube)",
-      "link": "https://ernparis.fr/zondag-21-februari-kerkdienst-kerkyoutube/",
-      "excerpt": "Voorganger: ds. Anja van Poppe Ouderling van dienst: Rianne Courtin Organist: nnb. Collecte: nnb. Dienst in de kerk en via YouTube Aanvang 9:45"
     },
     {
       "bron_id": "nvlr",
