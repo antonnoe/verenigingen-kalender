@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T07:06:22.952Z",
-  "totaal": 40,
+  "generated_at": "2026-12-25T07:05:28.743Z",
+  "totaal": 39,
   "bronnen": [
     {
       "id": "nlvp",
       "naam": "NLVP",
       "status": "ok",
-      "items": 5,
+      "items": 3,
       "spam_geweerd": 0,
       "feed": "https://nlvp.fr/feed/",
       "diagnose": null
@@ -50,16 +50,11 @@
     {
       "id": "neerlandia-toulouse",
       "naam": "Neerlandia Toulouse",
-      "status": "down",
+      "status": "ok",
       "items": 1,
-      "stale": true,
+      "spam_geweerd": 0,
       "feed": "https://neerlandia.fr/?format=feed&type=rss",
-      "diagnose": {
-        "categorie": "netwerk",
-        "oorzaak": "Site van de vereniging tijdelijk onbereikbaar (netwerk/DNS/timeout).",
-        "advies": "Geen actie nodig; volgende run probeert het opnieuw. Houdt dit aan na 3 runs: site is echt offline.",
-        "technisch": "The operation was aborted due to timeout"
-      }
+      "diagnose": null
     },
     {
       "id": "nvlr",
@@ -137,7 +132,7 @@
       "id": "nederlanders-fr",
       "naam": "Nederlanders.fr",
       "status": "ok",
-      "items": 5,
+      "items": 6,
       "spam_geweerd": 0,
       "feed": "https://www.nederlanders.fr/feed/verenigingen.xml",
       "diagnose": null
@@ -145,12 +140,36 @@
   ],
   "items": [
     {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-12-24",
+      "titel": "Mavieenfrance, alle praktijkgidsen, begrippenlijsten en voorbeeldzinnen",
+      "link": "https://www.lotgenoten.fr/mavieenfrance-uitgebreide-website-boordevol-informatie/",
+      "excerpt": "https://www.mavieenfrance.com Hoe het begon: vijf meningen op één vraag Wie naar Frankrijk verhuist — of er al een tijdje woont — ontdekt al snel een ongeschreven natuurwet. Stel een praktische vraag over de zorgverzekering, de auto of het gemeentehuis, en je krijgt van vijf…"
+    },
+    {
+      "bron_id": "lotgenoten",
+      "bron_naam": "LOTgenoten",
+      "datum": "2026-12-24",
+      "titel": "Ervaar hoe jouw leven door coaching direct lichter kan voelen",
+      "link": "https://www.lotgenoten.fr/ervaar-hoe-jouw-leven-door-coaching-direct-lichter-kan-voelen/",
+      "excerpt": "Ervaar hoe jouw leven door coaching direct lichter kan v o ele n Emigreren is een avontuur, maar brengt soms ook meer met zich mee dan je vooraf had gedacht. Je kunt tijdelijk vastlopen, merken dat bepaalde gedachten of gevoelens blijven hangen, of dat dingen je zwaarder…"
+    },
+    {
       "bron_id": "ern-paris",
       "bron_naam": "ERN Paris",
       "datum": "2026-12-23",
       "titel": "Uitzicht op woensdag 23 december",
       "link": "https://ernparis.fr/uitzicht-op-woensdag-23-december/",
       "excerpt": "Ruth van der Waall-Schaeffer Kerstliederen"
+    },
+    {
+      "bron_id": "nederlanders-fr",
+      "bron_naam": "Nederlanders.fr",
+      "datum": "2026-12-23",
+      "titel": "Concert in Bourbonne-les-Bains, 31 december om 15 uur",
+      "link": "https://www.nederlanders.fr/bericht/concert-in-bourbonne-les-bains-31-december-om-15-uur",
+      "excerpt": "Van harte welkom op ons oudejaarsconcert met Trio Vernal (Koninklijk Conservatorium Brussel), Thiziri Chekai (Conservatorium Luik) en Jean Moissonnier op 31 december om 15.00 uur in Bourbonne-les-Bains! Het programma vinden jullie in de bijlage. Graag tot ziens! Britta & Jean"
     },
     {
       "bron_id": "lotgenoten",
@@ -193,28 +212,12 @@
       "excerpt": "Altijd al gedroomd van een leven als kasteelheer of kasteeldame? Pak dan nu je kans en doe een bod op het kasteel van La Rochepot in de Côte-d’Or. Het is een kasteel zoals je dat kent uit sprookjes: met torentjes, kantelen en ophaalbrug over een slotgracht. Het kasteel werd…"
     },
     {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-12-16",
-      "titel": "Sarah & Miranda, brunch 1 jan Montaig de Quercy",
-      "link": "https://www.lotgenoten.fr/sarah-miranda-brunch-1-jan-montaig-de-quercy/",
-      "excerpt": ""
-    },
-    {
       "bron_id": "nederlanders-fr",
       "bron_naam": "Nederlanders.fr",
       "datum": "2026-12-15",
       "titel": "Nieuwjaarsborrel op 21/1 in Montauban ('Lotgenoten-Zuid')",
       "link": "https://www.nederlanders.fr/bericht/nieuwjaarsborrel-in-montauban-lotgenoten-zuid",
       "excerpt": "Even een kort bericht voor iedereen die in een straal van +/- 1 uur van Montauban woont (Dept 82 / Tarn-et-Garonne); we komen op 21/1 om 15:00 bij elkaar met een groepje 'Lotgenoten-Zuid' waar iedereen mag aanschuiven die dat wil (de drank en versnaperingen rekent ieder voor…"
-    },
-    {
-      "bron_id": "lotgenoten",
-      "bron_naam": "LOTgenoten",
-      "datum": "2026-12-14",
-      "titel": "Frankrijk kalender; Zéér makkelijk en nuttig initiatief van nederlanders.fr",
-      "link": "https://www.lotgenoten.fr/frankrijk-kalender/",
-      "excerpt": "Zéér makkelijk en nuttig initiatief van nederlanders.fr Wanneer moet de taxe foncière betaald zijn, wanneer staat het pensioen op de rekening, wanneer beginnen de schoolvakanties, en wat organiseert de vereniging bij u in de buurt? Belastingen, uitkeringen, feestdagen,…"
     },
     {
       "bron_id": "lotgenoten",
@@ -447,22 +450,6 @@
       "titel": "Vrijwilligers gezocht",
       "link": "https://www.nedazur.org/mijn-dnc/nieuws/28233-vrijwilligers-gezocht",
       "excerpt": "Samen houden we de Nederlandse Club bruisend! Een gezellige Oranje Borrel, een stadswandeling, een klaverjasavond of een andere leuke activiteit: het begint met leden die een handje helpen. En dat..."
-    },
-    {
-      "bron_id": "nlvp",
-      "bron_naam": "NLVP",
-      "datum": "2026-10-24",
-      "titel": "29 november – Sinterklaasfeest",
-      "link": "https://nlvp.fr/29-november-sinterklaasfeest/",
-      "excerpt": "Goed nieuws uit Spanje !!! De Nederlandse vereniging heeft namelijk de volgende brief van Sinterklaas ontvangen : Lieve kinderen van Parijs en omgeving, Mijn Pieten hebben mij verteld dat jullie heel lief zijn geweest dit jaar. Geweldig ! Daarom heb ik besloten met een omweg…"
-    },
-    {
-      "bron_id": "nlvp",
-      "bron_naam": "NLVP",
-      "datum": "2026-10-24",
-      "titel": "19 November : Wijnavond",
-      "link": "https://nlvp.fr/19-november-wijnavond/",
-      "excerpt": "Op donderdag 19 november komt de Beaujolais nouveau weer op tafel. Zoals vorig jaar gaan we de beaujolais samen proeven in het cafe Basile. Ieder lid krijgt het eerste glas aangeboden door onze vereniging op afgifte van een bonnetje Voor het bonnetje kunt u zich wenden tot…"
     }
   ]
 }

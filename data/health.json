@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T07:06:22.954Z",
+  "generated_at": "2026-12-25T07:05:28.747Z",
   "ok": false,
   "status": "degraded",
-  "laatst_bijgewerkt": "2026-12-23",
-  "volgende_update": "2026-12-25",
-  "totaal_events": 64,
+  "laatst_bijgewerkt": "2026-12-25",
+  "volgende_update": "2026-12-28",
+  "totaal_events": 67,
   "bronnen_totaal": 12,
-  "bronnen_ok": 10,
-  "bronnen_down": 2,
+  "bronnen_ok": 11,
+  "bronnen_down": 1,
   "bronnen_verdacht": 0,
   "kapotte_koppelingen": [
     {
@@ -23,27 +23,13 @@
         "technisch": "Geen activiteitenpagina's gevonden op de startpagina (structuur gewijzigd?)"
       },
       "laatste_succes": "2026-12-16"
-    },
-    {
-      "id": "neerlandia-toulouse",
-      "naam": "Neerlandia Toulouse",
-      "type": "web-scraping",
-      "url": "https://neerlandia.fr/index.php/nl/agenda",
-      "fout": "Geen bruikbare HTML opgehaald van 1 pagina('s) — laatste fout: The operation was aborted due to timeout",
-      "diagnose": {
-        "categorie": "netwerk",
-        "oorzaak": "Site van de vereniging tijdelijk onbereikbaar (netwerk/DNS/timeout).",
-        "advies": "Geen actie nodig; volgende run probeert het opnieuw. Houdt dit aan na 3 runs: site is echt offline.",
-        "technisch": "Geen bruikbare HTML opgehaald van 1 pagina('s) — laatste fout: The operation was aborted due to timeout"
-      },
-      "laatste_succes": "2026-12-22"
     }
   ],
   "observaties": [],
   "nieuws": {
-    "status": "degraded",
-    "items": 40,
-    "bronnen_down": 1
+    "status": "ok",
+    "items": 39,
+    "bronnen_down": 0
   },
   "bronnen": [
     {
@@ -53,7 +39,7 @@
       "status": "ok",
       "events": 12,
       "stale": false,
-      "laatste_succes": "2026-12-23",
+      "laatste_succes": "2026-12-25",
       "url": "https://www.nvlr.eu/_ical/public.ics",
       "fout": null,
       "diagnose": null
@@ -65,7 +51,7 @@
       "status": "ok",
       "events": 14,
       "stale": false,
-      "laatste_succes": "2026-12-23",
+      "laatste_succes": "2026-12-25",
       "url": "https://www.nedazur.org/_ical/public.ics",
       "fout": null,
       "diagnose": null
@@ -77,7 +63,7 @@
       "status": "ok",
       "events": 4,
       "stale": false,
-      "laatste_succes": "2026-12-23",
+      "laatste_succes": "2026-12-25",
       "url": "https://www.a-n-m.nl/_ical/public.ics",
       "fout": null,
       "diagnose": null
@@ -89,7 +75,7 @@
       "status": "ok",
       "events": 2,
       "stale": false,
-      "laatste_succes": "2026-12-23",
+      "laatste_succes": "2026-12-25",
       "url": "https://nlvp.fr",
       "fout": null,
       "diagnose": null
@@ -99,9 +85,9 @@
       "naam": "La Tulipe",
       "type": "web-parser",
       "status": "ok",
-      "events": 3,
+      "events": 4,
       "stale": false,
-      "laatste_succes": "2026-12-23",
+      "laatste_succes": "2026-12-25",
       "url": "https://www.latulipe.net/nl/agenda",
       "fout": null,
       "diagnose": null
@@ -113,7 +99,7 @@
       "status": "ok",
       "events": 1,
       "stale": false,
-      "laatste_succes": "2026-12-23",
+      "laatste_succes": "2026-12-25",
       "url": "https://atelierneerlandais.com/",
       "fout": null,
       "diagnose": null
@@ -125,7 +111,7 @@
       "status": "ok",
       "events": 5,
       "stale": false,
-      "laatste_succes": "2026-12-23",
+      "laatste_succes": "2026-12-25",
       "url": "https://ernparis.fr/agenda/",
       "fout": null,
       "diagnose": null
@@ -135,9 +121,9 @@
       "naam": "LOTgenoten",
       "type": "web-scraping",
       "status": "ok",
-      "events": 3,
+      "events": 4,
       "stale": false,
-      "laatste_succes": "2026-12-23",
+      "laatste_succes": "2026-12-25",
       "url": "https://www.lotgenoten.fr/",
       "fout": null,
       "diagnose": null
@@ -166,7 +152,7 @@
       "status": "ok",
       "events": 2,
       "stale": false,
-      "laatste_succes": "2026-12-23",
+      "laatste_succes": "2026-12-25",
       "url": "https://dbcra.nl/nederlandse-club-lyon/",
       "fout": null,
       "diagnose": null
@@ -175,18 +161,13 @@
       "id": "neerlandia-toulouse",
       "naam": "Neerlandia Toulouse",
       "type": "web-scraping",
-      "status": "down",
+      "status": "ok",
       "events": 4,
-      "stale": true,
-      "laatste_succes": "2026-12-22",
+      "stale": false,
+      "laatste_succes": "2026-12-25",
       "url": "https://neerlandia.fr/index.php/nl/agenda",
-      "fout": "Geen bruikbare HTML opgehaald van 1 pagina('s) — laatste fout: The operation was aborted due to timeout",
-      "diagnose": {
-        "categorie": "netwerk",
-        "oorzaak": "Site van de vereniging tijdelijk onbereikbaar (netwerk/DNS/timeout).",
-        "advies": "Geen actie nodig; volgende run probeert het opnieuw. Houdt dit aan na 3 runs: site is echt offline.",
-        "technisch": "Geen bruikbare HTML opgehaald van 1 pagina('s) — laatste fout: The operation was aborted due to timeout"
-      }
+      "fout": null,
+      "diagnose": null
     },
     {
       "id": "fanf",
@@ -195,7 +176,7 @@
       "status": "ok",
       "events": 0,
       "stale": false,
-      "laatste_succes": "2026-12-23",
+      "laatste_succes": "2026-12-25",
       "url": "https://www.fanf.fr/activiteiten/lijst",
       "fout": null,
       "diagnose": null

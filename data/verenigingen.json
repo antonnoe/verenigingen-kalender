@@ -1,13 +1,13 @@
 {
   "meta": {
-    "laatst_bijgewerkt": "2026-12-23",
-    "volgende_update": "2026-12-25",
+    "laatst_bijgewerkt": "2026-12-25",
+    "volgende_update": "2026-12-28",
     "bronnen_gecontroleerd": 11,
     "bronnen_met_events": 12,
-    "totaal_events": 64,
-    "gefilterde_items": 1,
+    "totaal_events": 67,
+    "gefilterde_items": 2,
     "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
-    "warnings": 3
+    "warnings": 1
   },
   "verenigingen": [
     {
@@ -414,6 +414,14 @@
           "bron": "https://www.latulipe.net/nl/agenda#2026-12/1511"
         },
         {
+          "titel": "nieuwjaarsgolf",
+          "datum": "2027-01-01",
+          "tijd": "10:30",
+          "plaats": "Lolivarie golfclub",
+          "type": "sportief",
+          "bron": "https://www.latulipe.net/nl/agenda#2027-01/1512"
+        },
+        {
           "titel": "Nieuwjaarsreceptie",
           "datum": "2027-01-14",
           "tijd": "17:00-23:00",
@@ -531,25 +539,33 @@
       ],
       "events": [
         {
+          "datum": "2026-12-31",
+          "titel": "Fête de OLIEBOL op Bouysset",
+          "plaats": "Bouysset, Saint Martin le Redon",
+          "tijd": "16:00-20:00",
+          "type": "sociaal",
+          "bron": "https://www.lotgenoten.fr/borrelmiddag-daghap-st-martin-redon-lot-op-bouysset/"
+        },
+        {
           "datum": "2027-01-01",
           "titel": "Unox Nieuwjaarsduik op Couderc",
           "plaats": "Camping Le Couderc, Naussannes",
-          "tijd": "17:00",
+          "tijd": "niet vermeld",
           "type": "sportief",
           "bron": "https://www.lotgenoten.fr/unox-nieuwjaarsduik-lotgenoten-2026/"
         },
         {
           "datum": "2027-01-03",
-          "titel": "Nieuwjaarsbrunch Lotgenotenavond Villeneuve sur Lot",
-          "plaats": "LA TABLE DU MARCHÉ, 18-22 rue Lakanal, 47300 Villeneuve sur Lot",
+          "titel": "Nieuwjaarsbrunch Villeneuve sur Lot",
+          "plaats": "LA TABLE DU MARCHÉ, 18-22 rue Lakanal, Villeneuve sur Lot",
           "tijd": "12:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/lotgenotenavond-in-villeneuve-sur-lot/"
         },
         {
           "datum": "2027-01-21",
-          "titel": "Borrelmiddag Tarn et Garonne, Montauban",
-          "plaats": "Montauban",
+          "titel": "Borrelmiddag voor de Zuiderlijke LOTgenoten, Tarn et Garonne, Montauban",
+          "plaats": "Montauban (precieze locatie volgt in januari)",
           "tijd": "15:00-18:00",
           "type": "sociaal",
           "bron": "https://www.lotgenoten.fr/nieuw-borrelmiddag-voor-de-zuiderlijke-lotgenoten-tarn-et-garonne/"
@@ -649,6 +665,14 @@
         {
           "titel": "Café Jeudi — virtueel samenzijn",
           "datum": "2027-02-11",
+          "tijd": "18:00-19:30",
+          "plaats": "Online (Google Meet, link op het forum)",
+          "type": "sociaal",
+          "bron": "https://www.nederlanders.fr"
+        },
+        {
+          "titel": "Café Jeudi — virtueel samenzijn",
+          "datum": "2027-02-18",
           "tijd": "18:00-19:30",
           "plaats": "Online (Google Meet, link op het forum)",
           "type": "sociaal",
@@ -770,7 +794,7 @@
         {
           "datum": "2027-01-27",
           "titel": "Nieuwjaarsborrel",
-          "plaats": "nader te bepalen, Toulouse",
+          "plaats": "nader te bepalen",
           "tijd": "19:00",
           "type": "sociaal",
           "bron": "https://neerlandia.fr/index.php/nl/agenda"
